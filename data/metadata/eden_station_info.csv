@@ -1,0 +1,315 @@
+station,agency,lat,lon,area,realtime,used_in_surfaces,datum,ngvd_to_navd_ft,veg_major,ground_elev_ft_navd88,ground_elev_max_ft,ground_elev_min_ft,ground_n_meas,usgs_link
+2A300,SFWMD,26.24638,-80.40805,Water Conservation Area 2A,Discontinued,1991q1 - 2012q3,NAVD88,-1.5,Wet prairie,8.7,8.93,8.52,6.0,
+3A-5,USGS,26.05666,-80.70527,Water Conservation Area 3A,Discontinued,1991q1 - 2012q4,NAVD88,-1.48,Wet prairie,7.71,8.07,7.45,6.0,USGS-260324080421900
+3A10,SFWMD,26.27944,-80.73972,Water Conservation Area 3A,Discontinued,1991q1 - 2020q3,NAVD88,-1.45,Exotics and cattail,9.13,9.24,8.95,6.0,
+3A11,SFWMD,26.21833,-80.74361,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.45,Wet prairie,9.85,9.98,9.7,6.0,
+3A12,SFWMD,26.16916,-80.67555,Water Conservation Area 3A,Discontinued,1991q1 - 2025q3,NAVD88,-1.46,Wet prairie,7.86,8.02,7.76,6.0,
+3A9,SFWMD,26.12305,-80.6475,Water Conservation Area 3A,Discontinued,1991q1 - 2012q4,NAVD88,-1.47,Slough or open water,8.19,8.28,8.09,6.0,
+3AN1W1,SFWMD,26.18805,-80.74,Water Conservation Area 3A,Discontinued,1991q1 - 2025q3,NAVD88,-1.45,Wet prairie,8.79,8.96,8.68,6.0,
+3AN1_GW4,SFWMD,26.18638,-80.73944,Water Conservation Area 3A,Yes,No,NAVD88,-1.45,,,,,,
+3ANE,SFWMD,26.27888,-80.60472,Water Conservation Area 3A,Yes,1991q1 - 2011q4,NAVD88,-1.46,Exotics and cattail,8.42,8.58,8.23,6.0,
+3ANE_GW,SFWMD,26.27888,-80.60472,Water Conservation Area 3A,Yes,2012q1 - current,NAVD88,-1.46,Exotics and cattail,8.42,8.58,8.23,6.0,
+3ANW,SFWMD,26.26666,-80.78027,Water Conservation Area 3A,Yes,1991q1 - 2011q4,NAVD88,-1.4,Slough or open water,9.86,10.08,9.76,6.0,
+3ANW_GW,SFWMD,26.26666,-80.78027,Water Conservation Area 3A,Yes,2012q1 - current,NAVD88,-1.4,Slough or open water,9.86,10.08,9.76,6.0,
+3AS,SFWMD,26.08209,-80.69154,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.47,Slough or open water,7.85,8.07,7.65,6.0,
+3AS3W1,SFWMD,25.8575,-80.77083,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.5,Ridge or sawgrass and emergent marsh,7.48,7.83,7.12,6.0,
+3AS3_GW,SFWMD,25.85722,-80.77138,Water Conservation Area 3A,Yes,No,NAVD88,-1.5,,,,,,
+3ASW,SFWMD,25.99,-80.83583,Water Conservation Area 3A,Yes,1991q1 - 2025q3,NAVD88,-1.47,Wet prairie,7.87,7.92,7.77,6.0,
+3B-SE,SFWMD,25.78805,-80.49944,Water Conservation Area 3B,Discontinued,1991q1 - 2021q3,NAVD88,-1.56,Wet prairie,3.86,4.0,3.79,6.0,
+3BS1W1,SFWMD,25.78055,-80.51111,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.55,Wet prairie,3.83,3.89,3.78,6.0,
+3BS1_GW2,SFWMD,25.78055,-80.50722,Water Conservation Area 3B,Yes,No,NAVD88,-1.56,,,,,,
+A13,ENP,25.49722,-80.7125,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,3.24,3.31,3.17,6.0,
+Alligator_Creek,USGS,25.17555,-80.79277,Everglades National Park,Yes,No,NAVD88,-1.5,,,,,,USGS-251032080473400
+ANGEL,SFWMD,25.6226,-80.54172,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.56,N/A,4.73,,,1.0,
+Barron_River,USGS,25.86972,-81.3825,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.38,,,,,,USGS-02290928
+BARW4,SFWMD,25.99488,-81.34701,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.37,Canal,,,,,
+BARW6A,SFWMD,26.05119,-81.34463,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Canal,,,,,
+BCA1,SFWMD,26.2425,-81.32055,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Slough or open water,12.71,12.88,12.38,10.0,
+BCA10,SFWMD,25.71361,-81.02194,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.43,Other (mostly wetland shrub and wetland forested),2.07,2.23,1.92,6.0,
+BCA11,SFWMD,25.78916,-81.1,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.43,Canal,2.86,2.88,2.85,6.0,
+BCA12,SFWMD,26.19138,-81.08666,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Other (mostly wetland shrub and wetland forested),12.08,12.43,11.48,6.0,
+BCA13,SFWMD,26.09305,-81.05361,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Other (mostly wetland shrub and wetland forested),10.71,10.83,10.5,6.0,
+BCA14,SFWMD,26.04444,-81.3,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Wet prairie,8.55,8.96,8.14,6.0,
+BCA15,SFWMD,26.03972,-81.02666,Big Cypress National Preserve,Discontinued,1991q1 - 2021q3,NAVD88,-1.42,Other (mostly wetland shrub and wetland forested),9.57,9.66,9.46,5.0,
+BCA16,SFWMD,26.05666,-81.15555,Big Cypress National Preserve,Discontinued,1991q1 - 2021q3,NAVD88,-1.39,Wet prairie,9.61,9.73,9.52,6.0,
+BCA17,SFWMD,26.205,-81.16805,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.36,Ridge or sawgrass and emergent marsh,12.41,12.54,12.24,6.0,
+BCA18,SFWMD,26.20666,-80.98305,Big Cypress National Preserve,Discontinued,1991q1 - 2025q3,NAVD88,-1.41,Wet prairie,11.28,11.41,11.08,6.0,
+BCA19,SFWMD,25.79305,-81.20222,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.41,Wet prairie,0.21,0.31,0.05,6.0,
+BCA2,SFWMD,26.19611,-81.28861,Big Cypress National Preserve,Discontinued,1991q1 - 2025q3,NAVD88,-1.39,Other (mostly wetland shrub and wetland forested),11.46,11.96,10.88,6.0,
+BCA20,SFWMD,25.70638,-80.93472,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.47,Wet prairie,3.51,3.58,3.43,6.0,
+BCA3,SFWMD,26.15666,-81.22166,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Wet prairie,12.21,12.3,12.13,6.0,
+BCA4,SFWMD,25.95722,-81.10388,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.43,Wet prairie,6.76,6.91,6.63,6.0,
+BCA5,SFWMD,25.96833,-80.92638,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.46,Other (mostly wetland shrub and wetland forested),8.19,8.28,8.08,6.0,
+BCA8,SFWMD,25.89027,-81.27027,Big Cypress National Preserve,Yes,No,NAVD88,-1.39,Canal,1.03,1.31,0.7,6.0,
+BCA9,SFWMD,25.77833,-80.91222,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.5,Other (mostly wetland shrub and wetland forested),5.47,5.81,5.01,6.0,
+Bottle_Creek_at_Rookery_Branch,USGS,25.46797,-80.85452,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.51,,,,,,USGS-022908295
+BR,ENP,25.47638,-80.98972,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.46,,,,,,
+Broad_River_near_the_Cutoff,USGS,25.50166,-81.07666,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.44,,,,,,USGS-02290878
+C111_wetland_east_of_FIU_LTER_TSPH5,USGS,25.29444,-80.52,Everglades National Park,Discontinued,1991q1 - 2011q4,NAVD88,-1.56,Ridge or sawgrass and emergent marsh,0.02,0.13,-0.04,6.0,USGS-251740080311200
+Chatham_River_near_the_Watson_Place,USGS,25.70944,-81.24944,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.4,,,,,,USGS-02290888
+CN,ENP,25.42,-80.94222,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.48,,,,,,
+CP,ENP,25.2275,-80.70388,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.54,Slough or open water,-1.49,-1.42,-1.58,6.0,
+CR2,ENP,25.49861,-80.62166,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.52,Other (mostly wetland shrub and wetland forested),4.12,4.55,3.12,6.0,
+CR3,ENP,25.49666,-80.66277,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.52,Wet prairie,4.03,4.26,3.91,5.0,
+CT27R,ENP,25.30083,-80.48861,Everglades National Park,Discontinued,1991q1 - 2024q4,NAVD88,-1.55,Ridge or sawgrass and emergent marsh,0.21,0.26,0.14,6.0,
+CT50R,ENP,25.31277,-80.52083,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.56,Ridge or sawgrass and emergent marsh,0.32,0.52,0.18,6.0,
+CV5NR,ENP,25.30222,-80.4875,Everglades National Park,Discontinued,1991q1 - 2024q4,NAVD88,-1.55,Slough or open water,-4.25,-3.04,-4.89,3.0,
+CY2,ENP,25.3275,-80.68277,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Other (mostly wetland shrub and wetland forested),1.05,1.11,1.0,4.0,
+CY3,ENP,25.32777,-80.75055,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,0.7,0.84,0.54,6.0,
+DO1,ENP,25.37194,-80.69083,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,1.48,1.67,1.31,6.0,
+DO2,ENP,25.38833,-80.74416,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Other (mostly wetland shrub and wetland forested),1.83,1.91,1.75,6.0,
+E112,ENP,25.42388,-80.60972,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,2.43,2.72,1.98,6.0,
+E146,ENP,25.25255,-80.66626,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.54,Ridge or sawgrass and emergent marsh,-0.95,-0.83,-1.02,6.0,
+East_Side_Creek,USGS,25.13696,-81.06438,Everglades National Park,Yes,No,NAVD88,-1.44,,,,,,USGS-250802081035500
+EDEN_1,USGS,25.86055,-80.895,Big Cypress National Preserve,Discontinued,1991q1 - 2012q4,NAVD88,-1.47,Wet prairie,7.06,7.15,6.99,6.0,USGS-255138080534201
+EDEN_10,USGS,25.78527,-80.61722,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.54,Ridge or sawgrass and emergent marsh,4.87,5.02,4.69,6.0,USGS-254707080370201
+EDEN_11,USGS,26.37638,-80.45527,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.45,Ridge or sawgrass and emergent marsh,11.04,11.18,10.98,6.0,USGS-262258080273501
+EDEN_12,USGS,26.01166,-80.58805,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.49,Slough or open water,5.59,5.77,5.44,6.0,USGS-260042080351701
+EDEN_13,USGS,26.17638,-80.37138,Water Conservation Area 2B,Yes,1991q1 - current,NAVD88,-1.53,Ridge or sawgrass and emergent marsh,7.26,7.55,6.87,6.0,USGS-261035080221701
+EDEN_14,USGS,26.06944,-80.7575,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.47,Slough or open water,7.96,8.09,7.79,6.0,USGS-260410080452701
+EDEN_3,USGS,25.51212,-80.93315,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.47,Ridge or sawgrass and emergent marsh,-0.18,-0.12,-0.25,6.0,USGS-253044080555900
+EDEN_4,USGS,26.09333,-80.50694,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.48,Slough or open water,5.77,5.94,5.45,6.0,USGS-260536080302501
+EDEN_5,USGS,26.12361,-80.75277,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.46,Wet prairie,7.9,7.94,7.84,6.0,USGS-260725080451001
+EDEN_6,USGS,26.06527,-80.90388,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.45,Wet prairie,9.05,9.09,9.02,6.0,USGS-260355080541401
+EDEN_7,USGS,25.95222,-80.49861,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.52,Slough or open water,4.84,4.9,4.8,3.0,USGS-255708080295501
+EDEN_8,USGS,25.86666,-80.68055,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.51,Slough or open water,5.73,5.93,5.61,6.0,USGS-255200080405001
+EDEN_9,USGS,26.22194,-80.59222,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.46,Ridge or sawgrass and emergent marsh,8.11,8.27,7.97,6.0,USGS-261319080353201
+EP1R,ENP,25.28747,-80.45312,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,-0.88,,,1.0,
+EPSW,ENP,25.27138,-80.50805,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.53,Other (mostly wetland shrub and wetland forested),-0.21,-0.15,-0.36,6.0,
+EVER4,USGS,25.33875,-80.54666,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.57,Ridge or sawgrass and emergent marsh,-0.5,-0.43,-0.57,6.0,USGS-252036080324300
+EVER5A,USGS,25.28611,-80.57255,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.57,N/A,-0.62,,,1.0,USGS-251716080342100
+EVER5B,USGS,25.28838,-80.56927,Everglades National Park,Discontinued,No,NAVD88,-1.57,,,,,,USGS-251724080341400
+EVER6,ENP,25.29694,-80.51138,Everglades National Park,Discontinued,1991q1 - 2024q4,NAVD88,-1.54,Ridge or sawgrass and emergent marsh,0.34,0.43,0.29,6.0,
+EVER7,ENP,25.30861,-80.54222,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.54,Ridge or sawgrass and emergent marsh,0.51,0.63,0.42,6.0,
+EVER8,ENP,25.345,-80.47833,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.54,N/A,-0.21,,,1.0,
+G-1251,USGS,25.32108,-80.56575,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.58,N/A,1.62,,,1.0,USGS-251922080340701
+G-1488,USGS,25.81852,-80.48233,Pennsuco Wetlands,Discontinued,1991q1 - 2021q3,NAVD88,-1.55,N/A,5.85,,,1.0,USGS-254830080284201
+G-1502,USGS,25.61572,-80.58294,Everglades National Park,No,No,NAVD88,-1.56,N/A,6.72,,,1.0,USGS-252656080350301
+G-3272,USGS,25.66494,-80.53891,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.56,N/A,5.44,,,1.0,USGS-253952080321501
+G-3273,SFWMD,25.63038,-80.57589,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.56,N/A,5.21,,,1.0,
+G-3437,USGS,25.567,-80.56708,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.27,,,1.0,USGS-253400080340401
+G-3567,USGS,25.90005,-80.43583,Pennsuco Wetlands,Yes,1991q1 - current,NAVD88,-1.54,N/A,5.06,,,1.0,USGS-255358080260901
+G-3574,USGS,25.74636,-80.49788,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,4.65,,,1.0,USGS-254446080295501
+G-3575,USGS,25.70211,-80.49619,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.05,,,1.0,USGS-254206080294701
+G-3576,USGS,25.74583,-80.51425,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.05,,,1.0,USGS-254442080305201
+G-3577,USGS,25.70261,-80.50055,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.05,,,1.0,USGS-254207080300201
+G-3578,USGS,25.70277,-80.51333,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.05,,,1.0,USGS-254210080304801
+G-3626,USGS,25.61859,-80.51127,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.75,,,1.0,USGS-253708080304201
+G-3628,USGS,25.59411,-80.53465,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,5.55,,,1.0,USGS-253539080320501
+G-3676,USGS,25.78763,-80.42386,Pennsuco Wetlands,Yes,1991q1 - current,NAVD88,-1.57,N/A,6.73,,,1.0,USGS-254720080253002
+G-3761,USGS,25.84169,-80.43352,Pennsuco Wetlands,Yes,1991q1 - current,NAVD88,-1.55,N/A,3.25,,,1.0,USGS-255035080255402
+G-3777,USGS,25.25255,-80.66626,Everglades National Park,Yes,No,NAVD88,-1.55,,,,,,USGS-251457080395802
+G-3818,USGS,25.84355,-80.45119,Pennsuco Wetlands,Yes,1991q1 - current,NAVD88,-1.54,N/A,3.56,,,1.0,USGS-255036080270501
+G-596,USGS,25.638,-80.51197,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,N/A,6.45,,,1.0,USGS-253937080304001
+G-620,USGS,25.65611,-80.76644,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,N/A,5.29,,,1.0,USGS-254000080460001
+G-975,USGS,25.87,-80.45647,Pennsuco Wetlands,Yes,1991q1 - current,NAVD88,-1.54,N/A,5.86,,,1.0,USGS-255208080274001
+G119_H,SFWMD,25.76111,-80.4775,Tamiami Canal,Discontinued,No,NAVD88,-1.59,,,,,,
+G119_T,SFWMD,25.76111,-80.47694,Tamiami Canal,Discontinued,No,NAVD88,-1.59,,,,,,
+G211_H,SFWMD,25.66,-80.49777,L31N Canal,Yes,No,NAVD88,-1.54,,,,,,
+G211_T,SFWMD,25.65916,-80.49777,L31N Canal,Yes,No,NAVD88,-1.54,,,,,,
+G251_T,SFWMD,26.60006,-80.43977,Water Conservation Area 1,Yes,No,NAVD88,-1.48,Canal,,,,,
+G300_T,SFWMD,26.67694,-80.36333,L40 Canal,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+G301_T,SFWMD,26.67527,-80.38027,L7 Canal,Yes,No,NAVD88,-1.48,,,,,,
+G338_T,SFWMD,26.47004,-80.44535,Water Conservation Area 1,Yes,No,NAVD88,-1.48,Canal,,,,,
+G339_H,SFWMD,26.46333,-80.4525,L6 Canal,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+G339_T,SFWMD,26.46333,-80.45277,L6 Canal,Yes,2000q1 - current,NAVD88,-1.48,,,,,,
+G737_T,SFWMD,25.41805,-80.57361,L31W Canal,Yes,2018q4 - current,NAVD88,-1.51,,,,,,
+Harney_River,USGS,25.43055,-81.08595,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.44,,,,,,USGS-252551081050900
+Joe_Bay_2E,USGS,25.23262,-80.52486,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251355080312800
+L28S1,SFWMD,26.09388,-80.84277,L28 Canal,Discontinued,1991q1 - 2025q3,NAVD88,-1.46,,,,,,
+L28S2,SFWMD,26.09388,-80.83472,L28 Canal,Discontinued,1991q1 - 2025q3,NAVD88,-1.46,,,,,,
+L28_GAP,SFWMD,26.12444,-80.98333,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.42,Slough or open water,10.12,10.21,9.8,6.0,
+L28_GAPG1,SFWMD,26.12364,-80.98398,Big Cypress National Preserve,Yes,No,NAVD88,-1.42,,,,,,
+L31NN,SFWMD,25.74625,-80.49794,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,
+L31NS,SFWMD,25.70197,-80.49624,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,
+L31N_1,USGS,25.74633,-80.49763,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,USGS-022907647
+L31N_3,USGS,25.71758,-80.49655,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,USGS-02290765
+L31N_4,USGS,25.70216,-80.49597,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,USGS-02290766
+L31N_5,USGS,25.68583,-80.49722,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,USGS-02290767
+L31N_7,USGS,25.66338,-80.49816,L31N Canal,Yes,No,NAVD88,-1.56,,,,,,USGS-02290768
+L31W,ENP,25.43694,-80.58972,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Canal,,,,,
+LOOP1_H,SFWMD,25.76138,-80.90777,Big Cypress National Preserve,Discontinued,1991q1 - 2012q4,NAVD88,-1.48,,,,,,
+LOOP1_T,SFWMD,25.76111,-80.90777,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+LOOP2_H,SFWMD,25.74666,-80.95388,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.47,,,,,,
+LOOP2_T,SFWMD,25.74666,-80.95416,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.47,,,,,,
+Lopez_River_Near_Lopez_Campsite,USGS,25.79166,-81.29944,Coast of Gulf of Mexico,Discontinued,No,NAVD88,-1.38,,,,,,USGS-02290942
+Lostmans_River_below_Second_Bay,USGS,25.55583,-81.16444,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.42,,,,,,USGS-02290918
+Manatee_Bay_Creek,USGS,25.26421,-80.42018,Everglades National Park,Yes,No,NAVD88,-1.54,,,,,,USGS-251549080251200
+McCormick_Creek_at_mouth,USGS,25.16819,-80.73358,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.52,,,,,,USGS-251003080435500
+MET-1,USGS,25.72027,-80.58833,Everglades National Park,Discontinued,1991q1 - 2011q4,NAVD88,-1.55,Ridge or sawgrass and emergent marsh,4.3,4.41,4.24,6.0,USGS-254313080351700
+MO-214,USGS,25.61225,-81.02526,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.45,Wet prairie,-0.05,0.07,-0.21,6.0,USGS-253644081013001
+MO-215,USGS,25.4724,-80.84821,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.52,Ridge or sawgrass and emergent marsh,-0.32,-0.24,-0.49,6.0,USGS-252820080505401
+MO-216,USGS,25.72896,-81.16433,Big Cypress National Preserve,Yes,2000q1 - current,NAVD88,-1.42,Wet prairie,-0.07,0.02,-0.16,7.0,USGS-254344081095101
+Mud_Creek_at_mouth,USGS,25.2033,-80.58411,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251209080350100
+NCL,ENP,25.2425,-80.74444,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.53,Slough or open water,-1.29,-1.22,-1.4,6.0,
+NESRS1,USGS,25.69194,-80.63444,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.53,Ridge or sawgrass and emergent marsh,4.33,4.36,4.27,6.0,USGS-254130080380500
+NESRS2,USGS,25.71972,-80.55722,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.54,Ridge or sawgrass and emergent marsh,4.29,4.49,4.19,6.0,USGS-254315080331500
+NESRS3,SFWMD,25.74055,-80.50444,Everglades National Park,Discontinued,No,NAVD88,-1.56,Ridge or sawgrass and emergent marsh,4.4,4.43,4.33,6.0,
+NESRS4,USGS,25.64,-80.65277,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.52,Ridge or sawgrass and emergent marsh,4.14,4.23,4.02,6.0,USGS-253828080391100
+NESRS5,USGS,25.63194,-80.66166,Everglades National Park,Discontinued,1991q1 - 2011q4,NAVD88,-1.52,Ridge or sawgrass and emergent marsh,4.41,4.55,4.34,6.0,USGS-253753080393600
+New_River_at_Sunday_Bay,USGS,25.79777,-81.25527,Coast of Gulf of Mexico,Discontinued,No,,,,,,,,USGS-02290940
+NMP,ENP,25.25385,-80.79813,Coast of Gulf of Mexico,Yes,1991q1 - current,NAVD88,-1.52,N/A,-0.32,,,1.0,
+NORTH_CA1,USGS,26.59388,-80.35361,Water Conservation Area 1,Yes,1991q1 - current,NAVD88,-1.44,Wet prairie,13.11,13.23,12.95,6.0,USGS-263537080211400
+North_River_Upstream_of_Cutoff,USGS,25.33861,-80.91305,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.5,,,,,,USGS-022908205
+NP201,ENP,25.71666,-80.71944,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,5.41,5.53,5.32,6.0,
+NP202,ENP,25.66194,-80.70861,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,3.8,3.88,3.73,6.0,
+NP203,ENP,25.62277,-80.73861,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,3.13,3.37,3.01,6.0,
+NP205,ENP,25.68861,-80.84777,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.5,Wet prairie,4.51,4.65,4.28,6.0,
+NP206,ENP,25.54416,-80.67194,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.53,Ridge or sawgrass and emergent marsh,4.01,4.23,3.36,6.0,
+NP44,ENP,25.43333,-80.72027,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.49,Upland,2.86,3.04,2.59,6.0,
+NP46,ENP,25.31833,-80.79583,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,-0.07,-0.01,-0.15,6.0,
+NP62,ENP,25.43833,-80.78277,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Other (mostly wetland shrub and wetland forested),0.99,,,1.0,
+NP67,ENP,25.32944,-80.65027,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Other (mostly wetland shrub and wetland forested),0.34,0.54,-0.08,6.0,
+NP72,ENP,25.39472,-80.70305,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,Upland,2.85,,,1.0,
+NR,ENP,25.33805,-80.91138,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.5,,,,,,
+NTS1,ENP,25.43666,-80.59277,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,2.9,3.32,2.01,6.0,
+NTS10,ENP,25.46027,-80.605,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,3.79,3.89,3.71,6.0,
+NTS14,ENP,25.41638,-80.63861,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.57,N/A,3.48,,,1.0,
+NTS18,ENP,25.48388,-80.56638,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.55,Other (mostly wetland shrub and wetland forested),3.62,,,1.0,
+NWWF,USGS,25.89111,-80.42027,Pennsuco Wetlands,Yes,No,NAVD88,-1.54,,,,,,USGS-02287497
+OKAL29,SFWMD,26.205,-81.34583,Big Cypress National Preserve,Yes,No,NAVD88,-1.34,,,,,,
+OL,ENP,25.26361,-80.61305,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,-0.39,-0.35,-0.41,6.0,
+OT,ENP,25.57861,-80.96444,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.5,Wet prairie,0.05,0.11,-0.04,6.0,
+P33,ENP,25.61388,-80.70222,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,3.92,4.04,3.81,6.0,
+P34,ENP,25.6075,-80.94083,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.5,Wet prairie,0.69,0.84,0.56,6.0,
+P35,ENP,25.45972,-80.86444,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,-0.23,-0.18,-0.34,6.0,
+P36,ENP,25.52722,-80.79555,Everglades National Park,Discontinued,1991q1 - 2024q4,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,1.74,1.88,1.65,6.0,
+P37,ENP,25.28416,-80.68833,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,-0.24,-0.12,-0.31,6.0,
+P38,ENP,25.36944,-80.83333,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,-0.48,-0.43,-0.53,6.0,
+R127,ENP,25.35305,-80.60611,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.57,Wet prairie,0.08,0.11,0.0,6.0,
+R3110,ENP,25.44611,-80.62611,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,3.65,3.73,3.41,6.0,
+Raulerson_Brothers_Canal,USGS,25.18765,-81.13277,Everglades National Park,Yes,No,NAVD88,-1.43,,,,,,USGS-251115081075800
+RG1,ENP,25.58138,-80.60777,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.52,Wet prairie,3.76,3.99,3.49,6.0,
+RG2,ENP,25.5425,-80.60583,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Wet prairie,4.61,4.86,4.3,6.0,
+RG3,ENP,25.54436,-80.57511,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.57,N/A,5.09,,,1.0,
+S10A_H,USGS,26.36,-80.3125,L39 Canal,Yes,1991q1 - current,NAVD88,-1.49,,,,,,USGS-262100080190001
+S10A_T,USGS,26.35916,-80.31277,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.49,,,,,,USGS-262100080190001
+S10C_H,USGS,26.37166,-80.3525,L39 Canal,Yes,1991q1 - current,NAVD88,-1.47,,,,,,USGS-262200080210001
+S10C_T,USGS,26.37111,-80.3525,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.47,,,,,,USGS-262200080210001
+S10D_H,USGS,26.38861,-80.38166,L39 Canal,Yes,1991q1 - current,NAVD88,-1.46,,,,,,USGS-262300080220001
+S10D_T,USGS,26.38833,-80.38194,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.46,,,,,,USGS-262300080220001
+S11A_H,USGS,26.17694,-80.44833,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,USGS-261150080270001
+S11A_T,USGS,26.17694,-80.44916,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,USGS-261150080270001
+S11B_H,USGS,26.2025,-80.45388,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,USGS-261200080275001
+S11B_T,USGS,26.2025,-80.455,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,USGS-261200080275001
+S11C_H,USGS,26.22972,-80.45972,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,USGS-261300080280001
+S11C_T,USGS,26.22944,-80.46083,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,USGS-261300080280001
+S12A_H,USGS,25.76222,-80.82111,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.51,,,,,,USGS-254543080491101
+S12A_T,USGS,25.76138,-80.82111,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,,,,,,USGS-254543080491101
+S12B_H,USGS,25.76222,-80.76944,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.51,,,,,,USGS-02289019
+S12B_T,USGS,25.76166,-80.76944,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,,,,,,USGS-02289019
+S12C_H,USGS,25.76222,-80.72694,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.51,,,,,,USGS-02289041
+S12C_T,USGS,25.76166,-80.72694,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,,,,,,USGS-02289041
+S12D_H,USGS,25.76222,-80.68166,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.52,,,,,,USGS-254543080405401
+S12D_T,USGS,25.76166,-80.68194,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.52,,,,,,USGS-254543080405401
+S140_H,SFWMD,26.17166,-80.82777,L28 Canal,Yes,1991q1 - current,NAVD88,-1.45,,,,,,
+S140_T,SFWMD,26.17166,-80.82722,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.45,,,,,,
+S141_H,SFWMD,26.15055,-80.44222,Water Conservation Area 2B,No,1991q1 - current,NAVD88,-1.57,,,,,,
+S141_T,SFWMD,26.15083,-80.4425,L38E Canal,No,1991q1 - current,NAVD88,-1.57,,,,,,
+S142_H,SFWMD,26.16,-80.44638,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+S142_T,SFWMD,26.16027,-80.44472,L38E Canal,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+S143_T,SFWMD,26.17611,-80.44833,L38E Canal,Yes,1991q1 - current,NAVD88,-1.49,,,,,,
+S144_H,SFWMD,26.21833,-80.39777,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+S144_T,SFWMD,26.21805,-80.39777,Water Conservation Area 2B,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+S145_H,SFWMD,26.22194,-80.36583,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+S145_T,SFWMD,26.22166,-80.36583,Water Conservation Area 2B,Discontinued,1991q1 - 2025q3,NAVD88,-1.48,,,,,,
+S146_H,SFWMD,26.22555,-80.33361,Water Conservation Area 2A,Discontinued,1991q1 - 2025q3,NAVD88,-1.48,,,,,,
+S146_T,SFWMD,26.22527,-80.33333,Water Conservation Area 2B,Yes,1991q1 - current,NAVD88,-1.48,,,,,,
+S150_T,SFWMD,26.33472,-80.53944,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.46,,,,,,
+S151_H,SFWMD,26.01166,-80.51,Miami Canal,Yes,1991q1 - current,NAVD88,-1.54,,,,,,
+S151_T,SFWMD,26.01111,-80.50972,Miami Canal,Yes,No,NAVD88,-1.54,,,,,,
+S175_H,SFWMD,25.41805,-80.57388,L31W Canal,Discontinued,1991q1 - 2018q3,NAVD88,-1.56,,,,,,
+S175_T,SFWMD,25.4175,-80.57388,L31W Canal,Discontinued,No,NAVD88,-1.56,,,,,,
+S18C_T,USGS,25.33027,-80.52527,C111 Canal,Yes,1991q1 - current,NAVD88,-1.56,,,,,,USGS-02290769
+S190_H,SFWMD,26.28416,-80.96805,North Feeder Canal,Yes,No,NAVD88,-1.57,,,,,,
+S190_T,SFWMD,26.28333,-80.96777,L28 Interceptor Canal,Yes,1991q1 - current,NAVD88,-1.57,,,,,,
+S31_H,SFWMD,25.9425,-80.44055,Miami Canal,Yes,No,NAVD88,-1.55,,,,,,
+S332B_T,SFWMD,25.54944,-80.56055,Everglades National Park,Discontinued,No,NAVD88,-1.58,,,,,,
+S332D_T,SFWMD,25.48305,-80.56416,L31W Canal,Yes,No,NAVD88,-1.54,,,,,,
+S332_T,SFWMD,25.42194,-80.59055,Everglades National Park,Discontinued,2000q1 - 2014q1,NAVD88,-1.55,,,,,,
+S333_H,SFWMD,25.76194,-80.67416,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.54,,,,,,
+S333_T,SFWMD,25.76166,-80.67305,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.54,,,,,,
+S334_H,SFWMD,25.76138,-80.50277,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.56,,,,,,
+S334_T,SFWMD,25.76138,-80.50138,Tamiami Canal,Yes,1991q1 - current,NAVD88,-1.56,,,,,,
+S335_H,SFWMD,25.77611,-80.48305,L30 Canal,Yes,No,NAVD88,-1.56,,,,,,
+S335_T,SFWMD,25.77555,-80.48305,L30 Canal,Yes,No,NAVD88,-1.56,,,,,,
+S336_H,SFWMD,25.76111,-80.49722,Tamiami Canal,Yes,No,NAVD88,-1.56,,,,,,
+S336_T,SFWMD,25.76111,-80.49666,Tamiami Canal,Yes,No,NAVD88,-1.56,,,,,,
+S337_T,SFWMD,25.94166,-80.44111,L30 Canal,Yes,No,NAVD88,-1.43,,,,,,
+S339_H,SFWMD,26.21777,-80.69083,Miami Canal,Yes,No,NAVD88,-1.45,,,,,,
+S339_T,SFWMD,26.21694,-80.69027,Miami Canal,Yes,No,NAVD88,-1.45,,,,,,
+S340_H,SFWMD,26.11916,-80.61333,Miami Canal,Yes,No,NAVD88,-1.34,,,,,,
+S340_T,SFWMD,26.11833,-80.6125,Miami Canal,Yes,No,NAVD88,-1.34,,,,,,
+S343A_H,SFWMD,25.78916,-80.85527,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.54,,,,,,
+S343A_T,SFWMD,25.78888,-80.85555,L28 Canal,Yes,1991q1 - current,NAVD88,-1.54,,,,,,
+S343B_H,SFWMD,25.77833,-80.84388,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.53,,,,,,
+S343B_T,SFWMD,25.77805,-80.84416,L28 Canal,Yes,1991q1 - current,NAVD88,-1.53,,,,,,
+S344_H,SFWMD,25.91888,-80.83638,Water Conservation Area 3A,Discontinued,1991q1 - 2025q3,NAVD88,-1.47,,,,,,
+S344_T,SFWMD,25.91888,-80.83666,Big Cypress National Preserve,Discontinued,1991q1 - 2025q3,NAVD88,-1.47,,,,,,
+S34E_H,SFWMD,26.15027,-80.4425,L38E Canal,Yes,2019q2 - current,NAVD88,-1.49,,,,,,
+S34_H,SFWMD,26.15055,-80.4425,L38E Canal,Discontinued,1991q1 - 2019q1,NAVD88,-1.5,,,,,,
+S380_H,SFWMD,25.76138,-80.44833,Pennsuco Wetlands,Yes,No,NAVD88,-1.56,,,,,,
+S39_H,SFWMD,26.35583,-80.29805,L39 Canal,Yes,1991q1 - current,NAVD88,-1.54,,,,,,
+S7_T,SFWMD,26.33527,-80.53666,L38E Canal,Yes,1991q1 - current,NAVD88,-1.46,,,,,,
+S8_T,SFWMD,26.33111,-80.77416,Miami Canal,Yes,1991q1 - current,NAVD88,-1.44,,,,,,
+S9A_T,SFWMD,26.06138,-80.44388,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.4,,,,,,
+Shark_River_Below_Gunboat_Island,USGS,25.37493,-81.03669,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.44,,,,,,USGS-252230081021300
+SITE_17,USGS,26.28666,-80.41083,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.49,Wet prairie,9.27,9.59,9.09,6.0,USGS-262240080258001
+SITE_19,USGS,26.28147,-80.30663,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.47,Exotics and cattail,9.68,10.01,9.49,6.0,USGS-261710080190001
+SITE_62,USGS,26.17472,-80.75111,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.46,Ridge or sawgrass and emergent marsh,8.39,8.62,8.2,6.0,USGS-261023080443001
+SITE_63,USGS,26.18888,-80.53083,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.47,Exotics and cattail,7.51,7.75,7.3,6.0,USGS-261117080315201
+SITE_64,USGS,25.97555,-80.66916,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.52,Slough or open water,6.97,7.2,6.73,6.0,USGS-255828080401301
+SITE_65,USGS,25.81388,-80.71983,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.58,Slough or open water,5.86,6.0,5.67,6.0,USGS-254848080432001
+SITE_69E,USGS,25.90666,-80.58877,Water Conservation Area 3B,Yes,No,NAVD88,-1.66,,,,,,USGS-255300080370001
+SITE_69W,USGS,25.90686,-80.58919,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.52,Canal,,,,,USGS-255300080370001
+SITE_7,USGS,26.51972,-80.34694,Water Conservation Area 1,Yes,1991q1 - current,NAVD88,-1.46,Slough or open water,13.55,13.66,13.33,6.0,USGS-263180080205001
+SITE_71,USGS,25.88472,-80.55666,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.57,Ridge or sawgrass and emergent marsh,5.06,5.12,4.99,6.0,USGS-255250080335001
+SITE_76,USGS,26.00777,-80.4825,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.5,Ridge or sawgrass and emergent marsh,5.32,5.74,5.14,6.0,USGS-260037080303401
+SITE_8C,USGS,26.49927,-80.22211,Water Conservation Area 1,Yes,1991q1 - current,NAVD88,-1.47,Canal,,,,,USGS-263000080120001
+SITE_8T,USGS,26.49972,-80.23472,Water Conservation Area 1,Yes,1991q1 - current,NAVD88,-1.47,Wet prairie,13.52,13.57,13.45,6.0,USGS-263050080145001
+SITE_9,USGS,26.4598,-80.29052,Water Conservation Area 1,Yes,1991q1 - current,NAVD88,-1.48,Slough or open water,13.22,13.81,12.61,6.0,USGS-262750080175001
+SITE_99,USGS,26.13644,-80.36708,Water Conservation Area 2B,Yes,1991q1 - current,NAVD88,-1.54,Wet prairie,4.84,5.18,4.62,7.0,USGS-260810080222001
+SOUTH_CA1,USGS,26.42138,-80.33786,Water Conservation Area 1,Yes,1991q1 - current,NAVD88,-1.48,Slough or open water,11.05,11.14,10.95,6.0,USGS-262528080202700
+SP,ENP,25.38861,-80.79722,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.54,N/A,0.86,,,1.0,
+SPARO,ENP,25.73413,-80.82904,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.49,N/A,5.49,,,1.0,
+SR1,ENP,25.3788,-80.8115,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.53,N/A,-0.17,,,1.0,
+SRS1,USGS,25.79861,-80.57833,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.54,Canal,1.1,1.79,0.51,3.0,USGS-254754080344300
+Stillwater_Creek,USGS,25.2283,-80.48594,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251341080291200
+Tamiami_Canal_40-Mile_Bend_to_Monroe,USGS,25.85138,-80.98055,Big Cypress National Preserve,Discontinued,1991q1 - 2025q2,NAVD88,-1.46,Canal,6.12,6.61,5.4,5.0,USGS-02288900
+Tamiami_Canal_Monroe_to_Carnestown,USGS,25.88734,-81.26183,Big Cypress National Preserve,Yes,1991q1 - current,NAVD88,-1.39,Canal,,,,,USGS-02288800
+Taylor_River_at_mouth,USGS,25.19059,-80.63905,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251127080382100
+Taylor_Slough_wetland_at_E146,USGS,25.25255,-80.66626,Everglades National Park,Discontinued,1991q1 - 2011q4,NAVD88,-1.55,N/A,-1.02,,,1.0,USGS-251457080395800
+TE,ENP,25.40805,-80.96416,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.47,,,,,,
+TI-8,USGS,25.8325,-80.54111,Water Conservation Area 3B,Discontinued,1991q1 - 2012q4,NAVD88,-1.54,Slough or open water,4.16,4.3,4.04,6.0,USGS-254957080322801
+TI-9,USGS,25.83722,-80.59944,Water Conservation Area 3B,Yes,1991q1 - current,NAVD88,-1.53,Slough or open water,4.78,5.0,4.35,5.0,USGS-255014080355801
+TMC,ENP,25.61388,-80.87222,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.49,Ridge or sawgrass and emergent marsh,2.61,2.67,2.52,6.0,
+Trout_Creek_at_mouth,USGS,25.2149,-80.5335,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251253080320100
+TSB,ENP,25.40297,-80.6073,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.51,Ridge or sawgrass and emergent marsh,1.43,1.61,1.29,6.0,
+TSH,ENP,25.31083,-80.63055,Everglades National Park,Yes,1991q1 - current,NAVD88,-1.56,N/A,-0.15,,,1.0,
+Turner_River_nr_Chokoloskee_Island,USGS,25.82888,-81.34138,Coast of Gulf of Mexico,Yes,No,,,,,,,,USGS-02290930
+Upstream_Broad_River,USGS,25.50129,-80.93222,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.47,,,,,,USGS-253047080555600
+Upstream_Lostmans_River,USGS,25.56585,-80.99686,Coast of Gulf of Mexico,Discontinued,No,NAVD88,-1.45,,,,,,USGS-253357080594100
+Upstream_North_River,USGS,25.35805,-80.9,Coast of Gulf of Mexico,Discontinued,No,NAVD88,-1.51,,,,,,USGS-252019080544800
+Upstream_Taylor_River,USGS,25.21029,-80.64766,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251241080385300
+USSO_O,SFWMD,26.33008,-80.882,L28 Canal,Discontinued,No,NAVD88,-1.42,,,,,,
+USSO_T,SFWMD,26.33032,-80.88193,L28 Canal,Yes,No,NAVD88,-1.42,,,,,,
+W11,USGS,25.94277,-80.75,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.49,Slough or open water,6.92,7.3,6.22,6.0,USGS-255634080450001
+W14,USGS,25.93722,-80.66833,Water Conservation Area 3A,Discontinued,1991q1 - 2012q4,NAVD88,-1.5,Other (mostly wetland shrub and wetland forested),7.24,7.61,7.09,6.0,USGS-255614080400601
+W15,USGS,26.01416,-80.67777,Water Conservation Area 3A,Discontinued,1991q1 - 2012q4,NAVD88,-1.48,Slough or open water,7.74,7.9,7.55,6.0,USGS-260051080404001
+W18,USGS,26.00194,-80.77888,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.47,Ridge or sawgrass and emergent marsh,7.7,7.87,7.53,6.0,USGS-260007080464401
+W2,USGS,25.79972,-80.80888,Water Conservation Area 3A,Yes,1991q1 - current,NAVD88,-1.5,Ridge or sawgrass and emergent marsh,6.54,6.64,6.4,6.0,USGS-254759080483201
+W5,USGS,25.78916,-80.69527,Water Conservation Area 3A,Discontinued,1991q1 - 2012q4,NAVD88,-1.52,Slough or open water,6.1,6.18,6.03,6.0,USGS-254721080414301
+WC2A159,SFWMD,26.38,-80.445,Water Conservation Area 2A,Yes,No,NAVD88,-1.46,,,,,,
+WC2AN1,SFWMD,26.44775,-80.45608,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.46,Ridge or sawgrass and emergent marsh,10.9,11.1,10.8,6.0,
+WC2AS1,SFWMD,26.39022,-80.49252,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.46,Ridge or sawgrass and emergent marsh,11.1,11.2,11.0,6.0,
+WCA1ME,SFWMD,26.51083,-80.31,Water Conservation Area 1,Discontinued,1991q1 - 2013q1,NAVD88,-1.47,Slough or open water,13.7,13.95,13.53,6.0,
+WCA2E1,SFWMD,26.35194,-80.35277,Water Conservation Area 2A,Discontinued,1991q1 - 2012q3,NAVD88,-1.57,Exotics and cattail,10.33,10.39,10.29,6.0,
+WCA2E4,SFWMD,26.30972,-80.35638,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.56,Exotics and cattail,10.35,10.37,10.33,6.0,
+WCA2F1,SFWMD,26.36,-80.36972,Water Conservation Area 2A,Discontinued,1991q1 - 2014q4,NAVD88,-1.54,Exotics and cattail,10.56,10.74,10.38,6.0,
+WCA2F4,SFWMD,26.31722,-80.38472,Water Conservation Area 2A,Yes,1991q1 - current,NAVD88,-1.55,Exotics and cattail,10.38,10.53,10.31,6.0,
+WCA2RT,SFWMD,26.33,-80.50972,Water Conservation Area 2A,Discontinued,1991q1 - 2011q3,NAVD88,-1.53,Exotics and cattail,7.71,7.77,7.65,6.0,
+WCA2U1,,,,,,,,,,,,,,
+WCA2U3,,,,,,,,,,,,,,
+West_Highway_Creek,USGS,25.2421,-80.44757,Coast of Florida Bay,Yes,1991q1 - current,NAVD88,-1.54,,,,,,USGS-251433080265000
+WFEED_O,SFWMD,26.3025,-81.07444,North Feeder Canal,Yes,No,NAVD88,-1.38,,,,,,
+WW,ENP,25.585,-81.04388,Coast of Gulf of Mexico,Yes,No,NAVD88,-1.44,,,,,,

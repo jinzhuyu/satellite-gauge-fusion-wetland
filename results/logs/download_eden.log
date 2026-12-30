@@ -1,0 +1,80 @@
+﻿stations listed: 314
+  station agency  ...  ground_n_meas             usgs_link
+0   2A300  SFWMD  ...            6.0                  None
+1    3A-5   USGS  ...            6.0  USGS-260324080421900
+2    3A10  SFWMD  ...            6.0                  None
+3    3A11  SFWMD  ...            6.0                  None
+4    3A12  SFWMD  ...            6.0                  None
+
+[5 rows x 15 columns] 
+with ground elev: 167
+ok 0 ['2A300', '3A-5', '3A10', '3A11', '3A12', '3A9', '3AN1W1', '3AN1_GW4', '3ANE', '3ANE_GW'] 126 KB
+ok 10 ['3ANW', '3ANW_GW', '3AS', '3AS3W1', '3AS3_GW', '3ASW', '3B-SE', '3BS1W1', '3BS1_GW2', 'A13'] 144 KB
+ok 20 ['Alligator_Creek', 'ANGEL', 'Barron_River', 'BARW4', 'BARW6A', 'BCA1', 'BCA10', 'BCA11', 'BCA12', 'BCA13'] 144 KB
+ok 30 ['BCA14', 'BCA15', 'BCA16', 'BCA17', 'BCA18', 'BCA19', 'BCA2', 'BCA20', 'BCA3', 'BCA4'] 165 KB
+ok 40 ['BCA5', 'BCA8', 'BCA9', 'Bottle_Creek_at_Rookery_Branch', 'BR', 'Broad_River_near_the_Cutoff', 'C111_wetland_east_of_FIU_LTER_TSPH5', 'Chatham_River_near_the_Watson_Place', 'CN', 'CP'] 156 KB
+ok 50 ['CR2', 'CR3', 'CT27R', 'CT50R', 'CV5NR', 'CY2', 'CY3', 'DO1', 'DO2', 'E112'] 152 KB
+ok 60 ['E146', 'East_Side_Creek', 'EDEN_1', 'EDEN_10', 'EDEN_11', 'EDEN_12', 'EDEN_13', 'EDEN_14', 'EDEN_3', 'EDEN_4'] 140 KB
+ok 70 ['EDEN_5', 'EDEN_6', 'EDEN_7', 'EDEN_8', 'EDEN_9', 'EP1R', 'EPSW', 'EVER4', 'EVER5A', 'EVER5B'] 146 KB
+ok 80 ['EVER6', 'EVER7', 'EVER8', 'G-1251', 'G-1488', 'G-1502', 'G-3272', 'G-3273', 'G-3437', 'G-3567'] 153 KB
+ok 90 ['G-3574', 'G-3575', 'G-3576', 'G-3577', 'G-3578', 'G-3626', 'G-3628', 'G-3676', 'G-3761', 'G-3777'] 139 KB
+ok 100 ['G-3818', 'G-596', 'G-620', 'G-975', 'G119_H', 'G119_T', 'G211_H', 'G211_T', 'G251_T', 'G300_T'] 141 KB
+ok 110 ['G301_T', 'G338_T', 'G339_H', 'G339_T', 'G737_T', 'Harney_River', 'Joe_Bay_2E', 'L28S1', 'L28S2', 'L28_GAP'] 159 KB
+ok 120 ['L28_GAPG1', 'L31NN', 'L31NS', 'L31N_1', 'L31N_3', 'L31N_4', 'L31N_5', 'L31N_7', 'L31W', 'LOOP1_H'] 136 KB
+ok 130 ['LOOP1_T', 'LOOP2_H', 'LOOP2_T', 'Lopez_River_Near_Lopez_Campsite', 'Lostmans_River_below_Second_Bay', 'Manatee_Bay_Creek', 'McCormick_Creek_at_mouth', 'MET-1', 'MO-214', 'MO-215'] 131 KB
+ok 140 ['MO-216', 'Mud_Creek_at_mouth', 'NCL', 'NESRS1', 'NESRS2', 'NESRS3', 'NESRS4', 'NESRS5', 'New_River_at_Sunday_Bay', 'NMP'] 135 KB
+ok 150 ['NORTH_CA1', 'North_River_Upstream_of_Cutoff', 'NP201', 'NP202', 'NP203', 'NP205', 'NP206', 'NP44', 'NP46', 'NP62'] 160 KB
+ok 160 ['NP67', 'NP72', 'NR', 'NTS1', 'NTS10', 'NTS14', 'NTS18', 'NWWF', 'OKAL29', 'OL'] 168 KB
+ok 170 ['OT', 'P33', 'P34', 'P35', 'P36', 'P37', 'P38', 'R127', 'R3110', 'Raulerson_Brothers_Canal'] 145 KB
+ok 180 ['RG1', 'RG2', 'RG3', 'S10A_H', 'S10A_T', 'S10C_H', 'S10C_T', 'S10D_H', 'S10D_T', 'S11A_H'] 159 KB
+ok 190 ['S11A_T', 'S11B_H', 'S11B_T', 'S11C_H', 'S11C_T', 'S12A_H', 'S12A_T', 'S12B_H', 'S12B_T', 'S12C_H'] 146 KB
+ok 200 ['S12C_T', 'S12D_H', 'S12D_T', 'S140_H', 'S140_T', 'S141_H', 'S141_T', 'S142_H', 'S142_T', 'S143_T'] 142 KB
+ok 210 ['S144_H', 'S144_T', 'S145_H', 'S145_T', 'S146_H', 'S146_T', 'S150_T', 'S151_H', 'S151_T', 'S175_H'] 142 KB
+ok 220 ['S175_T', 'S18C_T', 'S190_H', 'S190_T', 'S31_H', 'S332B_T', 'S332D_T', 'S332_T', 'S333_H', 'S333_T'] 144 KB
+ok 230 ['S334_H', 'S334_T', 'S335_H', 'S335_T', 'S336_H', 'S336_T', 'S337_T', 'S339_H', 'S339_T', 'S340_H'] 144 KB
+ok 240 ['S340_T', 'S343A_H', 'S343A_T', 'S343B_H', 'S343B_T', 'S344_H', 'S344_T', 'S34E_H', 'S34_H', 'S380_H'] 142 KB
+ok 250 ['S39_H', 'S7_T', 'S8_T', 'S9A_T', 'Shark_River_Below_Gunboat_Island', 'SITE_17', 'SITE_19', 'SITE_62', 'SITE_63', 'SITE_64'] 165 KB
+retry 260 404 Client Error: Not Found for url: https://sofia.usgs.gov/eden/eve/eve_data/1798641442.zip
+ok 260 ['SITE_65', 'SITE_69E', 'SITE_69W', 'SITE_7', 'SITE_71', 'SITE_76', 'SITE_8C', 'SITE_8T', 'SITE_9', 'SITE_99'] 154 KB
+ok 270 ['SOUTH_CA1', 'SP', 'SPARO', 'SR1', 'SRS1', 'Stillwater_Creek', 'Tamiami_Canal_40-Mile_Bend_to_Monroe', 'Tamiami_Canal_Monroe_to_Carnestown', 'Taylor_River_at_mouth', 'Taylor_Slough_wetland_at_E146'] 157 KB
+ok 280 ['TE', 'TI-8', 'TI-9', 'TMC', 'Trout_Creek_at_mouth', 'TSB', 'TSH', 'Turner_River_nr_Chokoloskee_Island', 'Upstream_Broad_River', 'Upstream_Lostmans_River'] 135 KB
+ok 290 ['Upstream_North_River', 'Upstream_Taylor_River', 'USSO_O', 'USSO_T', 'W11', 'W14', 'W15', 'W18', 'W2', 'W5'] 117 KB
+retry 300 list index out of range
+retry 300 list index out of range
+retry 300 list index out of range
+retry 300 list index out of range
+retry 310 list index out of range
+retry 310 list index out of range
+retry 310 list index out of range
+retry 310 list index out of range
+parsed batch_0000.zip
+parsed batch_0010.zip
+parsed batch_0020.zip
+parsed batch_0030.zip
+parsed batch_0040.zip
+parsed batch_0050.zip
+parsed batch_0060.zip
+parsed batch_0070.zip
+parsed batch_0080.zip
+parsed batch_0090.zip
+parsed batch_0100.zip
+parsed batch_0110.zip
+parsed batch_0120.zip
+parsed batch_0130.zip
+parsed batch_0140.zip
+parsed batch_0150.zip
+parsed batch_0160.zip
+parsed batch_0170.zip
+parsed batch_0180.zip
+parsed batch_0190.zip
+parsed batch_0200.zip
+parsed batch_0210.zip
+parsed batch_0220.zip
+parsed batch_0230.zip
+parsed batch_0240.zip
+parsed batch_0250.zip
+parsed batch_0260.zip
+parsed batch_0270.zip
+parsed batch_0280.zip
+parsed batch_0290.zip
+daily rows 1706448 stations 292

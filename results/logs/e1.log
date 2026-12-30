@@ -1,0 +1,31 @@
+﻿{'n_test_dates': 103, 'mean_abs_nominal_vs_actual_wl_cm_all': 3.658583225806452, 'mean_abs_nominal_vs_actual_wl_cm_test': 4.074850485436893, 'p20_threshold_cm': 245.9736, 'p30_threshold_cm': 253.5936}
+                              model    n        mae  coverage  p20_fn  p20_fp  p30_fn  p30_fp  p20_n_events  p30_n_events
+0                  Seasonality only  103  11.121119  0.902913    23.0     1.0    11.0     0.0            27          43.0
+1           Satellite central pixel  103   9.607519  0.922330    12.0     5.0     5.0     2.0            27          43.0
+2                      Three gauges  100   9.710537  0.780000     6.0     4.0    16.0     2.0            26          42.0
+3            Gauges + central pixel  100   9.525029  0.800000     6.0     4.0    11.0     2.0            26          42.0
+4                 Gauges + 3x3 mean  100   9.072260  0.820000     8.0     5.0    10.0     2.0            26          42.0
+5                 Gauges + 9x9 mean  100   8.389092  0.830000     6.0     4.0     8.0     4.0            26          42.0
+6  Gauges + 9x9 residual correction  100   8.981330  0.800000     6.0     8.0     8.0     4.0            26          42.0
+7  Logistic classifier (gauges+9x9)  100        NaN       NaN     NaN     NaN     NaN     NaN            26           NaN
+P20 McNemar: gauge-only-only errors=1, fusion-only errors=1, exact p=1.000
+P30 McNemar: gauge-only-only errors=8, fusion-only errors=2, exact p=0.109
+stations 125
+category
+1 both improve                  17
+2 MAE improves, events worse     7
+3 MAE worse, events improve     14
+4 both worse                    26
+5 negligible                    61
+Name: count, dtype: int64
+                                        mae       rmse  coverage  p20_c3_cost  p20_c3_cost_prob    p20_f1  p20_brier
+model                                                                                                               
+Gauges + 3x3 mean                  2.991502   3.883420  0.847619     0.030000          0.032258  0.900000   0.015424
+Gauges + 9x9 mean                  3.103926   3.906818  0.845361     0.030303          0.031915  0.909091   0.014693
+Gauges + 9x9 residual correction   2.835969   3.702790  0.854369     0.031915          0.037736  0.909091        NaN
+Gauges + central pixel             2.903872   3.900275  0.847826     0.032258          0.031250  0.904762   0.015530
+Logistic classifier (gauges+9x9)        NaN        NaN       NaN          NaN          0.044444       NaN   0.020212
+Satellite central pixel           13.916620  17.347155  0.834862     0.134615          0.198113  0.622222   0.073817
+Seasonality only                  15.416858  19.927175  0.821782     0.201923          0.280000  0.384615   0.098247
+Three gauges                       2.981702   3.804213  0.847826     0.029703          0.036585  0.909091   0.014949
+median dMAE -0.07551378064683367 share improved 0.416

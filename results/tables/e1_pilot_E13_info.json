@@ -1,0 +1,17 @@
+{
+  "n_test_dates": 103,
+  "mean_abs_nominal_vs_actual_wl_cm_all": 3.658583225806452,
+  "mean_abs_nominal_vs_actual_wl_cm_test": 4.074850485436893,
+  "p20_threshold_cm": 245.9736,
+  "p30_threshold_cm": 253.5936,
+  "mcnemar_p20": {
+    "gauge_only_errors": 1,
+    "fusion_only_errors": 1,
+    "p": 1.0
+  },
+  "mcnemar_p30": {
+    "gauge_only_errors": 8,
+    "fusion_only_errors": 2,
+    "p": 0.109375
+  }
+}

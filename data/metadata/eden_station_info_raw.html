@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <title>EDEN Station Information Data Download - Everglades Depth Estimation Network (EDEN)</title>
+  <link rel='stylesheet' href='/eden/css/eden-dbweb-html5.css'>
+    <script src='https://www2.usgs.gov/scripts/analytics/usgs-analytics.js'></script>
+    <style>
+    table { border-collapse: collapse }
+    table, td, th { border: 1px solid #477489 }
+    td, th { padding: 2px }
+    .sectionheader {
+      text-align: left;
+      background-color: #e5f4cc
+    }
+    .desc {
+      text-transform: none;
+      font-size: 85%;
+      font-style: italic;
+      color:blue;
+    }
+    p, h2, table { text-align:center }
+  </style>
+</head>
+<body>
+<div style="width:100%;height:90px;background-image:url('/eden/images/backgrounds/biscbay-blueabstract-tallbg.jpg');padding:2px">
+  <div style='float:left'>
+    <a href='https://www.saj.usace.army.mil/Missions/Environmental/Ecosystem-Restoration/RECOVER/'><img src='/eden/images/logos/recoverbl.gif' width='94' height='89' alt="The Journey to Restore America's Everglades - Recover Home Page"></a>
+  </div>
+  <div style='float:right'>
+    <a href='http://www.nps.gov/'><img src='/eden/images/logos/NPSlogosm-grbkgd.gif' alt='National Park Service Home Page' height='48' width='41'></a>
+    <a href='http://www.sfwmd.gov/'><img src='/eden/images/logos/sfwmd-logosm-grnbkgd.gif' alt='South Florida Water Management District Home Page' height='48' width='48'></a>
+    <a href='http://www.usace.army.mil/'><img src='/eden/images/logos/usace-logosm.gif' alt='U.S. Army Corps of Engineers Home Page' width='57' height='44'></a>
+    <a href='http://www.usgs.gov'><img src='/eden/images/logos/usgslogosm-greybkgrd.gif' alt='U.S. Geological Survey Home Page' height='45' width='117'></a>
+  </div>
+  <div class='pagetopheader'>Everglades Depth Estimation Network (EDEN) for Support of Biological and Ecological Assessments</div>
+</div>
+<div style='clear:both;background-color:#ebcf8c;height:auto;overflow:hidden'><!--Begin page content and nav -->
+<!--Navigation-->
+<div style='width:170px;float:right;border:1px solid #bdbdbd'>
+  <div class='rightnavbuttonhome'><a href='/eden/index.php'>Home</a></div>
+  <div class='rightnavbuttonheader'>Data</div>
+ <div class='rightnavbutton'><a href='/eden/stationlist.php'>Gage Water Levels</a></div>
+  <div class='rightnavbutton'>- <a href='/eden/explanation.php'>Explanation of Terms and Methods</a></div>
+  <div class='rightnavbutton'>- <a href='/eden/hindcasted.php'>Hindcasted</a></div>
+  <div class='rightnavbuttoncurrent'>- Download Station <abbr title='Information'>Info</abbr></div>
+  <div class='rightnavbutton'><a href='/eden/models/watersurfacemod.php'>Surfaces</a></div>
+  <div class='rightnavbutton'><a href='/eden/models/groundelevmod.php'>Ground Elevation (<abbr title='Digital Elevation Model'>DEM</abbr>)</a></div>
+  <div class='rightnavbutton'><a href='/eden/models/edengrid.php'>EDEN Grid</a></div>
+  <div class='navbump'></div>
+  <div class='rightnavbutton'><a href='/eden/eve/index.php'>Explore and View EDEN (EVE)</a></div>
+  <div class='rightnavbutton'><a href='/eden/etree' target='_blank'>ETree</a></div>
+  <div class='rightnavbutton'><a href='/eden/csss/index.php'>Cape Sable Seaside Sparrow (CSSS) Viewer</a></div>
+<div class='rightnavbutton'><a href='/eden/garden/index.php'>Gradient-Related Discharge in an Everglades Network (GARDEN)</a></div>
+  <div class='rightnavbutton'><a href='/eden/wadingbirds/index.php'>Wading Bird<br>Depth Viewer</a></div>
+  <div class='rightnavbutton'><a href='/eden/water_level_percentiles_map.php'>Daily Water Level Percentiles by Month</a></div>
+    <div class='rightnavbutton'><a href='https://apps.usgs.gov/sawsc/csi/' target='_blank'>Coastal Salinity Index</a></div>
+  <div class='navbump'></div>
+  <div class='rightnavbutton'><a href='/eden/meteorologic.php'>Meteorologic</a></div>
+  <div class='rightnavbutton'><a href='/eden/benchmarks'>Benchmarks</a></div>
+  <div class='rightnavbuttonheader'>Information</div>
+  <div class='rightnavbutton'><a href='/eden/datause_citation.php'>Data Use & Citation</a></div>
+  <div class='rightnavbutton'><a href='/eden/publications.php'>Publications</a></div>
+  <div class='rightnavbutton'><a href='/eden/contacts.php'>Contacts</a></div>
+  <div style='background-color:#477489;height:3px;border:1px solid #bdbdbd'></div>
+  <img src='/eden/images/photos/nps-fltrailf.jpg' alt='Photo of a person walking through trees on a trail' height='104' width='160' style='padding-left:5px'>
+</div>
+<!--end navigation -->
+<div style='overflow:hidden;padding-right:8px;background-color:white;min-height:875px'><!--Begin body of page -->
+<h2>EDEN Station Information Data Download</h2> 
+<p>This form will allow you to download station information (found on each <a href="stationlist.php#stationlisting">water level gage page</a>) for EDEN gages in tab-delineated text format, which may then be imported into Excel or any other program. Select any data fields below and stations for which you would like station and/or vegetation data, and then press the &quot;Download data&quot; button. This will then produce a .zip file containing text files with the data you have requested along with a &quot;readme&quot; explaining some of the terms used in data fields.</p>
+<p><strong>Please note: Some gages may not have data for all fields (such as location description or vegetation information).</strong></p>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a721b60ad839485d',t:'MTc5ODY0MDY5OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a721b60ad839485d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

@@ -1,0 +1,193 @@
+metric,eps,criterion,N_G,N_F,Delta_N,S,note,mode,fusion
+mae,3.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B7
+mae,3.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B7
+mae,4.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B7
+mae,4.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B7
+mae,5.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B7
+mae,5.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B7
+mae,6.0,median,84.0,,,, unattainable for fusion,matched_s2,B7
+mae,6.0,90pct,84.0,,,, unattainable for fusion,matched_s2,B7
+mae,8.0,median,10.0,20.0,-10.0,-1.0,,matched_s2,B7
+mae,8.0,90pct,20.0,50.0,-30.0,-1.5,,matched_s2,B7
+mae,10.0,median,5.0,3.0,2.0,0.4,,matched_s2,B7
+mae,10.0,90pct,10.0,10.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.1576,median,84.0,,,, unattainable for fusion,matched_s2,B7
+p20_c3,0.1576,90pct,84.0,,,, unattainable for fusion,matched_s2,B7
+p20_c3,0.1889,median,30.0,50.0,-20.0,-0.6666666666666666,,matched_s2,B7
+p20_c3,0.1889,90pct,50.0,84.0,-34.0,-0.68,,matched_s2,B7
+p20_c3,0.2202,median,20.0,20.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.2202,90pct,30.0,30.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.2515,median,10.0,10.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.2515,90pct,20.0,20.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.2828,median,5.0,5.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.2828,90pct,10.0,10.0,0.0,0.0,,matched_s2,B7
+p20_c3,0.3141,median,0.0,5.0,-5.0,,,matched_s2,B7
+p20_c3,0.3141,90pct,0.0,10.0,-10.0,,,matched_s2,B7
+mae,3.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B8
+mae,3.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B8
+mae,4.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B8
+mae,4.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B8
+mae,5.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B8
+mae,5.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s2,B8
+mae,6.0,median,84.0,84.0,0.0,0.0,,matched_s2,B8
+mae,6.0,90pct,84.0,84.0,0.0,0.0,,matched_s2,B8
+mae,8.0,median,10.0,10.0,0.0,0.0,,matched_s2,B8
+mae,8.0,90pct,20.0,20.0,0.0,0.0,,matched_s2,B8
+mae,10.0,median,5.0,3.0,2.0,0.4,,matched_s2,B8
+mae,10.0,90pct,10.0,10.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.1576,median,84.0,84.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.1576,90pct,84.0,84.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.1889,median,30.0,50.0,-20.0,-0.6666666666666666,,matched_s2,B8
+p20_c3,0.1889,90pct,50.0,50.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.2202,median,20.0,20.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.2202,90pct,30.0,30.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.2515,median,10.0,10.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.2515,90pct,20.0,20.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.2828,median,5.0,5.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.2828,90pct,10.0,10.0,0.0,0.0,,matched_s2,B8
+p20_c3,0.3141,median,0.0,0.0,0.0,,,matched_s2,B8
+p20_c3,0.3141,90pct,0.0,0.0,0.0,,,matched_s2,B8
+mae,3.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+mae,3.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+mae,4.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+mae,4.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+mae,5.0,median,84.0,,,, unattainable for fusion,oper_all,F
+mae,5.0,90pct,84.0,,,, unattainable for fusion,oper_all,F
+mae,6.0,median,50.0,50.0,0.0,0.0,,oper_all,F
+mae,6.0,90pct,50.0,84.0,-34.0,-0.68,,oper_all,F
+mae,8.0,median,10.0,10.0,0.0,0.0,,oper_all,F
+mae,8.0,90pct,20.0,20.0,0.0,0.0,,oper_all,F
+mae,10.0,median,1.0,1.0,0.0,0.0,,oper_all,F
+mae,10.0,90pct,3.0,3.0,0.0,0.0,,oper_all,F
+p20_c3,0.1061,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+p20_c3,0.1061,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+p20_c3,0.1372,median,50.0,50.0,0.0,0.0,,oper_all,F
+p20_c3,0.1372,90pct,50.0,84.0,-34.0,-0.68,,oper_all,F
+p20_c3,0.1683,median,20.0,20.0,0.0,0.0,,oper_all,F
+p20_c3,0.1683,90pct,30.0,30.0,0.0,0.0,,oper_all,F
+p20_c3,0.1994,median,10.0,5.0,5.0,0.5,,oper_all,F
+p20_c3,0.1994,90pct,20.0,20.0,0.0,0.0,,oper_all,F
+p20_c3,0.2305,median,5.0,5.0,0.0,0.0,,oper_all,F
+p20_c3,0.2305,90pct,10.0,10.0,0.0,0.0,,oper_all,F
+p20_c3,0.2616,median,1.0,0.0,1.0,1.0,,oper_all,F
+p20_c3,0.2616,90pct,10.0,0.0,10.0,1.0,,oper_all,F
+mae,3.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+mae,3.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+mae,4.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+mae,4.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+mae,5.0,median,84.0,84.0,0.0,0.0,,oper_all,Fgate
+mae,5.0,90pct,84.0,84.0,0.0,0.0,,oper_all,Fgate
+mae,6.0,median,50.0,50.0,0.0,0.0,,oper_all,Fgate
+mae,6.0,90pct,50.0,50.0,0.0,0.0,,oper_all,Fgate
+mae,8.0,median,10.0,10.0,0.0,0.0,,oper_all,Fgate
+mae,8.0,90pct,20.0,20.0,0.0,0.0,,oper_all,Fgate
+mae,10.0,median,1.0,1.0,0.0,0.0,,oper_all,Fgate
+mae,10.0,90pct,3.0,3.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.1061,median,,84.0,,,unattainable for gauge-only in tested range,oper_all,Fgate
+p20_c3,0.1061,90pct,,84.0,,,unattainable for gauge-only in tested range,oper_all,Fgate
+p20_c3,0.1372,median,50.0,50.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.1372,90pct,50.0,50.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.1683,median,20.0,20.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.1683,90pct,30.0,30.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.1994,median,10.0,10.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.1994,90pct,20.0,20.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.2305,median,5.0,5.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.2305,90pct,10.0,10.0,0.0,0.0,,oper_all,Fgate
+p20_c3,0.2616,median,1.0,0.0,1.0,1.0,,oper_all,Fgate
+p20_c3,0.2616,90pct,10.0,0.0,10.0,1.0,,oper_all,Fgate
+mae,3.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s1,B7
+mae,3.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s1,B7
+mae,4.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s1,B7
+mae,4.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s1,B7
+mae,5.0,median,50.0,84.0,-34.0,-0.68,,matched_s1,B7
+mae,5.0,90pct,84.0,84.0,0.0,0.0,,matched_s1,B7
+mae,6.0,median,20.0,30.0,-10.0,-0.5,,matched_s1,B7
+mae,6.0,90pct,50.0,50.0,0.0,0.0,,matched_s1,B7
+mae,8.0,median,10.0,10.0,0.0,0.0,,matched_s1,B7
+mae,8.0,90pct,20.0,10.0,10.0,0.5,,matched_s1,B7
+mae,10.0,median,1.0,1.0,0.0,0.0,,matched_s1,B7
+mae,10.0,90pct,3.0,3.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.1053,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s1,B7
+p20_c3,0.1053,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,matched_s1,B7
+p20_c3,0.135,median,50.0,50.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.135,90pct,50.0,50.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.1647,median,20.0,20.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.1647,90pct,30.0,30.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.1944,median,10.0,10.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.1944,90pct,20.0,20.0,0.0,0.0,,matched_s1,B7
+p20_c3,0.2241,median,5.0,0.0,5.0,1.0,,matched_s1,B7
+p20_c3,0.2241,90pct,10.0,0.0,10.0,1.0,,matched_s1,B7
+p20_c3,0.2537,median,0.0,0.0,0.0,,,matched_s1,B7
+p20_c3,0.2537,90pct,0.0,0.0,0.0,,,matched_s1,B7
+dry_err,0.05,median,30.0,50.0,-20.0,-0.6666666666666666,,oper_all,F
+dry_err,0.05,90pct,50.0,84.0,-34.0,-0.68,,oper_all,F
+dry_err,0.075,median,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.075,90pct,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.1,median,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.1,90pct,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.15,median,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.15,90pct,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.2,median,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.2,90pct,0.0,0.0,0.0,,,oper_all,F
+dry_err,0.05,median,30.0,50.0,-20.0,-0.6666666666666666,,oper_all,Fgate
+dry_err,0.05,90pct,50.0,84.0,-34.0,-0.68,,oper_all,Fgate
+dry_err,0.075,median,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.075,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.1,median,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.1,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.15,median,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.15,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.2,median,0.0,0.0,0.0,,,oper_all,Fgate
+dry_err,0.2,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+hp_abs_err_days,10.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+hp_abs_err_days,10.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+hp_abs_err_days,15.0,median,30.0,50.0,-20.0,-0.6666666666666666,,oper_all,F
+hp_abs_err_days,15.0,90pct,50.0,84.0,-34.0,-0.68,,oper_all,F
+hp_abs_err_days,20.0,median,0.0,0.0,0.0,,,oper_all,F
+hp_abs_err_days,20.0,90pct,0.0,0.0,0.0,,,oper_all,F
+hp_abs_err_days,30.0,median,0.0,0.0,0.0,,,oper_all,F
+hp_abs_err_days,30.0,90pct,0.0,0.0,0.0,,,oper_all,F
+hp_abs_err_days,45.0,median,0.0,0.0,0.0,,,oper_all,F
+hp_abs_err_days,45.0,90pct,0.0,0.0,0.0,,,oper_all,F
+hp_abs_err_days,10.0,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+hp_abs_err_days,10.0,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+hp_abs_err_days,15.0,median,30.0,50.0,-20.0,-0.6666666666666666,,oper_all,Fgate
+hp_abs_err_days,15.0,90pct,50.0,84.0,-34.0,-0.68,,oper_all,Fgate
+hp_abs_err_days,20.0,median,0.0,0.0,0.0,,,oper_all,Fgate
+hp_abs_err_days,20.0,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+hp_abs_err_days,30.0,median,0.0,0.0,0.0,,,oper_all,Fgate
+hp_abs_err_days,30.0,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+hp_abs_err_days,45.0,median,0.0,0.0,0.0,,,oper_all,Fgate
+hp_abs_err_days,45.0,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+pers7_det_rate,0.6,median,0.0,0.0,0.0,,,oper_all,F
+pers7_det_rate,0.6,90pct,0.0,0.0,0.0,,,oper_all,F
+pers7_det_rate,0.7,median,0.0,0.0,0.0,,,oper_all,F
+pers7_det_rate,0.7,90pct,0.0,0.0,0.0,,,oper_all,F
+pers7_det_rate,0.8,median,5.0,0.0,5.0,1.0,,oper_all,F
+pers7_det_rate,0.8,90pct,30.0,0.0,30.0,1.0,,oper_all,F
+pers7_det_rate,0.9,median,84.0,84.0,0.0,0.0,,oper_all,F
+pers7_det_rate,0.9,90pct,84.0,84.0,0.0,0.0,,oper_all,F
+pers7_det_rate,0.6,median,0.0,0.0,0.0,,,oper_all,Fgate
+pers7_det_rate,0.6,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+pers7_det_rate,0.7,median,0.0,0.0,0.0,,,oper_all,Fgate
+pers7_det_rate,0.7,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+pers7_det_rate,0.8,median,5.0,5.0,0.0,0.0,,oper_all,Fgate
+pers7_det_rate,0.8,90pct,30.0,30.0,0.0,0.0,,oper_all,Fgate
+pers7_det_rate,0.9,median,84.0,50.0,34.0,0.40476190476190477,,oper_all,Fgate
+pers7_det_rate,0.9,90pct,84.0,84.0,0.0,0.0,,oper_all,Fgate
+pers30_det_rate,0.6,median,0.0,0.0,0.0,,,oper_all,F
+pers30_det_rate,0.6,90pct,0.0,0.0,0.0,,,oper_all,F
+pers30_det_rate,0.7,median,0.0,0.0,0.0,,,oper_all,F
+pers30_det_rate,0.7,90pct,0.0,0.0,0.0,,,oper_all,F
+pers30_det_rate,0.8,median,0.0,30.0,-30.0,,,oper_all,F
+pers30_det_rate,0.8,90pct,0.0,50.0,-50.0,,,oper_all,F
+pers30_det_rate,0.9,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+pers30_det_rate,0.9,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,F
+pers30_det_rate,0.6,median,0.0,0.0,0.0,,,oper_all,Fgate
+pers30_det_rate,0.6,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+pers30_det_rate,0.7,median,0.0,0.0,0.0,,,oper_all,Fgate
+pers30_det_rate,0.7,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+pers30_det_rate,0.8,median,0.0,0.0,0.0,,,oper_all,Fgate
+pers30_det_rate,0.8,90pct,0.0,0.0,0.0,,,oper_all,Fgate
+pers30_det_rate,0.9,median,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate
+pers30_det_rate,0.9,90pct,,,,,unattainable for gauge-only in tested range unattainable for fusion,oper_all,Fgate

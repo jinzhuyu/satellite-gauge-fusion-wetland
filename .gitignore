@@ -1,0 +1,14 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# large data: re-create with the commands in README.md / research_status.md
+data/raw/
+data/processed/
+
+# per-configuration checkpoints (all results are aggregated in results/tables/density_*.parquet)
+results/diagnostics/density_ckpt/
+
+# logs from long runs
+results/logs/*.err

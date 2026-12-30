@@ -1,0 +1,263 @@
+﻿matched_s2 
+            Mixed Linear Model Regression Results
+============================================================
+Model:              MixedLM  Dependent Variable:  dMAE      
+No. Observations:   6068     Method:              REML      
+No. Groups:         41       Scale:               0.5289    
+Min. group size:    148      Log-Likelihood:      -6774.8074
+Max. group size:    148      Converged:           Yes       
+Mean group size:    148.0                                   
+------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------------
+Intercept          1.205    0.545  2.211 0.027  0.137  2.272
+C(veg)[T.Exotics] -0.028    0.577 -0.049 0.961 -1.159  1.103
+C(veg)[T.Other]   -0.317    0.360 -0.881 0.378 -1.022  0.388
+C(veg)[T.Ridge]   -0.107    0.323 -0.330 0.741 -0.739  0.526
+C(veg)[T.Slough]  -0.541    0.350 -1.547 0.122 -1.227  0.144
+C(veg)[T.Wet]     -0.340    0.301 -1.129 0.259 -0.930  0.250
+C(veg)[T.unknown] -0.318    0.425 -0.749 0.454 -1.150  0.514
+log_dnear          0.082    0.021  3.894 0.000  0.041  0.124
+log1pN            -0.123    0.013 -9.163 0.000 -0.150 -0.097
+calib_mae_G        0.060    0.004 13.570 0.000  0.052  0.069
+one_minus_corr    -0.999    0.271 -3.689 0.000 -1.530 -0.468
+het_ndvi500_sd    -2.818    2.001 -1.408 0.159 -6.741  1.105
+water_frac         2.058    1.127  1.827 0.068 -0.150  4.266
+wl_sd_cm          -0.057    0.014 -3.987 0.000 -0.085 -0.029
+Group Var          0.254    0.090                           
+============================================================
+
+matched_s2 dnear_bin 
+            median   mean     n  share_improved
+dnear_bin                                     
+(0, 5]     -0.379 -0.428   909           0.204
+(5, 10]    -0.532 -0.618  1401           0.230
+(10, 20]   -0.253 -0.334  1859           0.362
+(20, 40]    0.017 -0.074  1113           0.520
+(40, 200]  -0.146 -0.159   786           0.448
+matched_s2 Gskill_bin 
+                  median   mean     n  share_improved
+Gskill_bin                                          
+(0.647, 2.65]    -0.386 -0.477  1517           0.239
+(2.65, 4.378]    -0.267 -0.373  1518           0.353
+(4.378, 6.718]   -0.218 -0.332  1516           0.360
+(6.718, 27.756]  -0.168 -0.190  1517           0.440
+matched_s2 veg 
+          median   mean     n  share_improved
+veg                                         
+Canal    -0.500 -0.520   740           0.228
+Exotics   0.011 -0.077   148           0.520
+Other    -0.393 -0.503   592           0.309
+Ridge    -0.088 -0.068  1628           0.432
+Slough   -0.347 -0.415  1036           0.266
+Wet      -0.218 -0.435  1480           0.400
+unknown  -0.406 -0.459   444           0.248
+matched_s2 region 
+           median   mean     n  share_improved
+region                                       
+BCNP      -0.639 -0.978   888           0.217
+ENP       -0.130 -0.149  2812           0.411
+Pennsuco  -0.278 -0.258   296           0.301
+WCA1      -0.045 -0.095   296           0.456
+WCA2      -0.218 -0.154   444           0.383
+WCA3A     -0.416 -0.363   888           0.333
+WCA3B     -0.685 -0.674   444           0.162
+matched_s1 
+            Mixed Linear Model Regression Results
+============================================================
+Model:              MixedLM  Dependent Variable:  dMAE      
+No. Observations:   5920     Method:              REML      
+No. Groups:         40       Scale:               0.4389    
+Min. group size:    148      Log-Likelihood:      -6055.7816
+Max. group size:    148      Converged:           Yes       
+Mean group size:    148.0                                   
+------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------------
+Intercept          0.153    0.448  0.341 0.733 -0.725  1.030
+C(veg)[T.Exotics] -0.046    0.473 -0.098 0.922 -0.973  0.880
+C(veg)[T.Other]   -0.177    0.295 -0.602 0.547 -0.754  0.400
+C(veg)[T.Ridge]    0.044    0.264  0.167 0.867 -0.474  0.562
+C(veg)[T.Slough]  -0.223    0.292 -0.765 0.444 -0.795  0.348
+C(veg)[T.Wet]     -0.166    0.246 -0.673 0.501 -0.649  0.317
+C(veg)[T.unknown]  0.150    0.348  0.432 0.665 -0.531  0.832
+log_dnear          0.109    0.019  5.587 0.000  0.070  0.147
+log1pN            -0.031    0.012 -2.509 0.012 -0.055 -0.007
+calib_mae_G        0.031    0.005  6.805 0.000  0.022  0.040
+one_minus_corr     0.819    0.253  3.233 0.001  0.323  1.316
+het_ndvi500_sd    -0.785    1.639 -0.479 0.632 -3.998  2.427
+water_frac        -0.090    0.923 -0.098 0.922 -1.898  1.718
+wl_sd_cm          -0.032    0.012 -2.739 0.006 -0.055 -0.009
+Group Var          0.169    0.067                           
+============================================================
+
+matched_s1 dnear_bin 
+            median   mean     n  share_improved
+dnear_bin                                     
+(0, 5]     -0.344 -0.398   909           0.223
+(5, 10]    -0.392 -0.465  1377           0.210
+(10, 20]   -0.212 -0.270  1788           0.346
+(20, 40]   -0.060 -0.110  1105           0.445
+(40, 200]   0.023  0.004   741           0.513
+matched_s1 Gskill_bin 
+                  median   mean     n  share_improved
+Gskill_bin                                          
+(0.666, 2.608]   -0.344 -0.404  1480           0.209
+(2.608, 4.29]    -0.244 -0.309  1480           0.314
+(4.29, 6.611]    -0.168 -0.230  1480           0.388
+(6.611, 23.108]  -0.118 -0.141  1480           0.428
+matched_s1 veg 
+          median   mean     n  share_improved
+veg                                         
+Canal    -0.462 -0.430   740           0.293
+Exotics  -0.037 -0.114   148           0.432
+Other    -0.258 -0.367   592           0.306
+Ridge    -0.130 -0.092  1628           0.394
+Slough   -0.387 -0.338   888           0.270
+Wet      -0.290 -0.357  1480           0.338
+unknown  -0.142 -0.168   444           0.313
+matched_s1 region 
+           median   mean     n  share_improved
+region                                       
+BCNP      -0.309 -0.526   888           0.336
+ENP       -0.167 -0.121  2812           0.367
+Pennsuco  -0.082 -0.109   296           0.368
+WCA1       0.077  0.005   148           0.547
+WCA2      -0.279 -0.326   444           0.315
+WCA3A     -0.555 -0.515   888           0.220
+WCA3B     -0.533 -0.366   444           0.288
+oper_all 
+            Mixed Linear Model Regression Results
+============================================================
+Model:              MixedLM  Dependent Variable:  dMAE      
+No. Observations:   6068     Method:              REML      
+No. Groups:         41       Scale:               0.4032    
+Min. group size:    148      Log-Likelihood:      -5955.7846
+Max. group size:    148      Converged:           Yes       
+Mean group size:    148.0                                   
+------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------------
+Intercept          0.653    0.512  1.277 0.202 -0.350  1.657
+C(veg)[T.Exotics] -0.026    0.543 -0.047 0.962 -1.089  1.038
+C(veg)[T.Other]   -0.109    0.338 -0.321 0.748 -0.772  0.554
+C(veg)[T.Ridge]    0.021    0.303  0.069 0.945 -0.574  0.615
+C(veg)[T.Slough]  -0.360    0.329 -1.094 0.274 -1.005  0.285
+C(veg)[T.Wet]     -0.211    0.283 -0.746 0.456 -0.766  0.344
+C(veg)[T.unknown]  0.101    0.399  0.252 0.801 -0.682  0.883
+log_dnear          0.103    0.018  5.621 0.000  0.067  0.139
+log1pN            -0.064    0.012 -5.409 0.000 -0.087 -0.041
+calib_mae_G        0.038    0.004  9.033 0.000  0.030  0.047
+one_minus_corr     0.736    0.239  3.082 0.002  0.268  1.205
+het_ndvi500_sd    -1.891    1.882 -1.005 0.315 -5.580  1.797
+water_frac         0.791    1.059  0.747 0.455 -1.285  2.867
+wl_sd_cm          -0.044    0.013 -3.308 0.001 -0.071 -0.018
+Group Var          0.225    0.091                           
+============================================================
+
+oper_all dnear_bin 
+            median   mean     n  share_improved
+dnear_bin                                     
+(0, 5]     -0.240 -0.319   909           0.283
+(5, 10]    -0.353 -0.412  1401           0.270
+(10, 20]   -0.175 -0.246  1859           0.375
+(20, 40]   -0.024 -0.022  1113           0.483
+(40, 200]   0.091  0.127   786           0.612
+oper_all Gskill_bin 
+                  median   mean     n  share_improved
+Gskill_bin                                          
+(0.815, 2.659]   -0.207 -0.289  1517           0.317
+(2.659, 4.401]   -0.244 -0.285  1517           0.346
+(4.401, 6.682]   -0.152 -0.214  1517           0.390
+(6.682, 25.566]  -0.010 -0.036  1517           0.496
+oper_all veg 
+          median   mean     n  share_improved
+veg                                         
+Canal    -0.474 -0.445   740           0.270
+Exotics   0.050  0.016   148           0.574
+Other    -0.132 -0.249   592           0.426
+Ridge    -0.038  0.019  1628           0.459
+Slough   -0.319 -0.293  1036           0.307
+Wet      -0.176 -0.307  1480           0.397
+unknown  -0.153 -0.111   444           0.363
+oper_all region 
+           median   mean     n  share_improved
+region                                       
+BCNP      -0.317 -0.574   888           0.347
+ENP       -0.050 -0.010  2812           0.459
+Pennsuco  -0.087 -0.037   296           0.405
+WCA1      -0.024 -0.157   296           0.439
+WCA2      -0.136 -0.136   444           0.412
+WCA3A     -0.529 -0.478   888           0.222
+WCA3B     -0.476 -0.386   444           0.273
+           level      mean  count                 factor          config
+0  dry (Nov-May) -0.835305   2363                 season       N84_all_0
+1  wet (Jun-Oct) -0.705348   1418                 season       N84_all_0
+0     (0.5, 0.8] -0.795878    632              valid_bin       N84_all_0
+1    (0.8, 0.95] -0.548639    454              valid_bin       N84_all_0
+2   (0.95, 1.01] -0.824465   2695              valid_bin       N84_all_0
+0     (-200, -5] -0.900541    502              trend_bin       N84_all_0
+1       (-5, -1] -0.791481   1693              trend_bin       N84_all_0
+2        (-1, 1] -0.578242    584              trend_bin       N84_all_0
+3         (1, 5] -0.866611    520              trend_bin       N84_all_0
+4       (5, 200] -0.766298    459              trend_bin       N84_all_0
+0        (-1, 0] -0.547164   3781  s2_obs_age_days(oper)       N84_all_0
+1         (0, 2] -0.531625   7267  s2_obs_age_days(oper)       N84_all_0
+2         (2, 5] -0.521865   8590  s2_obs_age_days(oper)       N84_all_0
+3        (5, 10] -0.536801   8860  s2_obs_age_days(oper)       N84_all_0
+0  dry (Nov-May) -0.829482   2363                 season   N5_balanced_0
+1  wet (Jun-Oct)  0.036883   1418                 season   N5_balanced_0
+0     (0.5, 0.8] -0.551675    632              valid_bin   N5_balanced_0
+1    (0.8, 0.95] -0.584180    454              valid_bin   N5_balanced_0
+2   (0.95, 1.01] -0.480108   2695              valid_bin   N5_balanced_0
+0     (-200, -5] -1.844530    502              trend_bin   N5_balanced_0
+1       (-5, -1] -0.430445   1693              trend_bin   N5_balanced_0
+2        (-1, 1] -0.016016    584              trend_bin   N5_balanced_0
+3         (1, 5] -0.080919    520              trend_bin   N5_balanced_0
+4       (5, 200] -0.454144    459              trend_bin   N5_balanced_0
+0        (-1, 0] -0.138723   3781  s2_obs_age_days(oper)   N5_balanced_0
+1         (0, 2] -0.125445   7267  s2_obs_age_days(oper)   N5_balanced_0
+2         (2, 5] -0.079422   8590  s2_obs_age_days(oper)   N5_balanced_0
+3        (5, 10] -0.094137   8860  s2_obs_age_days(oper)   N5_balanced_0
+0  dry (Nov-May) -0.230408   2363                 season  N10_balanced_0
+1  wet (Jun-Oct) -0.117340   1418                 season  N10_balanced_0
+0     (0.5, 0.8] -0.245334    632              valid_bin  N10_balanced_0
+1    (0.8, 0.95] -0.170206    454              valid_bin  N10_balanced_0
+2   (0.95, 1.01] -0.177557   2695              valid_bin  N10_balanced_0
+0     (-200, -5] -0.655420    502              trend_bin  N10_balanced_0
+1       (-5, -1] -0.064002   1693              trend_bin  N10_balanced_0
+2        (-1, 1] -0.097656    584              trend_bin  N10_balanced_0
+3         (1, 5] -0.209688    520              trend_bin  N10_balanced_0
+4       (5, 200] -0.174097    459              trend_bin  N10_balanced_0
+0        (-1, 0] -0.124308   3781  s2_obs_age_days(oper)  N10_balanced_0
+1         (0, 2] -0.163962   7267  s2_obs_age_days(oper)  N10_balanced_0
+2         (2, 5] -0.146625   8590  s2_obs_age_days(oper)  N10_balanced_0
+3        (5, 10] -0.095433   8860  s2_obs_age_days(oper)  N10_balanced_0
+0  dry (Nov-May) -0.293984   2363                 season   N1_balanced_0
+1  wet (Jun-Oct) -0.020538   1418                 season   N1_balanced_0
+0     (0.5, 0.8] -0.565436    632              valid_bin   N1_balanced_0
+1    (0.8, 0.95] -0.174794    454              valid_bin   N1_balanced_0
+2   (0.95, 1.01] -0.106529   2695              valid_bin   N1_balanced_0
+0     (-200, -5] -1.042956    502              trend_bin   N1_balanced_0
+1       (-5, -1]  0.059014   1693              trend_bin   N1_balanced_0
+2        (-1, 1] -0.187963    584              trend_bin   N1_balanced_0
+3         (1, 5] -0.246090    520              trend_bin   N1_balanced_0
+4       (5, 200] -0.163740    459              trend_bin   N1_balanced_0
+0        (-1, 0]  0.066695   3781  s2_obs_age_days(oper)   N1_balanced_0
+1         (0, 2]  0.092796   7267  s2_obs_age_days(oper)   N1_balanced_0
+2         (2, 5]  0.102727   8590  s2_obs_age_days(oper)   N1_balanced_0
+3        (5, 10]  0.068124   8860  s2_obs_age_days(oper)   N1_balanced_0
+0  dry (Nov-May) -0.038852   2363                 season       N0_none_0
+1  wet (Jun-Oct)  0.580337   1418                 season       N0_none_0
+0     (0.5, 0.8]  0.796040    632              valid_bin       N0_none_0
+1    (0.8, 0.95]  1.248684    454              valid_bin       N0_none_0
+2   (0.95, 1.01] -0.125747   2695              valid_bin       N0_none_0
+0     (-200, -5] -0.636382    502              trend_bin       N0_none_0
+1       (-5, -1]  0.512828   1693              trend_bin       N0_none_0
+2        (-1, 1] -0.279543    584              trend_bin       N0_none_0
+3         (1, 5]  0.618267    520              trend_bin       N0_none_0
+4       (5, 200]  0.033456    459              trend_bin       N0_none_0
+0        (-1, 0]  1.454658   3781  s2_obs_age_days(oper)       N0_none_0
+1         (0, 2]  1.485804   7267  s2_obs_age_days(oper)       N0_none_0
+2         (2, 5]  1.505527   8590  s2_obs_age_days(oper)       N0_none_0
+3        (5, 10]  1.369681   8860  s2_obs_age_days(oper)       N0_none_0

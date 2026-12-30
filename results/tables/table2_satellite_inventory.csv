@@ -1,0 +1,5 @@
+product,criterion,stations,obs_per_station_median,obs_per_station_year,gap_median_d,gap_p90_d
+Sentinel-2 L2A,valid_500m>=0.5,41,236.0,26.22222222222222,7.0,25.0
+Sentinel-1 RTC,all,41,247.0,27.444444444444443,12.0,24.0
+MODIS MOD13Q1 (Terra),MOD valid_c1>=0.5,41,191.0,21.22222222222222,16.0,27.0
+MODIS MYD13Q1 (Aqua),MYD valid_c1>=0.5,41,176.0,19.555555555555557,17.0,30.0
