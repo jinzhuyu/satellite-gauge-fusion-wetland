@@ -1,5 +1,7 @@
 # Recommended paper (phase 2)
 
+> **Erratum (phase-3 audit, 2026-12-30; see `phase3/reports/phase3_task1_statistical_audit.md`).** Phase-2 ΔK* summaries counted cells where *neither* arm reaches the target as "equal", and the bootstrap intervals silently dropped replicates in which only one arm reached the target (mostly the satellite arm). Corrected: of 56 cells (2022), 37 are uninformative (neither reaches), 14 equal, 1 fewer visits with satellites, 4 attainable only with satellites, 0 attainable only without. The maximum bootstrap probability that satellites need more visits is 1.55 % (2022), 0.95 % (2023), 6.9 % (2026 holdout), not ≤ 0.5 %. Some conditional intervals excluded 0. The satellite calibration curve is lower than the ground-only curve at every K in all 2022–2023 configurations (5 of 8 in 2026), and whether satellites reduce visits for targets both arms reach is **unresolved (inconclusive), not shown to be zero**.
+
 Status tags:
 - **[done]** completed experiment in this repository;
 - **[prelim]** exploratory (reuses 2023–25, or post hoc);
@@ -119,8 +121,8 @@ whose availability date is ≤ t.
 ## Main numerical findings (from `phase2_numerical_results.md`)
 
 - **[done] Primary.** ΔK* = 0 in most N × target cells. It is +1 to 2 grid steps for satellites near the gauge-only
-  error floor (e.g. N = 3 at 10 cm: K* not reached → 7). All 95 % intervals include 0, and P(satellites need more)
-  ≤ 0.005. In the 2026 holdout: N = 84 at 8 cm, 7 → 3; N = 20 at 10 cm, 180 → 3.
+  error floor (e.g. N = 3 at 10 cm: K* not reached → 7). Intervals were conditional on both arms attaining (see erratum),
+  and P(satellites need more) ≤ 0.0155. In the 2026 holdout: N = 84 at 8 cm, 7 → 3; N = 20 at 10 cm, 180 → 3.
 - **[done]** K = 3 regular visits give 90 % of the achievable calibration gain, and K ≈ 7 give 95 %. K = 0 gives
   26–29 cm MAE.
 - **[done]** Satellite benefit after calibration (situation B):

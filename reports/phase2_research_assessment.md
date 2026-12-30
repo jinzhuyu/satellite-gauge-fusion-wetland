@@ -1,5 +1,7 @@
 # Phase 2 — Research assessment (Task 11)
 
+> **Erratum (phase-3 audit, 2026-12-30; see `phase3/reports/phase3_task1_statistical_audit.md`).** Phase-2 ΔK* summaries counted cells where *neither* arm reaches the target as "equal", and the bootstrap intervals silently dropped replicates in which only one arm reached the target (mostly the satellite arm). Corrected: of 56 cells (2022), 37 are uninformative (neither reaches), 14 equal, 1 fewer visits with satellites, 4 attainable only with satellites, 0 attainable only without. The maximum bootstrap probability that satellites need more visits is 1.55 % (2022), 0.95 % (2023), 6.9 % (2026 holdout), not ≤ 0.5 %. Some conditional intervals excluded 0. The satellite calibration curve is lower than the ground-only curve at every K in all 2022–2023 configurations (5 of 8 in 2026), and whether satellites reduce visits for targets both arms reach is **unresolved (inconclusive), not shown to be zero**.
+
 This assessment is independent of the hypotheses in the brief. Evidence is from `reports/phase2_numerical_results.md`.
 Status labels used below:
 - **[done]** completed experiment;
@@ -11,8 +13,8 @@ Status labels used below:
 
 1. **[done] Satellites do not materially reduce the number of local calibration measurements needed (primary outcome).**
    - ΔK* is 0 or one to two grid steps in favour of satellites.
-   - The bootstrap probability that satellites *increase* K* is ≤ 0.005.
-   - Every ΔK* 95 % interval includes 0.
+   - The bootstrap probability that satellites *increase* K* is ≤ 0.0155 (corrected from ≤ 0.005).
+   - ~~Every ΔK* 95 % interval includes 0.~~ Corrected: intervals were conditional on both arms attaining; see erratum.
    - A handful of spread-out visits (K ≈ 3–7) captures 90–95 % of the achievable calibration gain, with or without
      satellites.
    - This is a clear, publishable *negative/null* result on the question the user flagged as most consequential.

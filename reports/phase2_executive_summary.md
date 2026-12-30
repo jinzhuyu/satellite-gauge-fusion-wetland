@@ -1,15 +1,19 @@
 # Phase 2: executive summary
 
+> **Erratum (phase-3 audit, 2026-12-30; see `phase3/reports/phase3_task1_statistical_audit.md`).** Phase-2 ΔK* summaries counted cells where *neither* arm reaches the target as "equal", and the bootstrap intervals silently dropped replicates in which only one arm reached the target (mostly the satellite arm). Corrected: of 56 cells (2022), 37 are uninformative (neither reaches), 14 equal, 1 fewer visits with satellites, 4 attainable only with satellites, 0 attainable only without. The maximum bootstrap probability that satellites need more visits is 1.55 % (2022), 0.95 % (2023), 6.9 % (2026 holdout), not ≤ 0.5 %. Some conditional intervals excluded 0. The satellite calibration curve is lower than the ground-only curve at every K in all 2022–2023 configurations (5 of 8 in 2026), and whether satellites reduce visits for targets both arms reach is **unresolved (inconclusive), not shown to be zero**.
+
 **The question:** do satellite observations reduce the number of local measurements needed to reach a given
 monitoring accuracy at a previously unmonitored wetland site?
-**The answer:** no, not materially. Satellites reduce the number of *reference gauges* needed, not the number of
-*site visits*.
+**The answer (corrected after the phase-3 audit):** not resolved. Satellites lower the whole calibration curve and make
+some accuracy targets attainable, but a reduction in the number of visits for targets reached by both arms was not
+demonstrated (inconclusive, not shown to be zero).
 
 1. **Primary result (negative).** The minimum number of local measurements K* needed for a target accuracy was the same
    with and without satellites in most cases.
    - Where it differed, satellites saved one or two sampling levels (e.g. 7 → 3 visits), only near the error floor.
-   - Every ΔK* bootstrap interval includes zero.
-   - Satellites never increased K* (probability ≤ 0.5 %).
+   - ~~Every ΔK* bootstrap interval includes zero.~~ Incorrect: those intervals were conditional on both arms
+     reaching the target, and four excluded 0 (in favour of satellites).
+   - ~~Satellites never increased K* (probability ≤ 0.5 %).~~ Corrected maximum: 1.55 % (2022), 6.9 % (2026).
 2. **Calibration saturates fast.** Three regularly spaced visits capture 90 % of the attainable calibration gain;
    about seven capture 95 %.
    - A temporary logger recording K consecutive days is clearly worse than K spread-out visits.

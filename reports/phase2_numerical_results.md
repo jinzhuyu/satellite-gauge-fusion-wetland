@@ -1,5 +1,7 @@
 # Phase 2 — Numerical results
 
+> **Erratum (phase-3 audit, 2026-12-30; see `phase3/reports/phase3_task1_statistical_audit.md`).** Phase-2 ΔK* summaries counted cells where *neither* arm reaches the target as "equal", and the bootstrap intervals silently dropped replicates in which only one arm reached the target (mostly the satellite arm). Corrected: of 56 cells (2022), 37 are uninformative (neither reaches), 14 equal, 1 fewer visits with satellites, 4 attainable only with satellites, 0 attainable only without. The maximum bootstrap probability that satellites need more visits is 1.55 % (2022), 0.95 % (2023), 6.9 % (2026 holdout), not ≤ 0.5 %. Some conditional intervals excluded 0. The satellite calibration curve is lower than the ground-only curve at every K in all 2022–2023 configurations (5 of 8 in 2026), and whether satellites reduce visits for targets both arms reach is **unresolved (inconclusive), not shown to be zero**.
+
 All numbers below come from executed runs. The CSVs are in `results/phase2/` and the figures in `figures/phase2/`
 (PDF + PNG). Code: `experiments/p2_*.py`, `src/phase2_*.py`.
 
@@ -48,8 +50,9 @@ All numbers below come from executed runs. The CSVs are in `results/phase2/` and
 | 84 | not reached | G: not reached · F: **30** (0.18) | 3 · 3 | 1 · 1 | 1 · 1 |
 
 Cells show K*_G · K*_F; "not reached" means the target is not met even at K = 365. In every cell, the bootstrap
-probability that the satellite arm needs *more* measurements is ≤ 0.005. The bootstrap 95 % interval for ΔK* = K*_G − K*_F
-includes 0 in **every** cell (lower bound 0).
+probability that the satellite arm needs *more* measurements is ≤ 0.0155 (corrected; phase 2 stated ≤ 0.005). The
+bootstrap interval for ΔK* = K*_G − K*_F was conditional on both arms reaching the target (corrected; phase 2 stated
+that it includes 0 in every cell, but four 2022/2023 cells excluded 0).
 
 **Replications.**
 - **2023 deployment window.** More cells favour the satellite arm. N = 3 at 10 cm: K* 14 → 3 (P = 0.67). N = 5 at 10 cm:
@@ -62,7 +65,7 @@ includes 0 in **every** cell (lower bound 0).
 **Answer to the primary question.** Satellites never increased the number of local measurements needed. They reduced
 K* by one or two grid steps (for example 7 → 3), or made a target attainable that the gauge-only arm never attains.
 This happened only in cells where the target lies close to the gauge-only arm's error floor. No reduction is
-statistically reliable on its own: the ΔK* bootstrap intervals all include 0. The dominant pattern is different.
+statistically reliable on its own (corrected wording: the evidence is inconclusive, not evidence of no reduction). The dominant pattern is different.
 **Satellites lower the error floor reached after calibration; they do not shorten the calibration.**
 
 ### 1.2 Why: the K-curve saturates quickly, and satellites shift the plateau (`lc_kcurves.csv`, Fig. p2_1)
