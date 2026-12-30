@@ -1,0 +1,15 @@
+done batch 0 True
+done batch 10 True
+done batch 20 True
+done batch 30 True
+done batch 40 True
+done batch 50 True
+done batch 60 True
+done batch 70 True
+done batch 80 True
+done batch 90 True
+done batch 100 True
+done batch 110 True
+done batch 120 True
+stations 125 rows 45250 date range 2026-01-01 00:00:00 2026-12-28 00:00:00
+{'O': 28610, 'D': 10206, 'M': 3476, 'E': 2958} {'R': 45250}

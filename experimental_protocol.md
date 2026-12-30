@@ -109,3 +109,20 @@ Added **after** results were seen. These are labelled exploratory or post hoc in
 7. Sensitivity analysis excluding BCA18 (suspected 2023–2024 sensor or datum problem), `experiments/sensitivity_exclude_bca18.py`. The primary analysis keeps BCA18.
 8. Station-median summaries reported next to the pre-specified pooled (n-weighted) metrics. Extra non-inferiority pairs: (0, 1) and (50, 84).
 9. Sentinel-2 index values of ±inf (zero denominators) are set to NaN, and indices are clipped to [−1, 1]. This was found during data checks, before E3 was run.
+
+
+## Phase 2 protocol and deviations (2026-12-30)
+
+Pre-specified (before the respective analysis scripts were run):
+- Primary outcome: Delta K* = K*_G - K*_F per accuracy target {3,4,5,6,8,10,12} cm, network-mean MAE, method M4,
+  strategy S3 (regular), deployment window 2022, two-stage spatial-cluster bootstrap (10 clusters, 2000 reps).
+- Situation-A satellite model B8, equally flexible satellite-free control B8ns, margins 0.25/0.5/1/2 cm.
+- 2026 calendar year = confirmatory holdout; methods fixed before it was scored. 2023-2025 results are exploratory.
+
+Deviations / post-hoc additions (labelled secondary in the reports):
+1. M6 (ridge on network-summary features) and M6b (GCV ridge on nearest-10 reference anomalies, plus satellite
+   features in arm F) were added after the first run showed the K-curve plateau; the first run is kept as
+   `results/phase2/lc_main_v1_noM6b.parquet` (not versioned).
+2. Composite M4/M6b secondary Delta K* analysis; BCA18-excluded sensitivity; gauge-equivalence table.
+3. Audit issues C2 (regional rain) and C3 (availability dates) were fixed jointly and not ablated separately.
+4. Optional external validation (Task 8) was not performed.

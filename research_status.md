@@ -45,3 +45,12 @@ Notes:
 - The evaluation/pool split is stored in `data/metadata/evaluation_stations.csv` and `reference_pool_stations.csv`.
 - Downloads skip per-scene files that already exist. `resign()` refreshes expired access tokens.
 - E3 checkpoints each configuration in `results/diagnostics/density_ckpt/`. Delete that folder to force a full re-run.
+
+
+## Phase 2 status (2026-12-30)
+
+Done: audit and fixes; 2026 holdout download; limited-calibration experiment (main, placebo, holdout); situation-A
+fusion over 7 nested network orders, phase-1 construction comparison, placebos; explanatory analysis; management
+objectives; resource frontier; targeted literature review; reports (`reports/phase2_*.md`).
+Not done: external validation (CRMS/Kissimmee), compartment-holdout validation, finer K grid, rerun of 2026 on
+reviewed data. Reproduction commands: README.md, "Phase 2".

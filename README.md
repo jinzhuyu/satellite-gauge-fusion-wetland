@@ -1,7 +1,12 @@
 # wetland_satellite_gauge_fusion
 
 Feasibility study: *When can satellite observations substitute for ground monitoring? A multiscale assessment
-of wetland hydrological conditions* (Greater Everglades, EDEN network, 2010–2025).
+of wetland hydrological conditions* (Greater Everglades, EDEN network, 2010–2025), and **phase 2**: adaptive
+satellite–gauge fusion and limited local calibration, with a 2026 confirmatory holdout.
+
+**Phase 2 start here:** `reports/phase2_executive_summary.md`, then `reports/phase2_numerical_results.md`,
+`phase2_methodological_audit.md`, `phase2_research_assessment.md`, `phase2_recommended_paper.md` and
+`phase2_literature_review.md`. Data sources: `DATA_PROVENANCE.md`.
 
 Everything here uses real data: EDEN/USGS daily water levels, MODIS MOD13Q1/MYD13Q1, Sentinel-2 L2A and Sentinel-1 RTC
 from Microsoft Planetary Computer (anonymous access). No synthetic satellite data is used anywhere.
@@ -12,7 +17,9 @@ config/study_config.yaml        study constants
 experimental_protocol.md        pre-specified protocol + change log
 research_status.md              what is done / pending, resume commands
 src/                            download, QC, preprocessing, alignment, models, evaluation
-experiments/e1..e5_*.py         experiments
+experiments/e1..e6_*.py         phase-1 experiments
+experiments/p2_*.py             phase-2 experiments and analyses
+figures/phase2, results/phase2  phase-2 figures and summary CSVs
 data/raw, data/processed        downloaded data (not versioned)
 results/tables|figures|diagnostics|logs
 reports/                        literature_review, data_feasibility, preliminary_results, research_assessment
@@ -38,5 +45,34 @@ python -m venv .venv; .\.venv\Scripts\pip install -r requirements.txt
 .\.venv\Scripts\python.exe experiments\sensitivity_exclude_bca18.py
 .\.venv\Scripts\python.exe experiments\figures_tables.py fig1 fig2 fig3 fig6 fig9 fig10 tables
 ```
+### Phase 2 (after the phase-1 data steps above)
+```powershell
+# 2026 holdout data (EDEN + satellite), then merge and preprocess
+.\.venv\Scripts\python.exe src\download_eden_period.py 2026-01-01 2026-12-31
+.\.venv\Scripts\python.exe src\download_satellite.py s2 --start 2026-01-01 --end 2026-12-31 --workers 40
+.\.venv\Scripts\python.exe src\download_satellite.py s1 --start 2026-01-01 --end 2026-12-31 --workers 16
+.\.venv\Scripts\python.exe src\download_satellite.py modis --start 2026-01-01 --end 2026-12-31 --workers 16
+.\.venv\Scripts\python.exe src\download_satellite.py s2 --merge; .\.venv\Scripts\python.exe src\download_satellite.py s1 --merge; .\.venv\Scripts\python.exe src\download_satellite.py modis --merge
+.\.venv\Scripts\python.exe src\preprocess_satellite.py modis s2 s1
+# situations B/C: limited local calibration (main, placebo, 2026 holdout)
+.\.venv\Scripts\python.exe experiments\p2_e1_local_calibration.py main --jobs 10
+.\.venv\Scripts\python.exe experiments\p2_e1_local_calibration.py placebo --jobs 10
+.\.venv\Scripts\python.exe experiments\p2_e1_local_calibration.py holdout --jobs 10
+# situation A: corrected/adaptive fusion over nested networks, original construction, placebos
+.\.venv\Scripts\python.exe experiments\p2_e2_fusion_networks.py nested --jobs 14
+.\.venv\Scripts\python.exe experiments\p2_e2_fusion_networks.py phase1 --jobs 4
+.\.venv\Scripts\python.exe experiments\p2_e2_fusion_networks.py placebo --jobs 6
+# analyses, figures
+.\.venv\Scripts\python.exe experiments\p2_analyze_local_calibration.py
+.\.venv\Scripts\python.exe experiments\p2_analyze_fusion.py
+.\.venv\Scripts\python.exe experiments\p2_analyze_placebo.py
+.\.venv\Scripts\python.exe experiments\p2_explain_benefit.py
+.\.venv\Scripts\python.exe experiments\p2_summary.py
+.\.venv\Scripts\python.exe experiments\p2_figures.py
+```
+Phase-2 code: `src/phase2_data.py` (audited features: regional rain, availability dates), `src/phase2_local_calibration.py`,
+`src/phase2_fusion.py`. Summaries: `results/phase2/*.csv`; figures: `figures/phase2/`. Exact package versions:
+`requirements-lock.txt`. Run time on 24 cores: about 1 h in total for the phase-2 experiments.
+
 `network_configurations.py` holds functions only; the split it produced is stored in `data/metadata/`.
 Downloads are resumable. Per-item files that already exist are skipped.

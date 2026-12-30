@@ -12,3 +12,8 @@ results/diagnostics/density_ckpt/
 
 # logs from long runs
 results/logs/*.err
+results/phase2/ckpt_*/
+results/phase2/lc_*.parquet
+!results/phase2/lc_primary_boot.parquet
+results/phase2/pilot_lc_*.parquet
+data/processed/p2_preds/

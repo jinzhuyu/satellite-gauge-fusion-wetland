@@ -1,0 +1,195 @@
+N,K,sat,mae,source,pareto
+0,0,1,28.040248572097536,B/C: limited calibration (M4),True
+0,1,1,14.831929636751616,B/C: limited calibration (M4),True
+0,3,1,12.632010689233642,B/C: limited calibration (M4),True
+0,7,1,11.611181514318648,B/C: limited calibration (M4),True
+0,14,1,11.264471294120227,B/C: limited calibration (M4),True
+0,30,1,11.292112725530012,B/C: limited calibration (M4),False
+0,60,1,11.248772751009655,B/C: limited calibration (M4),True
+0,90,1,11.265953336775269,B/C: limited calibration (M4),False
+0,180,1,11.235621749400158,B/C: limited calibration (M4),True
+0,365,1,11.239320136305704,B/C: limited calibration (M4),False
+0,0,0,29.2439161571758,B/C: limited calibration (M4),True
+0,1,0,16.669507388548134,B/C: limited calibration (M4),True
+0,3,0,14.293399898816473,B/C: limited calibration (M4),True
+0,7,0,13.215579059606052,B/C: limited calibration (M4),True
+0,14,0,12.977289239183476,B/C: limited calibration (M4),True
+0,30,0,13.051567947354528,B/C: limited calibration (M4),False
+0,60,0,12.977167912327213,B/C: limited calibration (M4),True
+0,90,0,12.941057571989363,B/C: limited calibration (M4),True
+0,180,0,12.938909738437529,B/C: limited calibration (M4),True
+0,365,0,12.933240454263212,B/C: limited calibration (M4),True
+1,0,1,27.874462752156223,B/C: limited calibration (M4),True
+1,1,1,14.154843332782942,B/C: limited calibration (M4),True
+1,3,1,11.598405235057816,B/C: limited calibration (M4),True
+1,7,1,10.37826788408008,B/C: limited calibration (M4),True
+1,14,1,10.344387214282024,B/C: limited calibration (M4),True
+1,30,1,10.267130242188626,B/C: limited calibration (M4),True
+1,60,1,10.225902236999609,B/C: limited calibration (M4),True
+1,90,1,10.248280957711286,B/C: limited calibration (M4),False
+1,180,1,10.218431272088637,B/C: limited calibration (M4),True
+1,365,1,10.214011581454486,B/C: limited calibration (M4),True
+1,0,0,28.746523293596933,B/C: limited calibration (M4),True
+1,1,0,16.30423807708575,B/C: limited calibration (M4),True
+1,3,0,12.966656429210436,B/C: limited calibration (M4),True
+1,7,0,11.495065686797664,B/C: limited calibration (M4),True
+1,14,0,11.577774306124333,B/C: limited calibration (M4),False
+1,30,0,11.353013358761546,B/C: limited calibration (M4),True
+1,60,0,11.362286042919957,B/C: limited calibration (M4),False
+1,90,0,11.348980582479518,B/C: limited calibration (M4),True
+1,180,0,11.34221004735406,B/C: limited calibration (M4),True
+1,365,0,11.325206404727709,B/C: limited calibration (M4),True
+3,0,1,27.977329194518404,B/C: limited calibration (M4),False
+3,1,1,12.489284505435757,B/C: limited calibration (M4),True
+3,3,1,10.87917407012442,B/C: limited calibration (M4),True
+3,7,1,9.72679080468842,B/C: limited calibration (M4),True
+3,14,1,9.51447805546752,B/C: limited calibration (M4),True
+3,30,1,9.57914879399664,B/C: limited calibration (M4),False
+3,60,1,9.494630403671218,B/C: limited calibration (M4),True
+3,90,1,9.480544685507995,B/C: limited calibration (M4),True
+3,180,1,9.473327236350167,B/C: limited calibration (M4),True
+3,365,1,9.464990452630332,B/C: limited calibration (M4),True
+3,0,0,28.49681193799785,B/C: limited calibration (M4),True
+3,1,0,13.583302867442862,B/C: limited calibration (M4),True
+3,3,0,11.80200828281614,B/C: limited calibration (M4),True
+3,7,0,10.530926199285584,B/C: limited calibration (M4),True
+3,14,0,10.2471937803795,B/C: limited calibration (M4),True
+3,30,0,10.276966647139908,B/C: limited calibration (M4),False
+3,60,0,10.200848609959056,B/C: limited calibration (M4),True
+3,90,0,10.175276619756014,B/C: limited calibration (M4),True
+3,180,0,10.17386505172905,B/C: limited calibration (M4),True
+3,365,0,10.16658370444907,B/C: limited calibration (M4),True
+5,0,1,27.451911469442244,B/C: limited calibration (M4),True
+5,1,1,12.24943986737364,B/C: limited calibration (M4),True
+5,3,1,10.23184232005492,B/C: limited calibration (M4),True
+5,7,1,9.302213923491967,B/C: limited calibration (M4),True
+5,14,1,9.142545388548603,B/C: limited calibration (M4),True
+5,30,1,9.168822660196216,B/C: limited calibration (M4),False
+5,60,1,9.122957929306494,B/C: limited calibration (M4),True
+5,90,1,9.115093564424232,B/C: limited calibration (M4),True
+5,180,1,9.094071404346389,B/C: limited calibration (M4),True
+5,365,1,9.097795917130874,B/C: limited calibration (M4),False
+5,0,0,28.01151319599714,B/C: limited calibration (M4),True
+5,1,0,13.335866791800314,B/C: limited calibration (M4),True
+5,3,0,11.089889999397052,B/C: limited calibration (M4),True
+5,7,0,9.968213879068562,B/C: limited calibration (M4),True
+5,14,0,9.806784498461738,B/C: limited calibration (M4),True
+5,30,0,9.867136241972675,B/C: limited calibration (M4),False
+5,60,0,9.816103570985042,B/C: limited calibration (M4),False
+5,90,0,9.798672871442706,B/C: limited calibration (M4),True
+5,180,0,9.782931534569316,B/C: limited calibration (M4),True
+5,365,0,9.782325936745623,B/C: limited calibration (M4),True
+10,0,1,26.6245505582936,B/C: limited calibration (M4),True
+10,1,1,10.79455643055698,B/C: limited calibration (M4),True
+10,3,1,8.758558148493757,B/C: limited calibration (M4),True
+10,7,1,7.869039742658109,B/C: limited calibration (M4),True
+10,14,1,7.654480777767331,B/C: limited calibration (M4),True
+10,30,1,7.723230590470546,B/C: limited calibration (M4),False
+10,60,1,7.6846402874922335,B/C: limited calibration (M4),False
+10,90,1,7.679071278800301,B/C: limited calibration (M4),False
+10,180,1,7.663189446280875,B/C: limited calibration (M4),False
+10,365,1,7.661062779000353,B/C: limited calibration (M4),False
+10,0,0,26.6303729604521,B/C: limited calibration (M4),True
+10,1,0,11.238733536238856,B/C: limited calibration (M4),True
+10,3,0,9.084996809544847,B/C: limited calibration (M4),True
+10,7,0,8.15856457277102,B/C: limited calibration (M4),True
+10,14,0,7.993651005953475,B/C: limited calibration (M4),True
+10,30,0,8.07236004069134,B/C: limited calibration (M4),False
+10,60,0,8.042501399557828,B/C: limited calibration (M4),False
+10,90,0,8.018810802856311,B/C: limited calibration (M4),False
+10,180,0,8.012991877431546,B/C: limited calibration (M4),False
+10,365,0,8.00831270700519,B/C: limited calibration (M4),False
+20,0,1,26.437934964333408,B/C: limited calibration (M4),True
+20,1,1,10.227183565543942,B/C: limited calibration (M4),True
+20,3,1,8.28585958801422,B/C: limited calibration (M4),True
+20,7,1,7.419285064481802,B/C: limited calibration (M4),True
+20,14,1,7.220353301857688,B/C: limited calibration (M4),True
+20,30,1,7.231359341907722,B/C: limited calibration (M4),False
+20,60,1,7.197030310051349,B/C: limited calibration (M4),True
+20,90,1,7.193421714860444,B/C: limited calibration (M4),True
+20,180,1,7.181065492129898,B/C: limited calibration (M4),True
+20,365,1,7.178010383218063,B/C: limited calibration (M4),True
+20,0,0,26.70952382958708,B/C: limited calibration (M4),False
+20,1,0,10.851179418370858,B/C: limited calibration (M4),True
+20,3,0,8.763610693269909,B/C: limited calibration (M4),True
+20,7,0,7.718765630242755,B/C: limited calibration (M4),True
+20,14,0,7.542203575128145,B/C: limited calibration (M4),True
+20,30,0,7.559042732411755,B/C: limited calibration (M4),False
+20,60,0,7.511726233800301,B/C: limited calibration (M4),True
+20,90,0,7.502615473133596,B/C: limited calibration (M4),True
+20,180,0,7.494341256218444,B/C: limited calibration (M4),True
+20,365,0,7.49186414098593,B/C: limited calibration (M4),True
+50,0,1,26.386484957299302,B/C: limited calibration (M4),True
+50,1,1,9.254721261918538,B/C: limited calibration (M4),True
+50,3,1,7.402306349818472,B/C: limited calibration (M4),True
+50,7,1,6.773116810134203,B/C: limited calibration (M4),True
+50,14,1,6.58197550227743,B/C: limited calibration (M4),True
+50,30,1,6.548830862710533,B/C: limited calibration (M4),True
+50,60,1,6.528908509616191,B/C: limited calibration (M4),True
+50,90,1,6.54065826411027,B/C: limited calibration (M4),False
+50,180,1,6.523255317778442,B/C: limited calibration (M4),True
+50,365,1,6.522837470484653,B/C: limited calibration (M4),True
+50,0,0,26.409519645747125,B/C: limited calibration (M4),True
+50,1,0,9.494661686263338,B/C: limited calibration (M4),True
+50,3,0,7.673272743088781,B/C: limited calibration (M4),True
+50,7,0,6.982475371942954,B/C: limited calibration (M4),True
+50,14,0,6.810737658827882,B/C: limited calibration (M4),True
+50,30,0,6.759456714368824,B/C: limited calibration (M4),True
+50,60,0,6.735451102620689,B/C: limited calibration (M4),True
+50,90,0,6.741168936748392,B/C: limited calibration (M4),False
+50,180,0,6.723505143224783,B/C: limited calibration (M4),True
+50,365,0,6.723505254213436,B/C: limited calibration (M4),False
+84,0,1,26.52863662136069,B/C: limited calibration (M4),False
+84,1,1,8.615793291672658,B/C: limited calibration (M4),True
+84,3,1,6.707391404671455,B/C: limited calibration (M4),True
+84,7,1,6.222339050408927,B/C: limited calibration (M4),True
+84,14,1,6.069659602254662,B/C: limited calibration (M4),True
+84,30,1,5.998937363246189,B/C: limited calibration (M4),True
+84,60,1,5.96743819829944,B/C: limited calibration (M4),True
+84,90,1,5.994360820951264,B/C: limited calibration (M4),False
+84,180,1,5.964101967834127,B/C: limited calibration (M4),True
+84,365,1,5.96621547436741,B/C: limited calibration (M4),False
+84,0,0,26.749326631735784,B/C: limited calibration (M4),False
+84,1,0,8.8530418220532,B/C: limited calibration (M4),True
+84,3,0,6.958399237839481,B/C: limited calibration (M4),True
+84,7,0,6.404086243274457,B/C: limited calibration (M4),True
+84,14,0,6.271662949055172,B/C: limited calibration (M4),True
+84,30,0,6.166329022221075,B/C: limited calibration (M4),True
+84,60,0,6.141077519894671,B/C: limited calibration (M4),True
+84,90,0,6.163538291843565,B/C: limited calibration (M4),False
+84,180,0,6.132726598191211,B/C: limited calibration (M4),True
+84,365,0,6.1351678116773565,B/C: limited calibration (M4),False
+0,1826,1,10.502600119300116,A: 5-yr history,True
+0,1826,0,11.958840687788287,A: 5-yr history,True
+1,1826,1,9.636554381031402,A: 5-yr history,True
+1,1826,0,10.436437637975466,A: 5-yr history,True
+2,1826,1,9.09919087367072,A: 5-yr history,True
+2,1826,0,9.645148461655928,A: 5-yr history,True
+3,1826,1,8.86114469468476,A: 5-yr history,True
+3,1826,0,9.365953721257782,A: 5-yr history,True
+4,1826,1,8.881153186608985,A: 5-yr history,False
+4,1826,0,9.41455681323106,A: 5-yr history,False
+5,1826,1,8.677891242338319,A: 5-yr history,True
+5,1826,0,9.17726881125172,A: 5-yr history,True
+6,1826,1,8.653357838014887,A: 5-yr history,True
+6,1826,0,9.10916836471698,A: 5-yr history,True
+7,1826,1,8.365506944680293,A: 5-yr history,True
+7,1826,0,8.725542945343115,A: 5-yr history,True
+8,1826,1,8.200313944593677,A: 5-yr history,True
+8,1826,0,8.517012238521495,A: 5-yr history,True
+9,1826,1,7.90252095428198,A: 5-yr history,True
+9,1826,0,8.172069046878287,A: 5-yr history,True
+10,1826,1,7.503440243276948,A: 5-yr history,True
+10,1826,0,7.7546927617907855,A: 5-yr history,True
+12,1826,1,7.497121946381944,A: 5-yr history,True
+12,1826,0,7.735525326989834,A: 5-yr history,True
+15,1826,1,7.265791206830794,A: 5-yr history,True
+15,1826,0,7.432984767741172,A: 5-yr history,True
+20,1826,1,6.936341499006469,A: 5-yr history,True
+20,1826,0,7.090941083811272,A: 5-yr history,True
+30,1826,1,6.460711255326065,A: 5-yr history,True
+30,1826,0,6.503468864311472,A: 5-yr history,True
+50,1826,1,5.540217573252666,A: 5-yr history,True
+50,1826,0,5.562687931007714,A: 5-yr history,True
+84,1826,1,5.01154423375863,A: 5-yr history,True
+84,1826,0,5.021812497204749,A: 5-yr history,True

@@ -1,0 +1,66 @@
+﻿no BCA18
+           Kstar_G                                Kstar_F                                
+target_cm      3    4     5    6    8    10   12      3    4     5     6    8    10   12
+N                                                                                       
+0             inf  inf   inf  inf  inf  inf  inf     inf  inf   inf   inf  inf  inf  3.0
+1             inf  inf   inf  inf  inf  inf  7.0     inf  inf   inf   inf  inf  7.0  3.0
+3             inf  inf   inf  inf  inf  7.0  3.0     inf  inf   inf   inf  inf  3.0  1.0
+5             inf  inf   inf  inf  inf  7.0  3.0     inf  inf   inf   inf  inf  3.0  1.0
+10            inf  inf   inf  inf  3.0  3.0  1.0     inf  inf   inf   inf  3.0  1.0  1.0
+20            inf  inf   inf  inf  3.0  1.0  1.0     inf  inf   inf  90.0  3.0  1.0  1.0
+50            inf  inf   inf  7.0  3.0  1.0  1.0     inf  inf   inf   7.0  3.0  1.0  1.0
+84            inf  inf  30.0  3.0  1.0  1.0  1.0     inf  inf  14.0   3.0  1.0  1.0  1.0
+holdout
+           Kstar_G                                 Kstar_F                              
+target_cm      3    4    5    6    8      10   12      3    4    5    6    8    10   12
+N                                                                                      
+0             inf  inf  inf  inf  inf    inf  inf     inf  inf  inf  inf  inf  inf  inf
+1             inf  inf  inf  inf  inf    inf  inf     inf  inf  inf  inf  inf  inf  inf
+3             inf  inf  inf  inf  inf    inf  inf     inf  inf  inf  inf  inf  inf  inf
+5             inf  inf  inf  inf  inf    inf  inf     inf  inf  inf  inf  inf  inf  inf
+10            inf  inf  inf  inf  inf    inf  3.0     inf  inf  inf  inf  inf  inf  3.0
+20            inf  inf  inf  inf  inf  180.0  3.0     inf  inf  inf  inf  inf  3.0  3.0
+50            inf  inf  inf  inf  inf    3.0  3.0     inf  inf  inf  inf  inf  3.0  3.0
+84            inf  inf  inf  inf  7.0    3.0  1.0     inf  inf  inf  inf  3.0  3.0  1.0
+N      0     1     3     5     10    20    50    84
+K                                                  
+0    3.92  2.76  2.04  2.24  1.26  1.31  1.24  1.08
+1    0.18  0.36  0.79 -0.46 -0.29 -0.30  0.01  0.30
+3    2.45  1.78  1.36  0.60  0.39  0.63  0.52  0.36
+7    2.30  1.69  1.20  0.53  0.12  0.41  0.40  0.29
+14   2.54  1.85  1.19  0.73  0.03  0.31  0.20  0.15
+30   2.57  1.85  1.22  0.75  0.14  0.37  0.26  0.20
+60   2.51  1.85  1.20  0.73  0.09  0.38  0.25  0.21
+90   2.51  1.84  1.20  0.72  0.09  0.37  0.25  0.20
+180  2.53  1.85  1.21  0.73  0.10  0.38  0.25  0.21
+365  2.52  1.84  1.20  0.71  0.09  0.37  0.25  0.21
+K    7     30    365
+N                   
+0    1.0   3.0   3.0
+1    5.0   5.0   3.0
+3   10.0  10.0  10.0
+5   10.0  10.0  10.0
+10  20.0  20.0  20.0
+20  50.0  50.0  50.0
+50  84.0  84.0  84.0
+84   NaN   NaN   NaN
+    target_cm   N     K  sat        mae                         source
+1           6  50  1826    0   5.562688                A: 5-yr history
+0           6  84    30    1   5.998937  B/C: limited calibration (M4)
+3           8  10    14    0   7.993651  B/C: limited calibration (M4)
+4           8  20     7    0   7.718766  B/C: limited calibration (M4)
+5           8  50     3    0   7.673273  B/C: limited calibration (M4)
+6           8   9  1826    1   7.902521                A: 5-yr history
+2           8  10     7    1   7.869040  B/C: limited calibration (M4)
+12         10   2  1826    0   9.645148                A: 5-yr history
+8          10   5     7    0   9.968214  B/C: limited calibration (M4)
+9          10  10     3    0   9.084997  B/C: limited calibration (M4)
+10         10  50     1    0   9.494662  B/C: limited calibration (M4)
+11         10   1  1826    1   9.636554                A: 5-yr history
+7          10   3     7    1   9.726791  B/C: limited calibration (M4)
+18         12   0  1826    0  11.958841                A: 5-yr history
+15         12   1     7    0  11.495066  B/C: limited calibration (M4)
+16         12   3     3    0  11.802008  B/C: limited calibration (M4)
+17         12  10     1    0  11.238734  B/C: limited calibration (M4)
+13         12   0     7    1  11.611182  B/C: limited calibration (M4)
+14         12   1     3    1  11.598405  B/C: limited calibration (M4)
