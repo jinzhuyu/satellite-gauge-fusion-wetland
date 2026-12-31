@@ -1,4 +1,6 @@
-# Phase 3, Task 1.1–1.2: audit of the phase-2 primary ΔK* outcome
+# Phase 3 statistical audit (Task 1)
+
+Sections 1–6: Task 1.1–1.2, audit of the phase-2 primary ΔK* outcome. Section 7: Task 1.3, sampling dates.
 
 Status: **completed** (executed analysis). Code: `phase3/experiments/p3_t1_deltaK_audit.py`. Outputs:
 `phase3/results/t1_outcome_counts.csv`, `t1_outcomes_by_cell.csv`, `t1_target_free_auc_dominance.csv`,
@@ -134,3 +136,36 @@ Erratum notes were added to `reports/phase2_executive_summary.md`, `phase2_numer
 `phase2_research_assessment.md` and `phase2_recommended_paper.md`, replacing the false statements (≤ 0.5 %; every
 interval includes 0; "do not reduce site visits" stated as a finding) and pointing to this report. Phase-2 code and
 results files are unchanged.
+
+## 7. Task 1.3: sampling-date construction
+
+Code: `phase3/experiments/p3_t1_sampling_audit.py`; outputs `phase3/results/t1_sampling_availability.csv`,
+`t1_sampling_phase2_realised.csv`.
+
+Findings on the phase-2 code (`src/phase2_local_calibration.py::sample_dates`):
+
+1. **Candidate days = days on which the target gauge reported a measured value.** Random (S2), regular (S3),
+   seasonal (S4), contrast (S5) and leverage (S6) visits are drawn from these days only. Every visit therefore
+   succeeds, and the schedule uses knowledge of the target's *future* data availability. Regular visits are regular
+   in the index of available days, not in calendar time.
+2. **Consecutive deployments (S1) are calendar-based.** K consecutive calendar days from a random start; days without
+   data are lost, so the realised number of observations is below K when there are gaps (mean 6.91 of 7, 29.5 of 30;
+   0 for a few deployments falling in long gaps). "K consecutive measurements" is thus K consecutive calendar days,
+   not K consecutive available measurements, and S1 was compared with the other strategies at slightly fewer
+   realised observations.
+3. **Scheduled visits were not distinguished from successful measurements;** no visit could fail.
+4. **Size of the problem depends on the year.** Data availability of the 41 evaluation stations was 97–99 % in
+   2022–2024 (median longest gap 0 days), so the phase-2 regular schedule deviated from a calendar schedule by
+   about 3 days on average (maximum 49 days); in 2022–2023, 98–99 % of calendar-scheduled visit days had data.
+   In 2025 (the phase-2 holdout calibration year) availability fell to a mean of 85 % (10th percentile 45 %, some
+   stations without any data), so the phase-2 holdout schedules were the most affected.
+5. **Elapsed time was ignored.** Regular K = 3 visits span about 6 months (K = 7: 9 months), while a logger
+   provides K days within K days; phase 2 compared them only at equal counts.
+6. **Measurements were treated as error-free daily means** of the continuous gauge record; a manual reading is an
+   instantaneous value with reading error.
+
+Corrections adopted for phase 3 (protocol §4): calendar schedules fixed at deployment; a visit succeeds only if data
+exist within ±2 days, otherwise it is a failed visit counted as effort; loggers record available days; realised
+measurements, visits, deployment days and elapsed time are recorded; a 2 cm reading-error sensitivity; the phase-2
+construction is kept as an explicit contrast (REG_avail, RND_avail) to quantify its impact. The impact estimate is
+reported in `reports/phase3_numerical_results.md`.
