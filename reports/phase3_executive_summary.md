@@ -59,6 +59,8 @@ It depends on the requirement and the regional network, and many requirements ca
 - Satellites do not make unattainable targets attainable and do not replace local calibration.
 - The benefit was not reproduced with the 2025 calibration year.
 - Effect on the tail (q90): inconclusive.
+- In CRMS, Sentinel-1 alone gave no benefit and a small loss in sparse networks (−2 to −3.5 pp).
+- So "satellites reduce field effort" is system- and sensor-dependent, not a general result.
 
 ## 5. When are temporary sensors preferable to periodic visits?
 
@@ -70,6 +72,8 @@ It depends on the requirement and the regional network, and many requirements ca
 - A network-wide campaign that deploys all short loggers at once is highly timing-dependent: R10 0.17–0.57 across
   start dates.
 - A logger of 7 days plus 2 later visits equals 3 visits.
+- In CRMS (tidal, short time-scale variability) the logger penalty is smaller (−2 to −10 pp) and absent in one year;
+  90-day loggers match 3 visits.
 - A 365-day logger equals daily data, so it is preferable only if logger-days are nearly free and a whole year can
   wait.
 
@@ -83,27 +87,42 @@ It depends on the requirement and the regional network, and many requirements ca
   feasible.
 - They are better than designing for the mean, but none delivers its nominal reliability on new regions.
 - Conformal guarantees do not apply (no exchangeability between regions).
+- CRMS (basins held out) shows the same ordering with lower shortfall: D2 0.35, D3 0.34, D4 0.19, D1 0.68.
 
 ## 7. Do the findings generalise beyond the Everglades?
 
 **Within the Everglades:** the plateau and the value of spacing generalise across schemes. Absolute reliability does
 not generalise across compartments or years.
 
-**Beyond:** see `phase3_external_validation.md`. The CRMS replication status and results are stated there and
-summarised in its conclusion; until it is complete, generalisation beyond the Everglades is **not established**.
+**Beyond (CRMS, coastal Louisiana: 318 stations, regional retraining, Sentinel-1 only):** partly.
+- **Replicated:**
+  - rapid gains from the first 3 measurements (≥ 50 % of the gain in all 48 cells);
+  - diminishing returns (47 of 48 cells);
+  - reliability capped by reference density;
+  - β = 0.9 unsupported except in dense networks;
+  - a penalty when whole basins are held out (−7 to −20 pp);
+  - out-of-sample shortfall of reliability-chosen designs, with the same ordering of rules.
+- **Weaker:** the visit-over-logger advantage (LOG7 − REG3 −2 to −8 pp vs −20 pp in EDEN; absent in one of three
+  years).
+- **Not replicated:** the satellite benefit. Sentinel-1-only features *lowered* reliability in sparse networks by 2–3.5
+  pp (CIs exclude 0).
+- See `phase3_external_validation.md`.
 
 ## 8. What is the strongest defensible journal paper?
 
-One integrated paper (Direction A, absorbing B–D as sections and E as supplement): "How reliable is satellite-assisted
-water-level monitoring at new wetland sites? Site-level reliability, field effort and transferability". The primary
-results include the negative ones: the ceiling, design non-transfer and the compartment penalty. There are no novelty
-claims for rapid calibration or chance-constrained design. Target: *Journal of Hydrology*; *Water Resources Research*
-only with a successful external replication.
+One integrated two-system paper (Direction A, absorbing B–D as sections and E as supplement): "How much field effort
+does water-level monitoring at new wetland sites need? Reliability ceilings, sampling strategy and transferability in
+two wetland systems". The primary results include the negative ones: the ceiling, design non-transfer, the
+compartment penalty and a satellite benefit that does not generalise. There are no novelty claims for rapid
+calibration or chance-constrained design. Target: *Journal of Hydrology*. *Water Resources Research* is possible but
+less likely, because the satellite result is not general and the method is not new.
 
 ## 9. Should we proceed to manuscript preparation?
 
-**CONDITIONAL GO.** Proceed if:
-1. the CRMS replication reproduces the qualitative patterns, or the paper is scoped as a single-system case study;
+**CONDITIONAL GO.** The CRMS replication reproduced the structural patterns. It did not reproduce the satellite benefit.
+Proceed if:
+1. the paper is framed around field effort, reliability ceilings and transfer in two systems, with the satellite
+   contribution reported as system- and sensor-dependent (not as a headline);
 2. the negative results are reported as primary;
 3. management thresholds are justified or presented as curves over τ;
 4. timing claims are stated as confirmed by the supplementary 16-seed, per-site-date run (done in phase 3).

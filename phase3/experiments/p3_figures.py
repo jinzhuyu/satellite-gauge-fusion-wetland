@@ -139,6 +139,8 @@ def fig7():
         ax.set_xticks(kx([0, 3, 30, 365])); ax.set_xticklabels(["0", "3", "30", "365"]); ax.set_ylim(0, 1)
     axs[0].set_ylabel("Share of sites with MAE ≤ 10 cm"); axs[0].legend(fontsize=7, loc="upper left")
     fig.text(0.5, -0.04, "Regular calibration visits K (log scale)", ha="center", color=INK)
+    fig.text(0.0, -0.13, "Spatial-block holdout, 318 CRMS stations, regional retraining, model M4, calibration 2021; "
+             "band = 95 % cluster-bootstrap interval.", fontsize=6.5, color=MUTED)
     save(fig, "fig7_crms_replication")
 
 

@@ -65,5 +65,4 @@ domains (different hydrology, missing S2/MODIS and rain) would make meaningless.
 
 ## 5. Execution status
 
-The external-validation status (Sentinel-1 extraction, CRMS runs, results) is given in
-`reports/phase3_external_validation.md`.
+The external validation was executed: 1,950 of 1,990 Sentinel-1 scenes were extracted, and 40 (2 %) were unreadable after a retry. Results are in `phase3_external_validation.md`.

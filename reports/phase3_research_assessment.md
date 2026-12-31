@@ -28,7 +28,7 @@ This assessment states what the evidence supports, including unfavourable result
 | **RQ2** number, timing, duration | Number: diminishing returns after 3–7. Timing: regular or seasonal spacing; random days are worse at K ≤ 3. Duration: short consecutive deployments are inefficient and timing-sensitive [C]. |
 | **RQ3** measurements for prescribed reliability | For τ = 10 cm, β ≥ 0.8 is reached empirically only with N ≥ 20 reference gauges and is never supported by a 95 % lower bound. For τ = 15 cm, β = 0.9 is reached with 2–5 visits when N ≥ 3 [C]. |
 | **RQ4** least-effort combination | A few (2–6) spread visits plus satellites; loggers never on the cost frontier for logger cost ρ_d > 0 [C]. |
-| **RQ5** generalisation | Poor across compartments without in-compartment references (cmpB). Year-dependent. Reliability-based designs do not transfer across clusters or regions [C]. Other systems: CRMS §4 [V]. |
+| **RQ5** generalisation | Poor across compartments without in-compartment references (cmpB). Year-dependent. Reliability-based designs do not transfer across clusters or regions [C]. Other systems: structure replicated in CRMS, satellite benefit not [V]. |
 
 **Scope.** RQ1–RQ5 fit one paper if RQ4 is reduced to a resource-frontier section and RQ5 is treated as the
 validation backbone. A narrower and stronger scope is RQ2 + RQ3 + RQ5, with RQ1 as context.
@@ -52,7 +52,7 @@ validation backbone. A narrower and stronger scope is RQ2 + RQ3 + RQ5, with RQ1 
 | Generalisability | Compartment holdout shows limits; CRMS [V] | — | Likely general | Depends on sensor suite; CRMS S1-only [V] | Region-proxy features |
 | Reviewer criticisms | "Expected diminishing returns"; "single system"; "10 cm threshold arbitrary" | "Formulation not new; method fails" | "Too narrow / obvious" | "Satellite effect small; one calibration year" | "Underpowered" |
 | Additional work | External replication; threshold sensitivity (done: τ grid) | Hierarchical / region-aware design rules | Cost data for loggers vs visits | Year-to-year stability with more calibration years | Larger sample |
-| Journals | J. Hydrology; Water Resources Research (only if CRMS replicates) | — | Environ. Monit. Assess. | Remote Sens. Environ. (too weak); J. Hydrology | Ecological Indicators |
+| Journals | J. Hydrology (primary); WRR less likely | — | Environ. Monit. Assess. | Remote Sens. Environ. (too weak); J. Hydrology | Ecological Indicators |
 | **Recommendation** | **CONDITIONAL GO**: core of the paper | **PIVOT**: becomes the negative-results section of A ("reliability targets are capped and designs chosen for reliability fail out of sample") | **Merge** into A as RQ2 evidence | **Merge** into A as RQ1; no standalone satellite paper | **STOP** standalone; brief section or supplement |
 
 **One paper or two?** One integrated paper (A, with B, C and D as components and E in the supplement). The
@@ -60,22 +60,36 @@ directions share data, endpoints and validation. Splitting them would produce tw
 
 ## 4. External validation
 
-See `phase3_external_validation.md` for CRMS execution status and results, and the H1–H5 outcomes. How they change
-this assessment is stated there.
+CRMS (318 coastal Louisiana stations, regional retraining, Sentinel-1 only; details in `phase3_external_validation.md`):
+
+| Hypothesis | Outcome |
+|---|---|
+| H1 rapid gain | replicated |
+| H2 diminishing returns | replicated |
+| H3 satellite benefit in sparse networks | **not replicated**: −2 to −3.5 pp, CIs exclude 0 |
+| H4 visits beat loggers | same direction, smaller (−2 to −8 pp), absent in 2021 |
+| H5 design rules out of sample | same ordering; shortfall 0.19–0.35 for D2–D4 on held-out basins |
+
+The basin-holdout penalty also replicates (−7 to −20 pp).
+
+**Consequences for the Directions:**
+- Direction A is strengthened: two contrasting systems show the same structure.
+- Direction D (satellite complementarity) is weakened further. The satellite effect is system- and sensor-dependent.
+- Direction C is qualified: the size of the logger penalty depends on the time scale of water-level variability.
 
 ## 5. Recommendation
 
 **CONDITIONAL GO** toward one manuscript built on Direction A.
 
 **Conditions:**
-1. The CRMS replication must reproduce the qualitative pattern: plateau after a few spread visits, spacing beating
-   consecutive days, and reliability capped by reference density. If it does not, present EDEN as a single-system
-   case study and target a regional journal.
+1. Condition met for the structural results (CRMS replicated the plateau, the reliability ceiling, the holdout
+   penalty and design non-transfer). The satellite contribution must be reported as system- and sensor-dependent.
+   The CRMS satellite arm is S1-only, so it is not a full replication of the EDEN sensor suite.
 2. Report as primary results:
    - the reliability ceiling;
    - the failure of reliability-chosen designs out of sample;
    - the compartment-holdout penalty;
-   - the year-dependence of the satellite benefit.
+   - the year-, system- and sensor-dependence of the satellite benefit.
 3. No novelty claims for rapid calibration, reliability-based or chance-constrained design, or conformal guarantees.
 4. Treat management thresholds as illustrative. Justify them ecologically, or present the full τ curves.
 5. Logger and spacing claims are backed by the supplementary 16-seed, per-site-date run. LOG-7 − REG-3 is −20 pp at

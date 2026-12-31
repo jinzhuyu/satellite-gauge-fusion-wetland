@@ -1,0 +1,13 @@
+jobs 12
+spatial__N84_balanced 1408
+spatial__N50_balanced 1417
+spatial__N20_balanced 1434
+spatial__N10_balanced 1408
+spatial__N5_balanced 1428
+spatial__N3_balanced 1444
+spatial__N1_balanced 1427
+spatial__N0_none 1363
+cmpB__N84_balanced 1394
+cmpB__N10_balanced 1332
+cmpB__N3_balanced 1363
+cmpB__N0_none 1183

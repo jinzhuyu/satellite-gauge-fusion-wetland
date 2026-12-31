@@ -89,4 +89,19 @@ Cal 2022, spatial, M4; mean MAE / R10:
 | 4 | Validation schemes: random, spatial, compartment, strict compartment |
 | 5 | Design rules out of sample: cost vs shortfall frequency |
 | 6 | Satellite benefit by site-difficulty quartile |
-| 7 | CRMS replication (only if the CRMS run completed; see external validation) |
+| 7 | CRMS replication (calibration 2021; `fig7_crms_replication`) |
+
+## CRMS external validation (Task 9; details in `phase3_external_validation.md`)
+
+| Quantity | Value |
+|---|---|
+| Stations / basins | 318 / 9; Sentinel-1 scenes 1,950 of 1,990 |
+| R10 at K = 7 (F, calibration 2022), N = 0 / 3 / 10 / 84 | 0.36 / 0.77 / 0.84 / 0.93 |
+| Largest R10 95 % lower bound | 0.90 (N = 84, K = 60) |
+| H1 fraction of gain from first 3 measurements | 0.51–0.89 (median 0.72) |
+| H2 holds | 47 / 48 cells |
+| ΔR10 F − G, sparse, K = 7 (2021 / 2022 / 2023) | −2.3 / −2.6 / −3.5 pp (all CIs exclude 0) |
+| ΔR10 F − G, dense | −0.3 to +0.4 pp (n.s.) |
+| LOG7 − REG3, sparse (2021 / 2022 / 2023) | −1.4 / −4.9 / −8.4 pp |
+| Basin-holdout penalty, R10 at K = 7 | −7 to −20 pp |
+| Design shortfall on held-out basins: D1 / D2 / D3 / D4 / D5 | 0.68 / 0.35 / 0.34 / 0.19 / 0.56 |
