@@ -46,10 +46,28 @@ N = 3, with satellite (`t4_strategy_summary.csv`):
   - Hybrids recover part of the gap.
 - With N = 84 every strategy lies within 0.75–0.87, so the choice matters much less in dense networks.
 
-**Logger timing risk.**
+**Logger timing risk (main run: shared, network-wide dates).**
 - With N = 3 (F), LOG-7 reliability ranges from 0.17 to 0.57 across its 4 start dates, and LOG-30 from 0.38 to 0.60.
 - REG-7 ranges only 0.69–0.74, and REG-3 0.60–0.64.
-- K = 1 is also date-dependent: REG-1 0.25–0.50, RND-1 0.46–0.56. The apparent REG-1 vs RND-1 difference is date noise.
+- K = 1 is also date-dependent: REG-1 0.25–0.50, RND-1 0.46–0.56.
+
+**Supplementary timing run (deviation 11; 16 seeds, dates drawn per site; `t4_timing_*.csv`).** The conclusions hold
+when design-date uncertainty is averaged over sites.
+
+ΔR10 against REG-3 (with satellite, 95 % cluster-bootstrap CI):
+
+| Contrast | N = 0 | N = 3 | N = 10 | N = 84 |
+|---|---|---|---|---|
+| LOG-7 − REG-3 | −15 pp (−25 to −6) | −20 pp (−27 to −13) | −18 pp (−24 to −13) | −8 pp (−13 to −4) |
+| LOG-30 − REG-3 | −14 pp | −17 pp (−26 to −9) | −15 pp | −6 pp |
+| LOG-90 − REG-3 | −10 pp | −7 pp (−12 to −1) | −6 pp | −3 pp (−6 to −0.3) |
+
+- Every logger contrast excludes 0.
+- LOG-7 is worse even than REG-2 (N = 3: −16 pp).
+- HYB L7 + 2 visits is indistinguishable from REG-3 (−2 pp, CI −7 to +3).
+- RND-1 − REG-1 ≈ 0, which confirms that the main-run REG-1 vs RND-1 gap was date noise.
+- RND-3 and RND-7 are slightly worse than regular spacing (−3 to −4 pp at N = 3).
+- Reliabilities in this run match the main run: REG-3 0.63 vs 0.61; REG-7 0.71 vs 0.71 (N = 3).
 
 **CON/ADA rules.**
 - CON-3 and ADA-3 slightly exceed REG-3 at N = 3 (0.73 and 0.68 vs 0.61).

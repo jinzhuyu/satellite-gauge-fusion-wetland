@@ -47,11 +47,11 @@ validation backbone. A narrower and stronger scope is RQ2 + RQ3 + RQ5, with RQ1 
 | Practical significance | High (field programme planning) | High in principle | Medium (operational guidance) | High | Medium–high |
 | Scientific contribution | Site-level reliability ceilings and their dependence on network density and holdout. New to wetlands, analogous to streamflow work. | Mostly negative: designs chosen for reliability do not transfer | Clear but narrow; expected given rapid calibration | Satellite benefit quantified with corrected inference; modest | Weak (AUC about 0.7–0.8, n = 117) |
 | Methodological novelty | Low (empirical reliability, cluster bootstrap) | Low: chance-constrained design is established; conformal not applicable | Low | Low | Low |
-| Strength of evidence | Strong within EDEN (125 sites × 3 years × 4 schemes) [C] | Strong that transfer fails [C]; no positive method | Strong mean effect; logger timing based on 4 start dates [E] | Strong for sparse vs dense contrast in 2022; unstable in 2025 calibration | Weak |
+| Strength of evidence | Strong within EDEN (125 sites × 3 years × 4 schemes) [C] | Strong that transfer fails [C]; no positive method | Strong; confirmed with 16 per-site date draws [C] | Strong for sparse vs dense contrast in 2022; unstable in 2025 calibration | Weak |
 | Statistical rigour | Pre-registered endpoints, Holm, cluster bootstrap, n_eff | Out-of-sample splits; shortfall and regret | Seed spread only; not in CIs | Holm-adjusted; equivalence not claimed | Cross-validated AUC, no CI |
 | Generalisability | Compartment holdout shows limits; CRMS [V] | — | Likely general | Depends on sensor suite; CRMS S1-only [V] | Region-proxy features |
 | Reviewer criticisms | "Expected diminishing returns"; "single system"; "10 cm threshold arbitrary" | "Formulation not new; method fails" | "Too narrow / obvious" | "Satellite effect small; one calibration year" | "Underpowered" |
-| Additional work | External replication; threshold sensitivity (done: τ grid) | Hierarchical / region-aware design rules | More start dates (cheap) | Year-to-year stability with more calibration years | Larger sample |
+| Additional work | External replication; threshold sensitivity (done: τ grid) | Hierarchical / region-aware design rules | Cost data for loggers vs visits | Year-to-year stability with more calibration years | Larger sample |
 | Journals | J. Hydrology; Water Resources Research (only if CRMS replicates) | — | Environ. Monit. Assess. | Remote Sens. Environ. (too weak); J. Hydrology | Ecological Indicators |
 | **Recommendation** | **CONDITIONAL GO**: core of the paper | **PIVOT**: becomes the negative-results section of A ("reliability targets are capped and designs chosen for reliability fail out of sample") | **Merge** into A as RQ2 evidence | **Merge** into A as RQ1; no standalone satellite paper | **STOP** standalone; brief section or supplement |
 
@@ -78,4 +78,5 @@ this assessment is stated there.
    - the year-dependence of the satellite benefit.
 3. No novelty claims for rapid calibration, reliability-based or chance-constrained design, or conformal guarantees.
 4. Treat management thresholds as illustrative. Justify them ecologically, or present the full τ curves.
-5. Add more logger start dates and design seeds before publishing timing claims [F].
+5. Logger and spacing claims are backed by the supplementary 16-seed, per-site-date run. LOG-7 − REG-3 is −20 pp at
+   N = 3 (95 % CI −27 to −13) [C, deviation 11].

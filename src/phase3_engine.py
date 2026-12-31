@@ -246,7 +246,7 @@ def snap(sched_pos, avail_pos, tol=2):
     return np.unique(near[ok])
 
 
-def schedules(level, cal0, ndays, avail_pos, dg_year, sd_ref, has_next):
+def schedules(level, cal0, ndays, avail_pos, dg_year, sd_ref, has_next, site_seed=0):
     """Yield dict(strat, par, seed, pos, V, Dd, E, elapsed, maint, noise). Positions relative to IDX.
     cal0: IDX position of 1 Jan of the calibration year; avail_pos: absolute positions with measured data in the
     calibration year (and in later years for maintenance)."""
@@ -262,6 +262,23 @@ def schedules(level, cal0, ndays, avail_pos, dg_year, sd_ref, has_next):
         el = int(allp.max() - allp.min() + 1) if len(allp) else 0
         out.append(dict(strat=strat, par=par, seed=seed, pos=pos, V=V, Dd=Dd, E=E, elapsed=el, maint=maint, noise=noise))
 
+    if level == "timing":
+        # supplementary design-date sensitivity (protocol deviation 11): 16 seeds per design, dates drawn per site
+        # (site-specific offset via site_seed) so that design-date uncertainty averages over sites.
+        for K in (1, 2, 3, 7):
+            for sd in range(16):
+                u = np.random.default_rng([site_seed, 1000 * sd + K, 1]).random()
+                add("REG", K, sd, (cal0 + np.floor((np.arange(K) + u) * ndays / K)).astype(int), K)
+                rng = np.random.default_rng([site_seed, 5000 + 1000 * sd + K, 2])
+                add("RND", K, sd, cal0 + np.sort(rng.choice(ndays, K, replace=False)), K)
+        for d in (3, 7, 14, 30, 90):
+            for sd in range(16):
+                a = cal0 + int(np.random.default_rng([site_seed, 9000 + 1000 * sd + d, 3]).integers(0, ndays - d + 1))
+                add("LOG", d, sd, [], 2, Dd=d, E=1, logger=[(a, d)])
+        for sd in range(16):
+            rng = np.random.default_rng([site_seed, 11000 + sd, 4]); a = int(rng.integers(0, 118))
+            add("HYB", 1, sd, [cal0 + a + 120, cal0 + a + 240], 4, Dd=7, E=1, logger=[(cal0 + a, 7)])
+        return out
     full = level == "full"
     reg_seeds = 3; rnd_seeds = 2 if full else 2
     for K in KGRID:
@@ -386,7 +403,7 @@ def run_job(scheme, cfg, level, cal_years, last_eval=2025):
                     continue
                 cal0 = int(np.flatnonzero(years == cy)[0]); nd = int(np.sum(years == cy))
                 combos = schedules(level, cal0, nd, avail, dgy.iloc[cal0:cal0 + nd], float(np.nanstd(arms["G"][0][i][TRMASK])),
-                                   has_next=len(ev_years) >= 2)
+                                   has_next=len(ev_years) >= 2, site_seed=SITES.index(i))
                 emask = {yy: (years == yy) & np.isfinite(y) for yy in ev_years}
                 for c in combos:
                     meths = method_plan(c, level) if c["par"] > 0 or c["strat"] in ("HYB", "MNT") else ["M0"]

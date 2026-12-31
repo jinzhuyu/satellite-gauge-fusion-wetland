@@ -4,6 +4,10 @@ Feasibility study: *When can satellite observations substitute for ground monito
 of wetland hydrological conditions* (Greater Everglades, EDEN network, 2010–2025), and **phase 2**: adaptive
 satellite–gauge fusion and limited local calibration, with a 2026 confirmatory holdout.
 
+**Phase 3 start here:** `reports/phase3_executive_summary.md`, then `phase3_research_assessment.md`,
+`phase3_reliability_analysis.md`, `phase3_monitoring_design.md`, `phase3_external_validation.md`,
+`phase3_recommended_paper.md`. The protocol (frozen before the confirmatory runs, with a deviation log) is in
+`reports/phase3_experimental_protocol.md`; phase-3 code, results and figures are in `phase3/`.
 **Phase 2 start here:** `reports/phase2_executive_summary.md`, then `reports/phase2_numerical_results.md`,
 `phase2_methodological_audit.md`, `phase2_research_assessment.md`, `phase2_recommended_paper.md` and
 `phase2_literature_review.md`. Data sources: `DATA_PROVENANCE.md`.
@@ -76,3 +80,23 @@ Phase-2 code: `src/phase2_data.py` (audited features: regional rain, availabilit
 
 `network_configurations.py` holds functions only; the split it produced is stored in `data/metadata/`.
 Downloads are resumable. Per-item files that already exist are skipped.
+
+### Phase 3 (after the phase-1/2 data steps)
+```powershell
+# EDEN: role-rotation reliability runs (about 1.5 h on 24 cores), analyses, figures
+.\.venv\Scripts\python.exe phase3\experiments\p3_e1_reliability.py main --jobs 16
+.\.venv\Scripts\python.exe phase3\experiments\p3_e3_timing.py
+cd phase3\experiments
+..\..\.venv\Scripts\python.exe p3_analyze_reliability.py
+..\..\.venv\Scripts\python.exe p3_analyze_effort_design.py
+..\..\.venv\Scripts\python.exe p3_analyze_mgmt_difficult.py
+..\..\.venv\Scripts\python.exe p3_analyze_timing.py
+cd ..\..
+# CRMS external validation: download CRMS_Continuous_Hydrographic.zip and CRMS_Sites.zip from
+# https://cims.coastal.la.gov/RequestedDownloads/ZippedFiles/ into data\raw\crms\ (unzip the sites gdb to data\raw\crms\sites_gdb)
+.\.venv\Scripts\python.exe -I src\crms_preprocess.py
+foreach ($i in 0..3) { Start-Process .\.venv\Scripts\python.exe -ArgumentList "src\crms_download_s1.py","--part","$i","--nparts","4" }
+.\.venv\Scripts\python.exe src\crms_download_s1.py --merge
+.\.venv\Scripts\python.exe phase3\experiments\p3_e2_crms.py --jobs 12
+cd phase3\experiments; ..\..\.venv\Scripts\python.exe p3_analyze_crms.py; ..\..\.venv\Scripts\python.exe p3_figures.py; cd ..\..
+```

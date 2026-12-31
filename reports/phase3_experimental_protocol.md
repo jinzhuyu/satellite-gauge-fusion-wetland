@@ -198,3 +198,8 @@ definition.
 10. CRMS Sentinel-1 windows are read from the first COG overview (20 m) instead of native 10 m, because the extraction
     was network-bound. About 280 items extracted earlier are at 10 m. On a test item (155 stations) the 20 m and 10 m
     aggregates agree with r = 0.996 at 100 m and r >= 0.9998 at 500 m and 1 km (mean absolute difference 0.02–0.26 dB).
+11. (Before running it.) Supplementary design-date sensitivity run (`phase3/experiments/p3_e3_timing.py`): REG and RND
+    with K in {1, 2, 3, 7}, LOG with d in {3, 7, 14, 30, 90}, and HYB L7+V2, 16 seeds each, with dates drawn per site.
+    Spatial scheme, N in {0, 3, 10, 84}, calibration 2022. It tests whether the logger-vs-visit and K <= 3 conclusions
+    survive when design-date uncertainty is averaged over sites. It is a sensitivity analysis and does not replace the
+    primary endpoints.
