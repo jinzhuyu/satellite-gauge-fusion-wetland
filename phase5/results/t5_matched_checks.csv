@@ -1,0 +1,47 @@
+system,check,value
+EDEN,retained rows with N_real == N,1.0
+EDEN,info rows with target inside its own network (removed),1592
+EDEN,info rows total,21000
+EDEN,compartments,7
+EDEN,realizations per random design,3
+EDEN,ref_in1_minus_out|train_out K0: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,ref_in1_minus_out|train_out K7: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,ref_in1_minus_out|train_out K30: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,ref_in1_minus_out|train_in K0: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,ref_in1_minus_out|train_in K7: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,ref_in1_minus_out|train_in K30: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,in1_minus_swap|train_out K0: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,in1_minus_swap|train_out K7: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,in1_minus_swap|train_out K30: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,in1_minus_swap|train_in K0: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,in1_minus_swap|train_in K7: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,in1_minus_swap|train_in K30: paired units / units in cell a / in cell b,2124/2124/2250
+EDEN,train_in_minus_out|out K0: paired units / units in cell a / in cell b,2250/2250/2250
+EDEN,train_in_minus_out|out K7: paired units / units in cell a / in cell b,2250/2250/2250
+EDEN,train_in_minus_out|out K30: paired units / units in cell a / in cell b,2250/2250/2250
+EDEN,train_in_minus_out|in1 K0: paired units / units in cell a / in cell b,2124/2124/2124
+EDEN,train_in_minus_out|in1 K7: paired units / units in cell a / in cell b,2124/2124/2124
+EDEN,train_in_minus_out|in1 K30: paired units / units in cell a / in cell b,2124/2124/2124
+CRMS,retained rows with N_real == N,1.0
+CRMS,info rows with target inside its own network (removed),1056
+CRMS,info rows total,31800
+CRMS,compartments,9
+CRMS,realizations per random design,2
+CRMS,ref_in1_minus_out|train_out K0: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,ref_in1_minus_out|train_out K7: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,ref_in1_minus_out|train_out K30: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,ref_in1_minus_out|train_in K0: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,ref_in1_minus_out|train_in K7: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,ref_in1_minus_out|train_in K30: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,in1_minus_swap|train_out K0: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,in1_minus_swap|train_out K7: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,in1_minus_swap|train_out K30: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,in1_minus_swap|train_in K0: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,in1_minus_swap|train_in K7: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,in1_minus_swap|train_in K30: paired units / units in cell a / in cell b,3090/3090/3180
+CRMS,train_in_minus_out|out K0: paired units / units in cell a / in cell b,3180/3180/3180
+CRMS,train_in_minus_out|out K7: paired units / units in cell a / in cell b,3180/3180/3180
+CRMS,train_in_minus_out|out K30: paired units / units in cell a / in cell b,3180/3180/3180
+CRMS,train_in_minus_out|in1 K0: paired units / units in cell a / in cell b,3090/3090/3090
+CRMS,train_in_minus_out|in1 K7: paired units / units in cell a / in cell b,3090/3090/3090
+CRMS,train_in_minus_out|in1 K30: paired units / units in cell a / in cell b,3090/3090/3090

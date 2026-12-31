@@ -25,3 +25,16 @@ phase4/results/t3_schedule_descriptors.parquet
 phase4/results/t2_decomp_site.parquet
 phase4/logs/*.err
 .pytest_cache/
+
+# phase 5: large regenerable intermediates (re-create with phase5/experiments/p5_decomp.py) and run logs
+phase5/results/t2_decomp_site.parquet
+phase5/results/t3_schedule_descriptors.parquet
+phase5/logs/*.err
+
+# manuscript build by-products and the distributable archive (re-create with manuscript/tools/build_all.ps1)
+manuscript/*.log
+manuscript/*.blg
+manuscript/*.aux
+manuscript/*.zip
+# per-site temporal-dependence table is stored gzipped (t3_temporal_dependence.csv.gz)
+phase5/results/t3_temporal_dependence.csv

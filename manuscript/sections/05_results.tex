@@ -1,0 +1,129 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Calibration efficiency}
+\label{sec:res:efficiency}
+
+A few regularly spaced measurements removed most of the error at a new gauge in both systems (Fig.~\ref{fig:efficiency}). Without local data, the EDEN prediction is dominated by the unknown station level, and with three reference gauges the mean site MAE was \val{eden.mae.N3.K0}~cm. One measurement reduced it to \val{eden.mae.N3.K1}~cm, three to \val{eden.mae.N3.K3}~cm and seven to \val{eden.mae.N3.K7}~cm, against \val{eden.mae.N3.K365}~cm with daily measurements over the full year. In CRMS, where the prior level is closer to the truth, the corresponding values were \val{crms.mae.N3.K0}, \val{crms.mae.N3.K1}, \val{crms.mae.N3.K3}, \val{crms.mae.N3.K7} and \val{crms.mae.N3.K365}~cm. Measured from the one-measurement calibration, three measurements achieved \val{eden.gainfrac.K3.lo}--\val{eden.gainfrac.K3.hi}\% (EDEN) and \val{crms.gainfrac.K3.lo}--\val{crms.gainfrac.K3.hi}\% (CRMS) of the reduction reached with 365 measurements, and seven measurements achieved \val{eden.gainfrac.K7.lo}--\val{eden.gainfrac.K7.hi}\% and \val{crms.gainfrac.K7.lo}--\val{crms.gainfrac.K7.hi}\%, across network sizes. Calibration approaches its plateau more slowly in CRMS, which is consistent with its faster dynamics (Section~\ref{sec:res:timing}).
+
+The size of the reference network set the level of the plateau. At seven measurements, the mean site MAE ranged from \val{eden.mae.N0.K7}~cm without reference gauges to \val{eden.mae.N84.K7}~cm with 84 gauges in EDEN, and from \val{crms.mae.N0.K7} to \val{crms.mae.N84.K7}~cm in CRMS. The share of site--schedule pairs with MAE at or below 10~cm followed the same pattern (Fig.~\ref{fig:efficiency}c,d). The Bayesian calibration mattered most when measurements were few: with three measurements and three reference gauges, OLS gave a mean MAE of \val{crms.olsK3.N3}~cm in CRMS against \val{crms.m4K3.N3}~cm for the Bayesian estimator, whereas the two estimators were within about 1~cm of each other at seven measurements.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_calibration_efficiency}
+\caption{Calibration efficiency. (a,b) Mean site MAE and (c,d) share of site--schedule pairs with MAE $\leq10$~cm against the number of regularly spaced local measurements $K$ in one calibration year, for reference networks of $N$ gauges. Bayesian calibration, no satellite features, calibration years 2022 and 2023, 50 paired schedules per site. $K=0$ uses the prior calibration. The shaded band marks $K=3$ to 7. Note the logarithmic MAE axis.}
+\label{fig:efficiency}
+\end{figure}
+
+\subsection{What limits further improvement}
+\label{sec:res:budget}
+
+The exact budget of Eq.~\eqref{eq:budget} shows that the plateau is not calibration noise (Fig.~\ref{fig:budget}; Table~S1). With a single measurement, the terms that more measurements can reduce ($B_K+X_K+V_K$) made up \val{eden.shareCal.K1.lo}--\val{eden.shareCal.K1.hi}\% of the mean MSE in EDEN and \val{crms.shareCal.K1.lo}--\val{crms.shareCal.K1.hi}\% in CRMS. With three measurements they had fallen to \val{eden.shareCal.K3.lo}--\val{eden.shareCal.K3.hi}\% and \val{crms.shareCal.K3.lo}--\val{crms.shareCal.K3.hi}\%, and with seven to \val{eden.shareCal.K7.lo} to \val{eden.shareCal.K7.hi}\% and \val{crms.shareCal.K7.lo} to \val{crms.shareCal.K7.hi}\% (ranges over network sizes and satellite arms). Negative values arise because the cross term $X_K$ was negative in every configuration; at seven measurements it ranged from \val{eden.X.K7.lo} to \val{eden.X.K7.hi}~cm$^2$ in EDEN and from \val{crms.X.K7.lo} to \val{crms.X.K7.hi}~cm$^2$ in CRMS. Under the Bayesian estimator, the shrinkage offset $B_K$ and the cross term largely cancel at large $K$, so they should be read together and not as separate shares.
+
+At seven measurements the linear-calibration discrepancy $A$ amounted to \val{eden.shareA.K7.lo}--\val{eden.shareA.K7.hi}\% of the mean MSE in EDEN and \val{crms.shareA.K7.lo}--\val{crms.shareA.K7.hi}\% in CRMS, and the temporal transfer term $T$ to \val{eden.shareT.K7.lo}--\val{eden.shareT.K7.hi}\% and \val{crms.shareT.K7.lo}--\val{crms.shareT.K7.hi}\%. Together $A+T$ amounted to \val{eden.shareAT.K7.lo}--\val{eden.shareAT.K7.hi}\% and \val{crms.shareAT.K7.lo}--\val{crms.shareAT.K7.hi}\% of the mean MSE; values above 100\% are possible because $X_K<0$. Learning curves fitted as $A_\infty+B/K$ reached plateaus close to $A+T$: for three reference gauges, $A_\infty=\val{eden.ainf.N3}$~cm$^2$ against $A+T=\val{eden.floorAT.N3}$~cm$^2$ in EDEN and \val{crms.ainf.N3} against \val{crms.floorAT.N3}~cm$^2$ in CRMS.
+
+Neither floor term is a physical limit. $A$ is conditional on the regional predictor and on the linear calibration form, and it fell from \val{eden.ainf.N3} to \val{eden.ainf.N84}~cm$^2$ (fitted plateau, EDEN) when the network grew from 3 to 84 gauges. $T$ is the cost of transferring one year's best calibration to later years. A calibration fitted to the five training years, which are older than the calibration year, had an MSE \val{eden.hist.excess.lo}--\val{eden.hist.excess.hi}\% (EDEN) and \val{crms.hist.excess.lo}--\val{crms.hist.excess.hi}\% (CRMS) larger than the full calibration-year fit, which indicates that the site's relation to the regional signal drifts over time, so that a longer but older record does not give a more precise calibration.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_error_decomposition}
+\caption{Exact budget of the mean squared evaluation error (Eq.~\ref{eq:budget}) for regular schedules with Bayesian calibration, no satellite features, for (a,b) EDEN and (c,d) CRMS with 3 and 84 reference gauges. Bars show the signed terms; diamonds show their sum, the mean MSE over 50 schedules, averaged over sites and the calibration years 2022 and 2023. $X_K$ is plotted below zero where negative. Note the different vertical scales.}
+\label{fig:budget}
+\end{figure}
+
+\subsection{The marginal value of additional measurements}
+\label{sec:res:marginal}
+
+Paired contrasts between values of $K$ quantify what each additional block of measurements buys (Table~\ref{tab:kcontrasts}). Going from three to seven measurements reduced the mean MSE by \val{eden.d3to7.mse.lo}--\val{eden.d3to7.mse.hi}\% in EDEN and \val{crms.d3to7.mse.lo}--\val{crms.d3to7.mse.hi}\% in CRMS, the mean MAE by \val{eden.d3to7.mae.lo}--\val{eden.d3to7.mae.hi} and \val{crms.d3to7.mae.lo}--\val{crms.d3to7.mae.hi}~cm, and raised the 10-cm reliability by \val{eden.d3to7.r.lo}--\val{eden.d3to7.r.hi} and \val{crms.d3to7.r.lo}--\val{crms.d3to7.r.hi} percentage points, with all intervals excluding zero. Going from seven to 365 measurements reduced the mean MSE by \val{eden.d7to365.mse.lo}--\val{eden.d7to365.mse.hi}\% (EDEN) and \val{crms.d7to365.mse.lo}--\val{crms.d7to365.mse.hi}\% (CRMS) and the mean MAE by \val{eden.d7to365.mae.lo}--\val{eden.d7to365.mae.hi} and \val{crms.d7to365.mae.lo}--\val{crms.d7to365.mae.hi}~cm. The corresponding reliability gains were \val{eden.d7to365.r.lo}--\val{eden.d7to365.r.hi} and \val{crms.d7to365.r.lo}--\val{crms.d7to365.r.hi} percentage points, and for \val{eden.d7to365.rci0} of five network sizes in each system the interval included zero. Beyond 30 measurements, the MSE reduction was \val{eden.d30to365.mse.lo}--\val{eden.d30to365.mse.hi}\% and \val{crms.d30to365.mse.lo}--\val{crms.d30to365.mse.hi}\%.
+
+Reliability gains can exceed what the small MAE changes suggest because reliability counts sites that cross the threshold. To first order, the change in $R_\tau$ is the density $f_K(\tau)$ of site errors at $\tau$ multiplied by the mean MAE reduction of sites near $\tau$. This approximation reproduced the observed reliability changes closely (Fig.~\ref{fig:mechanism}c; correlation \val{mech.r}, mean absolute difference \val{mech.mad} percentage points). The density of site errors at 10~cm was higher in sparse networks (EDEN \val{eden.dens.N3} against \val{eden.dens.N84} per cm with 3 and 84 gauges; CRMS \val{crms.dens.N3} against \val{crms.dens.N84}), so the same MAE reduction moves more sites across the threshold when the network is sparse. A reliability gain of a few percentage points therefore reflects a shift of the error distribution near the threshold, not a large improvement at typical sites.
+
+\begin{table}[t]
+\centering
+\caption{Paired effect of additional regularly spaced measurements (Bayesian calibration, no satellite features). Reductions are positive. $\Delta$MSE is the relative reduction of mean MSE, $\Delta$MAE the reduction of mean MAE and $\Delta R_{10}$ the gain in the share of site--schedule pairs with MAE $\leq10$~cm. Site means over 50 paired schedules and the calibration years 2022 and 2023; 95\% two-stage cluster bootstrap intervals in parentheses.}
+\label{tab:kcontrasts}
+\scriptsize
+\input{tables/tab3_kcontrasts}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig4_threshold_mechanism}
+\caption{Why small MAE gains produce reliability gains. (a,b) Cumulative distributions of site MAE for $K=3$, 7 and 365 with three reference gauges; the shaded band marks 8.5--11.5~cm around the 10-cm requirement. (c) Observed change in the 10-cm reliability between pairs of $K$ values against the first-order prediction $f_K(10)\times$ mean MAE reduction of sites within 1.5~cm of the threshold, for all network sizes and both satellite arms ($K$ pairs 3--7, 7--30 and 7--365).}
+\label{fig:mechanism}
+\end{figure}
+
+\subsection{Timing, temporal dependence and instruments}
+\label{sec:res:timing}
+
+Temporal dependence differed sharply between the systems (Table~\ref{tab:systems}; Fig.~\ref{fig:dependence}a). The calibration residual had a median lag-1 autocorrelation of \val{eden.td.rescal.lag1} in EDEN and \val{crms.td.rescal.lag1} in CRMS and fell below $1/e$ after \val{eden.td.rescal.decor} and \val{crms.td.rescal.decor} days. The water level itself was more persistent than the residual (EDEN $e$-folding lag \val{eden.td.wl.decor} days, CRMS \val{crms.td.wl.decor} days), because the regional prediction removes the shared seasonal and regional signal. With the fitted exponential correlation, a full year of daily measurements carried the information of about \val{eden.keff.expfit} (EDEN) and \val{crms.keff.expfit} (CRMS) independent measurements for the calibration (Fig.~\ref{fig:dependence}b). The absolute values depend on the correlation model: halving and doubling the correlation scale gave \val{eden.keff.expdouble}--\val{eden.keff.exphalf} in EDEN and \val{crms.keff.expdouble}--\val{crms.keff.exphalf} in CRMS, and the truncated empirical correlation gave \val{eden.keff.empirical} and \val{crms.keff.empirical}. A first-order autoregressive model with the empirical lag-1 value gave \val{crms.keff.ar1lag1} in CRMS, an overstatement caused by its fast exponential decay beyond lag one. Under every model except the autoregressive one, CRMS had \val{keff.ratio.lo} to \val{keff.ratio.hi} times more independent calibration information per year than EDEN. The effective number grew almost linearly up to about seven measurements and saturated beyond 30, which mirrors the learning curves. Effective sample size is a description of information, not a full explanation of accuracy: across schedules, the number of measurements and the elapsed time explained most of the cross-validated variance of the OLS calibration error (CV $R^2$ \val{eden.cv.base} in EDEN, \val{crms.cv.base} in CRMS), and information descriptors such as the spread of $Z$ and the log-determinant of the information matrix raised it only to \val{eden.cv.all} and \val{crms.cv.all}.
+
+Consecutive days are nearly the same observation in a slow system. At an equal number of measurements, a $d$-day logger record was less accurate than $d$ regular visits in both systems (Table~\ref{tab:loggers}; Fig.~\ref{fig:dependence}c): by \val{eden.eqcount.N3.lo}--\val{eden.eqcount.N3.hi}~cm in EDEN and \val{crms.eqcount.N3.lo}--\val{crms.eqcount.N3.hi}~cm in CRMS with three reference gauges, and by \val{eden.eqcount.N84.lo}--\val{eden.eqcount.N84.hi} and \val{crms.eqcount.N84.lo}--\val{crms.eqcount.N84.hi}~cm with 84. The penalty scaled with the decorrelation time of the calibration residual.
+
+At an equal number of field visits the comparison is different, because a logger needs only two visits for $d$ measurements (Fig.~\ref{fig:loggers}). In EDEN, loggers of every deployment length were less accurate than two regular visits; with three reference gauges the difference was \val{eden.log7vsreg2.N3}~cm (95\% interval \val{eden.log7vsreg2.N3.lo} to \val{eden.log7vsreg2.N3.hi}) for a 7-day logger and \val{eden.log90vsreg2.N3}~cm (\val{eden.log90vsreg2.N3.lo} to \val{eden.log90vsreg2.N3.hi}) for a 90-day logger. In CRMS, short loggers were slightly less accurate than two visits (7 days: \val{crms.log7vsreg2.N3}~cm, \val{crms.log7vsreg2.N3.lo} to \val{crms.log7vsreg2.N3.hi}), and loggers of 30 days or longer were not distinguishable from two visits (30 days: \val{crms.log30vsreg2.N3}~cm, \val{crms.log30vsreg2.N3.lo} to \val{crms.log30vsreg2.N3.hi}; 90 days: \val{crms.log90vsreg2.N3}~cm, \val{crms.log90vsreg2.N3.lo} to \val{crms.log90vsreg2.N3.hi}). Hybrids that added visits to a short logger were less accurate than the same number of regular visits in EDEN (L7+2V against four visits: \val{eden.l7p2vvsreg4.N3}~cm) and close to them in CRMS (\val{crms.l7p2vvsreg4.N3}~cm, \val{crms.l7p2vvsreg4.N3.lo} to \val{crms.l7p2vvsreg4.N3.hi}). A 7-day logger whose installation or retrieval coincides with an existing visit outperformed that single visit in CRMS (\val{crms.log7vsreg1.N3}~cm, \val{crms.log7vsreg1.N3.lo} to \val{crms.log7vsreg1.N3.hi}) and was indistinguishable from it in EDEN (\val{eden.log7vsreg1.N3}~cm, \val{eden.log7vsreg1.N3.lo} to \val{eden.log7vsreg1.N3.hi}).
+
+Loggers deliver their data quickly. A $d$-day logger completed its calibration record after $d$ days, whereas two regular visits spread over the year needed about six months and seven visits about ten months (Table~S4). Where a calibrated record is needed soon after installation, this difference in elapsed time can matter more than the accuracy differences above, which were at most a few centimetres in CRMS.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig5_temporal_dependence}
+\caption{Temporal dependence and its consequence for consecutive measurements. (a) Median autocorrelation of the calibration residual (solid, with interquartile band) and of the water level (dashed). (b) Median regression effective number of measurements $\Keff$ for regular schedules under the fitted exponential correlation; the band spans the halved and doubled correlation scale and the empirical correlation. (c) Equal-count comparison: site MAE of a $d$-day logger record minus that of $d$ regular visits, with 95\% cluster bootstrap intervals, for 3 (filled) and 84 (open) reference gauges. Three reference gauges and calibration year 2022 in (a,b).}
+\label{fig:dependence}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig6_loggers_visits}
+\caption{Loggers, visits and hybrids at equal or explicitly accounted field effort. (a) Site MAE of a $d$-day logger (two visits) minus that of two regular visits. (b) Hybrids and a one-visit logger scenario against regular schedules; the comparison L7+3V against four and seven visits brackets a five-visit schedule that was not simulated. Points are paired site means over 16 schedules and three calibration years with 95\% cluster bootstrap intervals; filled symbols for 3 and open symbols for 84 reference gauges; EDEN in blue, CRMS in brown.}
+\label{fig:loggers}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Paired differences in site MAE (cm) between logger-based options and regular visits (option minus regular; negative favours the logger option), grouped by what is held equal. Bayesian calibration, no satellite features; 16 schedules per site; calibration years 2022--2024 (EDEN) and 2021--2023 (CRMS); 95\% cluster bootstrap intervals in parentheses.}
+\label{tab:loggers}
+\scriptsize
+\input{tables/tab4_loggers}
+\end{table}
+
+\subsection{Representativeness of the reference information}
+\label{sec:res:representativeness}
+
+At a fixed number of reference gauges, the composition of the training data and of the network changed the error substantially (Fig.~\ref{fig:representativeness}). In EDEN, the case without training stations and without a reference gauge inside the target's unit (D) was \val{eden.DminusA.lo}--\val{eden.DminusA.hi}~cm worse at seven measurements than the case with both (A), across network sizes; in CRMS the difference was \val{crms.DminusA.lo}--\val{crms.DminusA.hi}~cm. The difference between cases A and D in EDEN was comparable to the gain from enlarging the network from one to 50 gauges.
+
+Training coverage of the target's unit was the clearest effect. Without an inside reference gauge, including stations of the target's unit in the training data lowered the site MAE by \val{eden.train.out.hi.abs}--\val{eden.train.out.lo.abs}~cm in EDEN and by \val{crms.train.out.hi.abs}--\val{crms.train.out.lo.abs}~cm in CRMS, at identical network size and with identical distances to the nearest reference gauge. The sign was the same at every network size and in every network realisation. With an inside gauge present, the training effect was smaller (EDEN \val{eden.train.in.hi.abs}--\val{eden.train.in.lo.abs}~cm, CRMS \val{crms.train.in.hi.abs}--\val{crms.train.in.lo.abs}~cm), so training coverage and a live inside gauge partly substitute for each other.
+
+The effect of a live reference gauge inside the unit is harder to separate from proximity. Replacing the inside gauge by the nearest outside gauge (swap) increased the distance to the nearest reference gauge by \val{eden.swap.trainout.dd.lo}--\val{eden.swap.trainout.dd.hi}~km on average in EDEN and \val{crms.swap.trainout.dd.lo}--\val{crms.swap.trainout.dd.hi}~km in CRMS. When the unit was not in the training data, the inside gauge was associated with a lower site MAE by \val{eden.swap.trainout.raw.hi}~to~\val{eden.swap.trainout.raw.lo}~cm (EDEN) and \val{crms.swap.trainout.raw.hi}~to~\val{crms.swap.trainout.raw.lo}~cm (CRMS). Adjusted to equal nearest-gauge distance, the estimates shrank to \val{eden.swap.trainout.adj.hi}~to~\val{eden.swap.trainout.adj.lo}~cm and \val{crms.swap.trainout.adj.hi}~to~\val{crms.swap.trainout.adj.lo}~cm, and the interval included zero for \val{eden.swap.trainout.adjci0} of \val{eden.swap.trainout.nlev} network sizes in EDEN and \val{crms.swap.trainout.adjci0} of \val{crms.swap.trainout.nlev} in CRMS. The comparison of an inside gauge with an all-outside network is confounded by much larger distance differences (\val{eden.out.dd.lo}--\val{eden.out.dd.hi}~km in EDEN, \val{crms.out.dd.lo}--\val{crms.out.dd.hi}~km in CRMS) and is not interpreted as a unit effect. The evidence therefore supports a role of training coverage, a smaller and less certain role of an inside reference gauge, and does not show that unit membership alone causes the differences.
+
+Satellite features acted as an additional source of regional information whose value depended on the system and the sensors. In EDEN, adding MODIS, Sentinel-1 and Sentinel-2 features raised the 10-cm reliability at three measurements by \val{eden.sat.dR} percentage points (\val{eden.sat.dR.lo} to \val{eden.sat.dR.hi}) in sparse networks and by \val{eden.sat.dRdense} in dense networks. The sensor ablation attributed most of the EDEN gain to MODIS (site MAE change at three reference gauges and seven measurements: MODIS alone \val{eden.sat.modis.N3}~cm, all sensors \val{eden.sat.all.N3}~cm, Sentinel-1 alone \val{eden.sat.s1.N3}~cm, Sentinel-2 alone \val{eden.sat.s2.N3}~cm). In CRMS, where only Sentinel-1 was available, the satellite arm lowered the sparse-network reliability by \val{crms.sat.dR.abs} percentage points (\val{crms.sat.dR.lo} to \val{crms.sat.dR.hi}; Holm-adjusted $p=\val{crms.sat.pholm}$). The difference between systems is confounded by the sensors available and is not evidence that satellites cannot help in coastal Louisiana.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig7_representativeness}
+\caption{Representativeness at matched network size ($K=7$, Bayesian calibration, calibration year 2022). (a,b) Mean site MAE for the four combinations of training coverage of the target's hydrological unit and an inside reference gauge, each with exactly $N$ live gauges. (c,d) Paired effects with 95\% intervals from a bootstrap over hydrological units and stations: training coverage without an inside gauge (train-in minus train-out), inside gauge against the nearest outside gauge without training coverage (in1 minus swap), and the same contrast adjusted to equal nearest-gauge distance. Negative values favour the first option. Intervals are wide in EDEN because only seven units are resampled.}
+\label{fig:representativeness}
+\end{figure}
+
+\subsection{Reliability at stated accuracy requirements}
+\label{sec:res:reliability}
+
+Empirical reliability rose quickly with the first measurements and then levelled off at values set mainly by the network (Fig.~\ref{fig:reliability}). At a 10-cm requirement, the largest empirical reliability over all cells was \val{eden.rb.topR}\% in EDEN and \val{crms.rb.topR}\% in CRMS. At 5~cm no cell exceeded \val{eden.rb.maxR5}\% (EDEN) or \val{crms.rb.maxR5}\% (CRMS).
+
+The lower bounds tell a more cautious story (Table~\ref{tab:reliability}). The median bootstrap standard error of $R_{10}$ was \val{eden.rb.se} percentage points in EDEN and \val{crms.rb.se} in CRMS with spatial clusters, and \val{eden.rb.sereg} and \val{crms.rb.sereg} with hydrological units. A 90\% target at 10~cm was reached by the empirical reliability in \val{crms.rb.R.ge90} CRMS and \val{eden.rb.R.ge90} EDEN cells, but by the primary pointwise bound in only \val{crms.rb.lcbkm.ge90} CRMS cells and \val{eden.rb.lcbkm.ge90} EDEN cells, and by the small-cluster and simultaneous bounds in none. The CRMS cell with the highest reliability (\val{crms.rb.topR}\%) had a pointwise bound of \val{crms.rb.topLcb}\% and a simultaneous bound of \val{crms.rb.topSlcb}\%. An 80\% target was supported by the simultaneous bound in \val{crms.rb.slcbkm.ge80} of \val{crms.rb.ncells} CRMS cells, all with 20 or more reference gauges, and in \val{eden.rb.slcbkm.ge80} EDEN cells; in EDEN the pointwise bound reached 80\% in \val{eden.rb.lcbkm.ge80} cells and the unit-based bound in \val{eden.rb.lcbreg.ge80}. Treating sites as independent would have inflated these counts considerably (Table~\ref{tab:reliability}).
+
+The estimates also depend on which units are evaluated. Removing one hydrological unit at a time from the evaluated EDEN sites moved the 10-cm reliability at seven measurements and three reference gauges between \val{eden.loro.min}\% and \val{eden.loro.max}\%, a range of \val{eden.loro.span} percentage points; in CRMS the range was \val{crms.loro.span} percentage points. Requirement-driven design rules that selected the cheapest schedule meeting a reliability target on part of the network did not deliver that target reliably on held-out units (Supplementary Material, Section~S4).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig8_reliability}
+\caption{Empirical reliability and its lower bounds for (a,b) a 10-cm and (c,d) a 15-cm requirement on site MAE (regular schedules, Bayesian calibration, no satellite features, calibration year 2022). Lines show empirical reliability; shaded areas extend down to the pointwise one-sided 95\% cluster bootstrap bound; dotted lines show the simultaneous 95\% bound over all $K$ of the curve. Dashed horizontal lines mark 80\% and 90\%.}
+\label{fig:reliability}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Number of design cells (calibration year $\times$ network size $\times$ satellite arm $\times$ $K$) in which a statistic of the 10-cm reliability reaches 0.8 or 0.9. Bounds are one-sided at 95\%. The naive Clopper--Pearson bound treats sites as independent and is shown only for contrast.}
+\label{tab:reliability}
+\small
+\input{tables/tab5_reliability}
+\end{table}

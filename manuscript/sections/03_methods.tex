@@ -1,0 +1,83 @@
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Emulating the installation of a new gauge}
+\label{sec:emulation}
+
+Every station was treated in turn as a target, that is, as a site where a new gauge is installed at the start of a calibration year. The analyst is assumed to have the live daily records of an existing reference network of $N$ gauges, a regional model trained on existing stations, satellite and rainfall covariates, and $K$ local water-level measurements taken at the target during the calibration year. The target's record before installation, its later values and anything derived from them are not available. Accuracy is scored on the target's observed daily water levels in the years after the calibration year.
+
+For a target $i$, calibration year $c$ and a measurement schedule, the annual mean absolute error (MAE) is computed over the observed days of each evaluation year with at least 180 observed days. The site loss $L_i$ is the mean of the annual MAEs over the evaluation years. In the decomposition experiment (Section~\ref{sec:design}), where squared errors are needed, MSE and MAE are pooled over all evaluation days instead. Both summaries rank designs almost identically.
+
+\subsection{Regional predictor and target independence}
+\label{sec:predictor}
+
+The regional predictor is a pooled gradient-boosting model \citep[LightGBM;][]{Ke2017} trained on all training stations jointly. Its response is the daily water-level anomaly from each station's mean over the training years. Its features are summaries of the concurrent anomalies of the reference gauges (the inverse-distance-weighted mean anomaly, the anomaly of the nearest reporting gauge, the seven-day change of the weighted mean and the spread across gauges), the distances to the nearest gauges, two pairs of seasonal harmonics, regional rainfall in EDEN, and, in the satellite arm F, standardised satellite features. The arm without satellite features is labelled G. Hyperparameters were fixed before this study and were not tuned on evaluation data. We denote by $Z_i(t)$ the predicted anomaly at target $i$ on day $t$.
+
+Targets are predicted by cross-fitting over seven spatial folds formed by k-means clustering of station coordinates. For the targets of a fold, the regional model, the calibration priors and the standardisation constants are estimated only from stations of the other folds. When a target belongs to the nominal reference network, it is removed from the reference features of the training frames and replaced by the nearest training station, so that the target's pre-installation record cannot enter model fitting through other stations' features. At prediction time the target's reference network is the nominal network minus the target, and the other gauges of the fold act as live references, as they would after installation. An automated test confirms target independence: the target's entire record is replaced by a perturbed copy (original $+50$~cm plus Gaussian noise with 30~cm standard deviation) and the pipeline is rerun. Regional predictions, priors and final calibrated predictions were unchanged in all 48 tested cells, covering both systems, all fold schemes, two network sizes, network members and non-members, and both arms.
+
+\subsection{Local calibration}
+\label{sec:calibration}
+
+The regional prediction is calibrated with the linear map $\hat y_i(t) = a + bZ_i(t)$, written $\hat y = \theta^\top x$ with $x(t)=(1,Z_i(t))^\top$ and $\theta=(a,b)^\top$. The intercept absorbs the station's mean level and datum, which the anomaly model cannot know. The slope absorbs differences in the amplitude of the local response.
+
+Without local data ($K=0$), the prediction uses $a=c_0$, an inverse-distance-weighted mean of the training-period mean levels of training stations and live reference gauges, and $b=1$. With $K$ measurements $(t_k, y_k)$, the primary estimator is a Bayesian linear calibration with a Gaussian prior $\theta\sim\mathcal N(m_0,P_0^{-1})$, $m_0=(c_0+\mu_{\mathrm{dev}},\,\bar b)^\top$ and $P_0=\mathrm{diag}(1/\tau^2,1/\tau_b^2)$. Its posterior mean is
+\begin{equation}
+\hat\theta=\big(X^\top X/s^2+P_0\big)^{-1}\big(X^\top y/s^2+P_0m_0\big),\qquad s^2=\sigma^2K/n_{\mathrm{eff}},
+\label{eq:m4}
+\end{equation}
+where $X$ is the $K\times2$ design matrix and $n_{\mathrm{eff}}=1+\sum_k(1-\rho^{g_k})/(1+\rho^{g_k})$ is the first-order autoregressive effective count for gaps $g_k$ between consecutive measurement dates. The hyperparameters $(\tau^2,\tau_b^2,\sigma^2,\rho,\bar b,\mu_{\mathrm{dev}})$ are estimated by inner cross-fitting on training stations only. Ordinary least squares (OLS) for $K\geq3$ is used as a reference estimator in the decomposition. This is a standard shrinkage estimator; its role here is to make one and two measurements usable, not to introduce a new method.
+
+\subsection{Measurement schedules}
+\label{sec:schedules}
+
+A schedule fixes field activities in calendar time without knowledge of which days the gauge will report. Regular schedules (REG) place $K$ visits at days $\lfloor (k+u)\,n_d/K\rfloor$, $k=0,\dots,K-1$, of the $n_d$-day calibration year, with a random phase $u\sim U(0,1)$. A visit yields a measurement if the gauge recorded a value within two days of the scheduled date, and otherwise it is a failed visit that counts as effort without data. Random schedules (RND) draw $K$ calendar days at random, and seasonal schedules (SEA) split visits between wet and dry seasons. A logger deployment (LOG) of $d$ days starts on a random day and records every day in the window with a gauge value; it requires one visit to install and one to retrieve. Hybrids combine a logger with later visits, for example a 7-day logger followed by two or three visits (L7+2V, L7+3V) or a 30-day logger followed by one visit (L30+1V).
+
+Schedules are paired by design. For each station, calibration year and replicate $b$, the random quantities (phase, permutation and start day) are drawn once from a seed that depends only on the station, the year and $b$. The same draws define the schedules for every network size and satellite arm, so comparisons across $N$ and arms use identical dates, and comparisons across $K$ use common random numbers. Random schedules are nested across $K$. The scheduled and obtained dates of every schedule were hashed and verified to be identical across network sizes and arms before analysis.
+
+\subsection{Exact decomposition of the evaluation error}
+\label{sec:decomposition}
+
+The decomposition conditions on the regional predictor and on the linear calibration form. For a target, let $E$ be its observed evaluation days, $S=|E|^{-1}\sum_{t\in E}x(t)x(t)^\top$, and define two reference calibrations: $\theta^*_E$, the least-squares fit on the evaluation days (a hindsight calibration used only for diagnosis), and $\theta^*_C$, the least-squares fit on all observed days of the calibration year. For any $\theta$, the normal equations of $\theta^*_E$ give the Pythagorean identity
+\begin{equation}
+\mathrm{MSE}_E(\theta)=A+(\theta-\theta^*_E)^\top S(\theta-\theta^*_E),\qquad A=\mathrm{MSE}_E(\theta^*_E).
+\end{equation}
+Averaging over $B$ schedules with estimates $\theta_b$, mean $\bar\theta$ and covariance $\hat\Sigma_\theta$, and inserting $\theta^*_C$, gives the exact budget
+\begin{equation}
+\overline{\mathrm{MSE}}=A+T+B_K+X_K+V_K,
+\label{eq:budget}
+\end{equation}
+with $T=\lVert\theta^*_C-\theta^*_E\rVert_S^2$, $B_K=\lVert\bar\theta-\theta^*_C\rVert_S^2$, $X_K=2(\bar\theta-\theta^*_C)^\top S(\theta^*_C-\theta^*_E)$, $V_K=\mathrm{tr}(S\hat\Sigma_\theta)$ and $\lVert v\rVert_S^2=v^\top Sv$. These are the classical bias--variance and least-squares identities \citep{Murphy1988,Gupta2009,Hastie2009}, evaluated exactly at each site instead of in expectation.
+
+The terms have specific meanings. $A$ is the linear-calibration discrepancy: the error that remains with the best possible $a+bZ$ map fitted in hindsight on the evaluation days. It is conditional on the predictor and on the calibration form and is not an irreducible physical uncertainty; a better predictor, a richer calibration or other information can reduce it. $T$ is the temporal transfer error: the loss incurred because the best full-year calibration of the calibration year is not the best calibration for the evaluation years. It contains genuine changes of the site's relation to the regional signal, for example through vegetation, management or datum changes, but also differences in the hydrological conditions sampled by the two periods and the sampling error of $\theta^*_C$; it is not purely environmental change. $B_K$ is the systematic offset of the $K$-measurement calibration from the full-year calibration, including prior shrinkage. $V_K$ is the variance across schedules. $X_K$ is a cross term that can be negative; it is negative when, on average, the $K$-measurement calibration errs in the direction of the evaluation-year optimum. Because $X_K$ can be negative, the terms are not shares of a whole and no term can be described as a fixed percentage of error that a given action eliminates. When $K$ grows towards the full year under OLS, $B_K$, $X_K$ and $V_K$ vanish and the mean MSE approaches $A+T$. Under the Bayesian estimator the prior keeps $B_K$ and $X_K$ non-zero, but their sum is close to zero at large $K$. The numerical residual of Eq.~\eqref{eq:budget} was below $\val{identity.maxrel}$ in relative terms at every site.
+
+\subsection{Temporal dependence and effective number of measurements}
+\label{sec:dependence}
+
+Autocorrelation functions were computed with pairwise-complete lags for four daily series: the observed water level, the regional prediction $Z$, the regional residual (observed minus uncalibrated prediction) and the calibration residual (observed minus the full-year calibration). Summaries are the lag-1 autocorrelation, the integrated autocorrelation time summed to the first lag with autocorrelation below 0.05, the $e$-folding lag, and the scale $L$ of a fitted exponential correlation $r(h)=\exp(-h/L)$. The calibration residual is the relevant series for the information content of calibration measurements.
+
+Two effective sample sizes are distinguished. The mean effective sample size $K^2/\sum_{j,k}R_{jk}$ \citep{BayleyHammersley1946,Zieba2010}, with $R$ the correlation matrix of the residuals on the measurement dates, describes the information about a mean level. The regression effective number
+\begin{equation}
+\Keff=K\,\frac{\mathrm{tr}\big(S(X^\top X)^{-1}\big)}{\mathrm{tr}\big(S(X^\top X)^{-1}X^\top RX(X^\top X)^{-1}\big)}
+\end{equation}
+is the number of independent, equally informative measurements that would give the same predictive variance of the OLS calibration under correlated errors. It depends on the dates through $R$ and on the spread of $Z$ through $X$. The primary correlation model is the fitted exponential; sensitivity analyses halve and double $L$, use a first-order autoregressive model with the empirical lag-1 value, and use the empirical autocorrelation truncated where it falls below 0.05 and projected to a positive semi-definite matrix. $\Keff$ is reported for spread schedules only, because ratio-based effective sizes are not meaningful for blocks of consecutive days.
+
+\subsection{Resource accounting for loggers and visits}
+\label{sec:resources}
+
+Field effort is described by the number of physical visits $V$, logger deployments, logger-days, the elapsed time from the first to the last field activity, the scheduled and obtained number of measurements, and the equipment required. A regular schedule with $K$ visits has $V=K$ and needs no logger. A $d$-day logger has $V=2$ and yields up to $d$ daily values within $d$ days. Hybrids L7+2V, L7+3V and L30+1V have $V=4$, 5 and 3. No monetary values are attached to these quantities.
+
+Comparisons are grouped by what is held equal. In comparisons of type A the number of measurements is equal (LOG $d$ against REG $d$). In type B the number of physical visits is equal (LOG $d$ against REG2, L30+1V against REG3, L7+2V against REG4), and L7+3V is bracketed by REG4 and REG7 because no five-visit regular schedule was simulated. Type C contains other practical comparisons, notably LOG7 against a single visit, which corresponds to a logger installed or retrieved during a visit that would take place anyway. All comparisons are paired within sites.
+
+\subsection{Statistical inference}
+\label{sec:stats}
+
+Uncertainty from the finite set of sites was estimated with a two-stage cluster bootstrap \citep{EfronTibshirani1993,Cameron2008}: ten k-means clusters of station coordinates were resampled with replacement, then stations within the selected clusters, with 2000 replicates. Site-level quantities were first averaged over schedules, calibration years and network configurations, and contrasts were formed within sites before resampling. Intervals are 95\% percentile intervals and are not adjusted for the number of contrasts reported, except for the pre-specified satellite contrasts (Section~\ref{sec:design}). The hydrological units (7 in EDEN, 9 in CRMS) were used as alternative resampling clusters in a sensitivity analysis. With 7 to 10 clusters, intervals are approximate and may under-cover.
+
+\subsection{Reliability and its lower bounds}
+\label{sec:reliability}
+
+For an accuracy requirement $\tau$, the site reliability $r_i(\tau)$ is the share of schedules and network configurations with $L_i\le\tau$, and the empirical reliability $R_\tau=n^{-1}\sum_ir_i(\tau)$ is its mean over the $n$ evaluated sites. $R_\tau$ is a descriptive frequency for these networks and years. Because sites are spatially dependent and $r_i$ is not a Bernoulli outcome, $R_\tau$ does not follow a binomial distribution, and exact binomial coverage cannot be claimed for any interval below.
+
+Several lower bounds are computed for every design cell and are kept distinct (Table~\ref{tab:reliability}). The primary bound is the 5th percentile of the k-means cluster bootstrap distribution of $R_\tau$, a pointwise one-sided 95\% bound. A small-cluster variant subtracts $t_{0.95,G-1}\sqrt{G/(G-1)}$ bootstrap standard errors with $G$ clusters. A third variant resamples hydrological units. For comparison, two binomial-type bounds are reported: a beta (Clopper--Pearson-type) bound \citep{ClopperPearson1934} with the effective number $n_{\mathrm{eff}}=R_\tau(1-R_\tau)/\widehat{\mathrm{Var}}_{\mathrm{boot}}(R_\tau)$, and a naive Clopper--Pearson bound that treats sites as independent, which is anti-conservative and is shown only to illustrate the effect of dependence. Finally, a simultaneous bound covers all $K$ of a reliability curve (fixed system, calibration year, network size, arm and $\tau$): $R_\tau(K)-c_{\mathrm{sim}}\,\mathrm{SE}(K)$, where $c_{\mathrm{sim}}$ is the 95th percentile over bootstrap replicates of $\max_K\{(R_\tau(K)-R^*_\tau(K))/\mathrm{SE}(K)\}$.
+
+These statistics answer different questions. Empirical reliability describes what happened. A pointwise bound describes the uncertainty of one pre-specified cell. A simultaneous bound is needed when the $K$ at which a target is first reached is read off a curve. Evidence that a design meets a reliability target $\beta$ requires a lower bound at or above $\beta$ for a cell chosen before looking at the data, or a simultaneous bound when cells were screened. None of these bounds is a guarantee for new regions, years or wetland systems.

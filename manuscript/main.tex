@@ -1,0 +1,55 @@
+%% Journal of Hydrology submission draft (Elsevier elsarticle, author-year citations)
+\documentclass[preprint,review,12pt,authoryear]{elsarticle}
+
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{lineno}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small}
+\linenumbers
+\graphicspath{{figures/}}
+\input{macros}
+\newcommand{\Keff}{K_{\mathrm{eff}}}
+\newcommand{\placeholder}[1]{\textcolor{red}{[#1]}}
+
+\journal{Journal of Hydrology}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{How many field measurements does a new wetland water-level gauge need? Error budgets, temporal dependence and reference-network representativeness in two contrasting wetlands}
+
+%% Author information is deliberately left as placeholders. Do not fill in from guesses.
+\author[aff1]{\placeholder{Author name(s) and order to be supplied by the authors}}
+\address[aff1]{\placeholder{Affiliation(s), corresponding author and e-mail to be supplied by the authors}}
+
+\begin{abstract}
+\input{sections/00_abstract}
+\end{abstract}
+
+\begin{keyword}
+wetland hydrology \sep water-level monitoring \sep sparse calibration \sep monitoring network design \sep error decomposition \sep temporal autocorrelation
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/01_introduction}
+\input{sections/02_study_areas}
+\input{sections/03_methods}
+\input{sections/04_design}
+\input{sections/05_results}
+\input{sections/06_discussion}
+\input{sections/07_conclusions}
+\input{sections/08_declarations}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{main}
+
+\end{document}

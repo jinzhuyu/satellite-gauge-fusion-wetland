@@ -1,0 +1,35 @@
+\section{Study areas and data}
+\label{sec:data}
+
+\subsection{Everglades Depth Estimation Network}
+
+EDEN integrates water-level gauges operated by several agencies across the freshwater Everglades of southern Florida and provides daily water levels referenced to NAVD88 \citep{Telis2006,Patino2018,EDENdata}. Water levels in this system respond slowly to seasonal rainfall and to the operation of water-control structures that divide the landscape into Water Conservation Areas (WCAs) and parks. We used the \val{eden.nst} marsh stations with complete records of measured daily values (EDEN data types for observed and dry conditions) and with satellite features for the Sentinel era (Fig.~\ref{fig:map}b). Estimated values were excluded. The stations belong to \val{eden.nunit} hydrological units according to the EDEN station metadata: Everglades National Park (60 stations), WCA-3A (19), Big Cypress National Preserve (18), WCA-3B (8), WCA-2 (8), Pennsuco (6) and WCA-1 (6).
+
+\subsection{Coastwide Reference Monitoring System}
+
+CRMS was designed as a coast-wide network of reference sites for evaluating wetland restoration in Louisiana \citep{Steyer2003}. Its continuous hydrographic stations record hourly water elevation in marshes that range from fresh to saline and that are influenced by tides, river discharge and wind \citep{CRMSdata}. We computed daily means of the hourly adjusted water elevation (NAVD88) on days with at least 18 hourly values and kept values between $-150$ and 300~cm, without a jump filter because storm surges are real signals. Stations were eligible if they had at least 70\% daily coverage in both 2016--2020 and 2021--2025, and one station was kept per CRMS site. This gave \val{crms.nst} stations in \val{crms.nunit} hydrological basins as recorded in the CRMS site geodatabase (Fig.~\ref{fig:map}c): Terrebonne (69), Pontchartrain (56), Barataria (51), Mermentau (35), Calcasieu--Sabine (35), Teche--Vermilion (28), Breton Sound (16), Atchafalaya (16) and the Mississippi River delta (12).
+
+\subsection{Hydrological units, spatial clusters and periods}
+
+Two kinds of spatial grouping appear in this study, and they are kept distinct throughout. Hydrological units (EDEN areas and CRMS basins) are authoritative programme metadata assigned to stations; their boundaries are not drawn in Fig.~\ref{fig:map} because no boundary polygons were used. Spatial clusters are statistical constructs: k-means groups of station coordinates used to define cross-fitting folds and bootstrap resampling units. Neither grouping is assumed to define a hydrologically closed system.
+
+The regional model was trained on 2017--2021 (EDEN) and 2016--2020 (CRMS). Local calibration took place in a single calendar year, and accuracy was evaluated in each later calendar year up to 2025. The decomposition and contrast analyses use the calibration years 2022 and 2023 in both systems, which leave two or three evaluation years. The reliability analysis uses all calibration years available in each system (Section~\ref{sec:reliability}). Provisional 2026 EDEN data enter only through the 2025 calibration year of the reliability analysis and are not treated as an independent holdout.
+
+\subsection{Covariates}
+
+Satellite features were available for EDEN from MODIS vegetation indices (MOD13Q1 and MYD13Q1, collection 6.1), Sentinel-2 surface reflectance and Sentinel-1 radiometrically terrain-corrected backscatter, and for CRMS from Sentinel-1 only, all obtained from a public cloud catalogue \citep{PlanetaryComputer}. Satellite values were standardised with each station's own satellite archive and never with water levels. Regional rainfall features were used in EDEN only. Table~\ref{tab:systems} summarises the two systems and the temporal dependence of their records. State outlines in Fig.~\ref{fig:map} are from the U.S. Census Bureau cartographic boundary files \citep{CensusStates}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_study_area}
+\caption{Study systems. (a) Location of the two networks in the southeastern United States. (b) The \val{eden.nst} EDEN stations in the Everglades, coloured by the hydrological unit recorded in the EDEN station metadata. (c) The \val{crms.nst} CRMS stations in coastal Louisiana, coloured by the CRMS hydrological basin recorded in the site geodatabase. Unit boundaries are not drawn because no authoritative boundary polygons were used; the statistical spatial clusters used for cross-fitting and bootstrap resampling are a separate construct and are not shown. Counts per unit are given in the legends. Projection: CONUS Albers equal area (EPSG:5070).}
+\label{fig:map}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Characteristics of the two systems. Autocorrelation statistics are medians over stations, network sizes, satellite arms and the calibration years 2022 and 2023, computed over the calibration and evaluation years. The calibration residual is the observed water level minus the regional prediction after a linear calibration fitted to all days of the calibration year. The $e$-folding lag is the first lag at which the autocorrelation falls below $1/e$. IACT: integrated autocorrelation time.}
+\label{tab:systems}
+\footnotesize
+\input{tables/tab1_systems}
+\end{table}

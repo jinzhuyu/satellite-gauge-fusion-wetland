@@ -1,0 +1,14 @@
+\section{Conclusions}
+\label{sec:conclusions}
+
+We emulated the installation of a new water-level gauge at each of \val{eden.nst} Everglades and \val{crms.nst} coastal Louisiana stations and asked how much local measurement a regional prediction needs, what limits the accuracy it reaches, and which monitoring decisions act on that limit.
+
+\begin{enumerate}
+\item A few spread measurements removed most of the error. Seven regularly spaced measurements achieved \val{eden.gainfrac.K7.lo}--\val{eden.gainfrac.K7.hi}\% (Everglades) and \val{crms.gainfrac.K7.lo}--\val{crms.gainfrac.K7.hi}\% (Louisiana) of the error reduction available from a full year of daily measurements.
+\item An exact error budget shows why improvement then stops. After seven measurements, calibration terms were \val{eden.shareCal.K7.lo} to \val{eden.shareCal.K7.hi}\% of the mean squared error, and the rest consisted of linear-calibration discrepancy and year-to-year transfer error, which more visits within one year cannot reduce. Recalibration in later years is the lever implied for the transfer term; it remains to be tested.
+\item Temporal dependence limited one year to about \val{eden.keff.expfit} (Everglades) and \val{crms.keff.expfit} (Louisiana) effectively independent calibration measurements. Consecutive-day logger records were less informative than spread visits at equal measurement counts in both systems. At equal visit counts, loggers were less accurate in the slow Everglades and matched two visits in tidal Louisiana when deployed for 30 days or more.
+\item At fixed network size, training coverage of the target's hydrological unit lowered the error in both systems. The added value of a live reference gauge inside the unit could not be fully separated from proximity.
+\item Empirical reliability at a 10-cm requirement reached \val{crms.rb.topR}\% in the best Louisiana designs, but no design supported 90\% under simultaneous lower bounds, and estimates moved by up to \val{eden.loro.span} percentage points with the mix of hydrological units evaluated.
+\end{enumerate}
+
+These results are specific to two wetland systems, one predictor family and linear calibration. They indicate that monitoring effort at new wetland gauges is best spent on a few well-spread measurements, on later recalibration, and on reference information that represents the target's hydrological unit, and that reliability targets need cluster-robust evidence before they are used for design.

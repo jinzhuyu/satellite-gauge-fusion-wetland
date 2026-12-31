@@ -1,0 +1,48 @@
+key,claim_in_manuscript,support_basis,support_judgement,note
+Sivapalan2003,Context: PUB programme,abstract,supported,
+Hrachowitz2013,Context: PUB programme,abstract,supported,
+Bloschl2013,Context: PUB programme,abstract (book description),supported,OpenAlex title carries subtitle
+Parajka2013,Context: PUB programme,abstract,supported,
+Oudin2008,Regionalisation methods; proximity as basis for regionalisation,abstract,supported,
+Razavi2013,Regionalisation methods,abstract,supported,
+SeibertBeven2009,Few discharge measurements constrain a rainfall-runoff model; rapid early gains,abstract,supported,
+Perrin2007,Few discharge measurements constrain a model; rapid early gains,abstract,supported,
+Juston2009,Timing of measurements matters,abstract,supported,
+Pool2017,Timing of measurements matters; rapid early gains,title only,plausible - author check,No abstract in OpenAlex; title asks which runoff measurements are most informative
+Pool2019,Few measurements with regionalisation improve predictions; rapid early gains,abstract,supported,
+PoolSeibert2021,Timing matters; continuous water levels combined with timed point observations useful,abstract,supported,Abstract reports up to 50% improvement after ten point observations added to water levels
+RojasSerna2016,Few measurements with regional information improve almost-ungauged predictions,abstract,supported,
+Etter2018,Uncertain observations still carry information,abstract,supported,
+Staudinger2025,Studies compare learning from limited discharge data across model types,abstract,supported,Removed from the discussion sentence on combining regional information with site measurements (not supported)
+Vlah2024,Gauge networks combined with strategic discharge measurements to build continuous records,abstract,supported,
+Zhang2023,Few measurements with data-driven sparse sensing in poorly gauged watersheds,abstract,supported,Moved from network-design citation to few-measurement citation
+Hirsch1982,Classical record extension,abstract,supported,
+VogelStedinger1985,Classical record augmentation,abstract,supported,
+MishraCoulibaly2009,Hydrometric network design,abstract,supported,
+Fahle2015,Information-based evaluation of a water-level network at a drained lowland site; setup varied with meteorology,abstract,supported,Wording corrected: earlier draft said 'wetland observation networks'
+SinghBardossy2012,Calibration restricted to hydrologically unusual events examined for selecting calibration periods,title only,plausible - author check,No abstract available; claim reduced to what the title states
+Telis2006,EDEN network description; restoration evaluation,abstract,supported,
+Patino2018,EDEN network description,abstract,supported,
+Liu2009,EDEN water-surface model interpolates between gauges,abstract,supported,
+Telis2015,EDEN surface-water model,abstract,supported,
+Steyer2003,CRMS designed to evaluate wetland restoration,title only,supported (title),Title states the purpose
+Todd2010,Hydroperiod and depth structure vegetation communities,title only,plausible - author check,Title: hydrological drivers of vegetation community distribution
+KlassenGawlik2017,Trade-off between site measurements and coarse regional data,abstract,supported,
+Alsdorf2007,Satellite observation of surface water,abstract,supported,
+Wdowinski2008,Satellite (InSAR) observation of wetland water-level change,title only,supported (title),
+Hong2010,Satellite (InSAR) monitoring of Everglades water levels,title only,supported (title),
+Liao2020,Satellite observation of coastal Louisiana wetland water level,abstract,supported,
+McCormack2023,Sentinel-1 reconstruction of wetland water levels,abstract,supported,
+BayleyHammersley1946,Effective number of observations for autocorrelated series,title only,supported (title),Standard reference
+Zieba2010,Effective number of observations; derivation of Bayley-Hammersley formula,abstract,supported,Pages not verified and omitted
+EfronTibshirani1993,Bootstrap,book,supported (standard reference),
+Cameron2008,Cluster bootstrap; few clusters cause over-rejection,abstract,supported,
+ClopperPearson1934,Clopper-Pearson binomial bound,title only,supported (standard reference),
+Murphy1988,MSE decomposition identities,abstract,supported,
+Gupta2009,MSE decomposition in hydrology,title only,supported (title),
+Hastie2009,Bias-variance decomposition,book,supported (standard reference),
+Ke2017,LightGBM,conference paper (no DOI),supported,Software reference
+EDENdata,EDEN data source,data source,n/a,URL and access date
+CRMSdata,CRMS data source,data source,n/a,URL and access date
+CensusStates,State boundaries,data source,n/a,
+PlanetaryComputer,Satellite data catalogue,data source,n/a,

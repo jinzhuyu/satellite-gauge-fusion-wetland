@@ -1,0 +1,178 @@
+%% Supplementary material for the Journal of Hydrology submission draft
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small}
+\graphicspath{{figures/}{figures/supp/}}
+\input{macros}
+\newcommand{\Keff}{K_{\mathrm{eff}}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thesection}{S\arabic{section}}
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+\begin{center}
+{\Large Supplementary Material}\\[0.6em]
+{\large How many field measurements does a new wetland water-level gauge need? Error budgets, temporal dependence and reference-network representativeness in two contrasting wetlands}
+\end{center}
+\bigskip
+
+\noindent This document contains data-processing details (S1), verification checks of the experimental pipeline (S2), additional results on calibration efficiency and the error budget (S3), requirement-driven design rules (S4), temporal dependence and resource accounting (S5), additional reliability and sensitivity results (S6) and a mathematical audit of the formulas used in the main text (S7). Equations of the main text are referred to as Eq.~(1)--(4); tables and figures of this document carry the prefix S.
+
+\section{Data processing}
+\label{sec:s1}
+
+\paragraph{EDEN} Daily water levels referenced to NAVD88 were taken from the EDEN station archive. Only daily values with the EDEN data types for observed (O) and dry (D) conditions were used; values of the estimated types were treated as missing. The 125 marsh stations with satellite features for 2017--2025 form the evaluation set; their hydrological units are the seven areas recorded in the EDEN station metadata.
+
+\paragraph{CRMS} Hourly adjusted water elevations (NAVD88) of the CRMS continuous hydrographic stations were aggregated to daily means for days with at least 18 hourly values. Values outside $-150$ to 300~cm were removed as implausible. No jump or spike filter was applied, because storm surges are real signals in this system. A station was retained if it had at least 70\% daily coverage in both 2016--2020 and 2021--2025, and one station was kept per CRMS site. Elevations are referenced to GEOID99 for 309 stations and GEOID12B for 9 stations; datum differences affect only the station level, which the calibration intercept absorbs. The hydrological units are the nine basins recorded in the CRMS site database.
+
+\paragraph{Satellite features} For EDEN, 16-day MODIS vegetation indices (MOD13Q1 and MYD13Q1, collection 6.1), Sentinel-2 surface reflectance indices and Sentinel-1 radiometrically terrain-corrected backscatter were extracted at each station; for CRMS, only Sentinel-1 backscatter was used, read from the 20~m product and averaged to 100~m--1~km windows. Features were standardised per station on the station's own satellite archive. On each day, the most recent acquisition was used if it was at most 10 (Sentinel-2), 12 (Sentinel-1) or 24 days (MODIS) old, and the age of the acquisition was supplied as an additional feature.
+
+\section{Verification of the experimental pipeline}
+\label{sec:s2}
+
+\paragraph{Target independence} The automated perturbation test replaces the entire record of a target by its original values plus 50~cm plus Gaussian noise (standard deviation 30~cm), reruns the cross-fitted pipeline and compares regional features, priors, the prior intercept $c_0$ and final predictions with the unperturbed run. In all 48 tested cells (2 systems $\times$ 4 fold schemes $\times$ 2 network sizes $\times$ network members and non-members $\times$ 2 satellite arms, one fold each) the maximum absolute change of every quantity was exactly zero.
+
+\paragraph{Paired schedules} For every station, calibration year, strategy and $K$ of the decomposition experiment, the hash of the scheduled dates and the hash of the obtained dates were computed for each of the ten configurations (five network sizes $\times$ two arms). All 38\,808 combinations had a single scheduled-date hash and a single obtained-date hash, so comparisons across network size and arm use identical dates.
+
+\paragraph{Decomposition identities} At every site and configuration, $\overline{\mathrm{MSE}}-(A+\mathrm{bias}_E+V_K)$ and $\mathrm{bias}_E-(B_K+T+X_K)$ were evaluated numerically. The largest relative residuals were $1.6\times10^{-13}$ and $2.0\times10^{-15}$, i.e. floating-point rounding.
+
+\section{Calibration efficiency and the error budget}
+\label{sec:s3}
+
+Table~\ref{tab:s_budget} lists the terms of the exact budget (Eq.~3 of the main text) for regular schedules with the Bayesian calibration. Table~\ref{tab:s_kfull} extends Table~2 of the main text to all network sizes and to the pair 7$\to$14. Fig.~\ref{fig:s_ols} compares the Bayesian and OLS calibrations, and Fig.~\ref{fig:s_quant} shows the mean and 90th percentile of site MAE.
+
+\begin{table}[h]
+\centering
+\caption{Exact budget of the mean squared evaluation error (cm$^2$) for regular schedules, Bayesian calibration, no satellite features; means over sites, 50 paired schedules and the calibration years 2022 and 2023. The cross term $X_K$ can be negative, so the terms are not shares of a whole.}
+\label{tab:s_budget}
+\small
+\input{tables/tab2_budget}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption{Paired effect of additional regularly spaced measurements for all network sizes (as Table~2 of the main text). 95\% two-stage cluster bootstrap intervals in parentheses.}
+\label{tab:s_kfull}
+\scriptsize\renewcommand{\arraystretch}{0.85}
+\input{tables/tabS2_kcontrasts_full}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figS1_ols_vs_bayes}
+\caption{Mean site MAE of the Bayesian calibration (filled symbols) and of OLS (open symbols, $K\geq3$) with 3 and 84 reference gauges, no satellite features, paired schedules. With few measurements OLS is unstable, notably at $K=3$ in CRMS, where three dates can span little of the range of the regional prediction. At large $K$ in EDEN, OLS is slightly more accurate because the prior keeps a small offset ($B_K+X_K>0$).}
+\label{fig:s_ols}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\textwidth]{figS2_site_error_quantiles}
+\caption{Mean and 90th percentile of site MAE across the 125 EDEN sites with three reference gauges, regular schedules, Bayesian calibration, calibration year 2022, with and without satellite features (target-independent reruns).}
+\label{fig:s_quant}
+\end{figure}
+
+\section{Requirement-driven design rules}
+\label{sec:s4}
+
+A monitoring programme might choose the cheapest regular schedule that meets a requirement on part of a network and apply it elsewhere. Five rules were compared out of sample. On the development units, rule D1 selects the smallest $K$ whose mean site MAE is at most $\tau$; D2 the smallest $K$ whose empirical reliability $R_\tau$ is at least $\beta$; D3 the smallest $K$ whose cluster bootstrap 95\% lower bound is at least $\beta$; D4 the smallest $K$ for which the mean MAE of the worst $1-\beta$ fraction of sites is at most $\tau$; D5 always uses seven regular visits. A rule is infeasible when no $K$ meets its criterion. Each hydrological unit was held out in turn, and success means that the rule was feasible on the development units and achieved $R_\tau\geq\beta$ on the held-out unit. Requirements were $(\tau,\beta)\in\{(7.5,0.75),(10,0.8),(10,0.9),(12.5,0.9),(15,0.9),(15,0.95)\}$, with $N\in\{0,3,10,84\}$ and both satellite arms. Effort is the number of visits. Table~\ref{tab:s_rules} shows that no rule achieved its target on most held-out units. The fixed seven-visit rule had the highest success rate because it is always feasible, but it still failed on more than half of the held-out units.
+
+\begin{table}[h]
+\centering
+\caption{Out-of-sample behaviour of requirement-driven design rules, leave-one-unit-out, averaged over requirements, network sizes and satellite arms. Feasible: share of cases in which the rule selected a design on the development units. Success: share of all cases in which the rule was feasible and the held-out reliability reached $\beta$. Shortfall $|$ feasible: share of feasible cases in which the held-out reliability fell below $\beta$. Visits $|$ feasible: mean number of visits of the selected design.}
+\label{tab:s_rules}
+\small
+\input{tables/tabS4_design_rules}
+\end{table}
+
+\section{Temporal dependence and resource accounting}
+\label{sec:s5}
+
+Fig.~\ref{fig:s_keff} shows the regression effective number of measurements $\Keff$ under the five correlation models. Table~\ref{tab:s_res} lists the resource quantities of the schedules compared in Section~5.4 of the main text. Elapsed time runs from the first to the last field activity; for a logger it equals the deployment length.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figS3_keff_models}
+\caption{Median regression effective number of measurements $\Keff$ for regular schedules with three reference gauges under five models of the correlation of the calibration residual. The grey line marks $\Keff=K$.}
+\label{fig:s_keff}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{Resource accounting of measurement options: physical visits, logger deployments, logger-days, scheduled and mean obtained measurements, and mean elapsed days from the first to the last field activity. Obtained counts are below scheduled counts when the gauge reported no value within two days of a visit or on a logger day.}
+\label{tab:s_res}
+\small
+\input{tables/tab4b_resources}
+\end{table}
+
+\section{Additional reliability and sensitivity results}
+\label{sec:s6}
+
+Figs.~\ref{fig:s_rel_eden} and \ref{fig:s_rel_crms} show reliability curves with and without satellite features. Fig.~\ref{fig:s_schemes} compares cross-fitting schemes: random station folds, the spatial k-means folds used in the main analysis, and two schemes that hold out entire hydrological units (``compartment out''; the strict version also removes reference gauges, rain gauges and historical levels inside the held-out unit). Reliability is highest under random folds and lowest under the strict unit holdout, consistent with the role of training coverage in Section~5.5 of the main text. Fig.~\ref{fig:s_diff} shows the EDEN satellite benefit by site difficulty.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figS4_reliability_curves_eden}
+\caption{EDEN: share of sites with MAE $\leq10$~cm against $K$ for regular schedules, Bayesian calibration, calibration year 2022, with (blue) and without (brown) satellite features. Bands are 95\% cluster bootstrap intervals; the dashed line marks 0.9.}
+\label{fig:s_rel_eden}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figS5_reliability_curves_crms}
+\caption{CRMS: as Fig.~\ref{fig:s_rel_eden}, calibration year 2021, with (blue) and without (brown) Sentinel-1 features.}
+\label{fig:s_rel_crms}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figS6_validation_schemes}
+\caption{EDEN: share of sites with MAE $\leq10$~cm at $K=7$ against network size under four cross-fitting schemes, calibration year 2022, (left) without and (right) with satellite features.}
+\label{fig:s_schemes}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\textwidth]{figS7_satellite_benefit_by_difficulty}
+\caption{EDEN: mean reduction of site MAE from satellite features at $K=7$ by quartile of site difficulty (site MAE of the benchmark without satellite features), regular schedules, calibration year 2022.}
+\label{fig:s_diff}
+\end{figure}
+
+\clearpage
+\section{Mathematical audit}
+\label{sec:s7}
+
+This section derives the formulas of the main text and states the assumptions under which they hold.
+
+\paragraph{Pythagorean identity} Let $x(t)=(1,Z(t))^\top$, $E$ the observed evaluation days, $S=|E|^{-1}\sum_Ex x^\top$ and $\theta^*_E=\arg\min_\theta\mathrm{MSE}_E(\theta)$. For any $\theta$,
+\begin{equation}
+\mathrm{MSE}_E(\theta)=|E|^{-1}\sum_E\big(y-x^\top\theta^*_E+x^\top(\theta^*_E-\theta)\big)^2=A+(\theta-\theta^*_E)^\top S(\theta-\theta^*_E),
+\end{equation}
+because the cross term $2|E|^{-1}\sum_E(y-x^\top\theta^*_E)x^\top(\theta^*_E-\theta)$ vanishes by the normal equations of $\theta^*_E$. The identity requires that $\theta^*_E$ is the unweighted least-squares fit on exactly the days over which MSE is computed, and that the model contains an intercept. Since $\theta^*_E$ is the OLS regression of $y$ on $Z$, $A=\mathrm{var}_E(y)\,(1-r_E^2)$ with population variance and the correlation $r_E$ of $y$ and $Z$ over $E$.
+
+\paragraph{Average over schedules} With $B$ schedules, $\bar\theta=B^{-1}\sum_b\theta_b$ and $\hat\Sigma_\theta=B^{-1}\sum_b(\theta_b-\bar\theta)(\theta_b-\bar\theta)^\top$ (divisor $B$),
+\begin{equation}
+B^{-1}\sum_b(\theta_b-\theta^*_E)^\top S(\theta_b-\theta^*_E)=(\bar\theta-\theta^*_E)^\top S(\bar\theta-\theta^*_E)+\mathrm{tr}(S\hat\Sigma_\theta),
+\end{equation}
+so $\overline{\mathrm{MSE}}=A+\mathrm{bias}_E+V_K$. Writing $\bar\theta-\theta^*_E=(\bar\theta-\theta^*_C)+(\theta^*_C-\theta^*_E)$ and expanding the quadratic form gives $\mathrm{bias}_E=B_K+T+X_K$ with the definitions of the main text. Both steps are algebraic identities; they hold for any estimator and any $\theta^*_C$. The choice of $\theta^*_C$ (the full calibration-year OLS fit) only determines how $\mathrm{bias}_E$ is split. $X_K$ is an inner product and has no sign constraint. By the Cauchy--Schwarz inequality, $|X_K|\leq2\sqrt{B_KT}$.
+
+\paragraph{Large-$K$ limit} When a schedule obtains every observed day of the calibration year, OLS returns $\theta_b=\theta^*_C$ for every $b$, so $B_K=X_K=V_K=0$ and $\overline{\mathrm{MSE}}=A+T$. For the Bayesian estimator, Eq.~(1) with $K$ large gives $\hat\theta\to\theta^*_C$ only if the prior precision becomes negligible relative to $X^\top X/s^2$. Because $s^2=\sigma^2K/n_{\mathrm{eff}}$ and $n_{\mathrm{eff}}$ saturates under strong dependence, the likelihood precision grows like $n_{\mathrm{eff}}$ and not like $K$, and a small prior offset remains at $K=365$.
+
+\paragraph{Bayesian calibration} With likelihood $y\mid\theta\sim\mathcal N(X\theta,s^2I)$ and prior $\theta\sim\mathcal N(m_0,P_0^{-1})$, the posterior is Gaussian with precision $X^\top X/s^2+P_0$ and mean given by Eq.~(1) of the main text. Setting $s^2=\sigma^2K/n_{\mathrm{eff}}$ scales the total likelihood precision so that $K$ correlated measurements carry the information of $n_{\mathrm{eff}}$ independent ones; this is an approximation that ignores how correlation affects the slope and intercept differently. For a stationary first-order Markov process with correlation $\rho^{g}$ at gap $g$, the generalised least-squares precision of a constant mean from observations at gaps $g_1,\dots,g_{K-1}$ is proportional to $1+\sum_k(1-\rho^{g_k})/(1+\rho^{g_k})$, which is the $n_{\mathrm{eff}}$ used. It equals $K$ when $\rho^{g}\to0$ and 1 when $\rho^{g}\to1$.
+
+\paragraph{Regression effective number} Under $y=X\theta+\varepsilon$ with $\mathrm{Cov}(\varepsilon)=\sigma^2R$, the OLS estimator has $\mathrm{Cov}(\hat\theta)=\sigma^2(X^\top X)^{-1}X^\top RX(X^\top X)^{-1}$, and its mean squared prediction error over $E$ (excluding $A$) is $\mathrm{tr}(S\,\mathrm{Cov}(\hat\theta))$. With independent errors the same design gives $\sigma^2\mathrm{tr}(S(X^\top X)^{-1})$. Defining $\Keff$ as the number of independent measurements with the same per-measurement design information that would give the same prediction error, $\sigma^2\mathrm{tr}(S(X^\top X)^{-1})K/\Keff=\mathrm{tr}(S\,\mathrm{Cov}(\hat\theta))$, gives Eq.~(4). $\Keff$ can exceed $K$ when $R$ has negative correlations, which does not occur with the models used. For blocks of consecutive days, $X^\top X$ is nearly singular and the ratio becomes unstable, which is why $\Keff$ is reported only for spread schedules.
+
+\paragraph{Reliability bounds} The effective number used for the beta bound is $n_{\mathrm{eff}}=R_\tau(1-R_\tau)/\widehat{\mathrm{Var}}_{\mathrm{boot}}(R_\tau)$, the binomial sample size that would reproduce the bootstrap variance. The beta bound is the 5th percentile of $\mathrm{Beta}(n_{\mathrm{eff}}R_\tau,\,n_{\mathrm{eff}}(1-R_\tau)+1)$, the Clopper--Pearson form with a non-integer count. It inherits the bootstrap variance and the binomial shape assumption and has no exact coverage property. The simultaneous bound uses the studentised maximum deviation over the $K$ grid of a curve. Its critical value $c_{\mathrm{sim}}$ was \val{eden.rb.csim} (EDEN) and \val{crms.rb.csim} (CRMS) in median, compared with 1.645 for a pointwise one-sided bound.
+
+\paragraph{Threshold mechanism} If site losses change from $L_i$ to $L_i-\delta_i$ and the distribution of $L$ has density $f_K$ near $\tau$, then $\Delta R_\tau=n^{-1}\sum_i[\mathbf 1(L_i-\delta_i\leq\tau)-\mathbf 1(L_i\leq\tau)]\approx f_K(\tau)\,\mathrm E[\delta\mid L\approx\tau]$ to first order in $\delta$, provided $\delta$ is small relative to the scale over which $f_K$ changes. The main-text prediction estimates $f_K(\tau)$ with a Gaussian kernel density of site MAE and $\mathrm E[\delta\mid L\approx\tau]$ by the mean reduction of sites within $\pm1.5$~cm of $\tau$.
+
+\end{document}

@@ -1,0 +1,202 @@
+00_abstract.tex:1: 0 | on from the target, was calibrated with 0 to 365 measurements drawn fro
+00_abstract.tex:1: 365 | om the target, was calibrated with 0 to 365 measurements drawn from the o
+00_abstract.tex:1: 30 | d visits in Louisiana when deployed for 30 days or longer. At fixed netw
+00_abstract.tex:1: 90 | -- ~cm (Louisiana). No design supported 90\% site reliability at 10~cm u
+00_abstract.tex:1: 10 | sign supported 90\% site reliability at 10~cm under simultaneous lower c
+02_study_areas.tex:6: 60 | ion metadata: Everglades National Park (60 stations), WCA-3A (19), Big C
+02_study_areas.tex:6: 19 | es National Park (60 stations), WCA-3A (19), Big Cypress National Preser
+02_study_areas.tex:6: 18 | 3A (19), Big Cypress National Preserve (18), WCA-3B (8), WCA-2 (8), Penn
+02_study_areas.tex:6: 8 | Cypress National Preserve (18), WCA-3B (8), WCA-2 (8), Pennsuco (6) and
+02_study_areas.tex:6: 2 | National Preserve (18), WCA-3B (8), WCA-2 (8), Pennsuco (6) and WCA-1 (
+02_study_areas.tex:6: 8 | ional Preserve (18), WCA-3B (8), WCA-2 (8), Pennsuco (6) and WCA-1 (6).
+02_study_areas.tex:6: 6 | (18), WCA-3B (8), WCA-2 (8), Pennsuco (6) and WCA-1 (6).
+02_study_areas.tex:6: 1 | 3B (8), WCA-2 (8), Pennsuco (6) and WCA-1 (6).
+02_study_areas.tex:6: 6 | (8), WCA-2 (8), Pennsuco (6) and WCA-1 (6).
+02_study_areas.tex:10: 18 | levation (NAVD88) on days with at least 18 hourly values and kept values
+02_study_areas.tex:10: 300 | ly values and kept values between   and 300~cm, without a jump filter bec
+02_study_areas.tex:10: 70 | ions were eligible if they had at least 70\% daily coverage in both 2016
+02_study_areas.tex:10: 2016 | ad at least 70\% daily coverage in both 2016--2020 and 2021--2025, and one
+02_study_areas.tex:10: 2020 | least 70\% daily coverage in both 2016--2020 and 2021--2025, and one stati
+02_study_areas.tex:10: 2021 | % daily coverage in both 2016--2020 and 2021--2025, and one station was ke
+02_study_areas.tex:10: 2025 | y coverage in both 2016--2020 and 2021--2025, and one station was kept per
+02_study_areas.tex:10: 69 | site geodatabase (Fig.~ c): Terrebonne (69), Pontchartrain (56), Baratar
+02_study_areas.tex:10: 56 | g.~ c): Terrebonne (69), Pontchartrain (56), Barataria (51), Mermentau (
+02_study_areas.tex:10: 51 | ne (69), Pontchartrain (56), Barataria (51), Mermentau (35), Calcasieu--
+02_study_areas.tex:10: 35 | rtrain (56), Barataria (51), Mermentau (35), Calcasieu--Sabine (35), Tec
+02_study_areas.tex:10: 35 | 51), Mermentau (35), Calcasieu--Sabine (35), Teche--Vermilion (28), Bret
+02_study_areas.tex:10: 28 | lcasieu--Sabine (35), Teche--Vermilion (28), Breton Sound (16), Atchafal
+02_study_areas.tex:10: 16 | ), Teche--Vermilion (28), Breton Sound (16), Atchafalaya (16) and the Mi
+02_study_areas.tex:10: 16 | n (28), Breton Sound (16), Atchafalaya (16) and the Mississippi River de
+02_study_areas.tex:10: 12 | a (16) and the Mississippi River delta (12).
+02_study_areas.tex:16: 2017 | The regional model was trained on 2017--2021 (EDEN) and 2016--2020 (
+02_study_areas.tex:16: 2021 | The regional model was trained on 2017--2021 (EDEN) and 2016--2020 (CRMS).
+02_study_areas.tex:16: 2016 | el was trained on 2017--2021 (EDEN) and 2016--2020 (CRMS). Local calibrati
+02_study_areas.tex:16: 2020 | trained on 2017--2021 (EDEN) and 2016--2020 (CRMS). Local calibration too
+02_study_areas.tex:16: 2025 | uated in each later calendar year up to 2025. The decomposition and contra
+02_study_areas.tex:16: 2022 | rast analyses use the calibration years 2022 and 2023 in both systems, whi
+02_study_areas.tex:16: 2023 | yses use the calibration years 2022 and 2023 in both systems, which leave
+02_study_areas.tex:16: 2026 | in each system (Section~ ). Provisional 2026 EDEN data enter only through
+02_study_areas.tex:16: 2025 | l 2026 EDEN data enter only through the 2025 calibration year of the relia
+02_study_areas.tex:20: 6.1 | ndices (MOD13Q1 and MYD13Q1, collection 6.1), Sentinel-2 surface reflecta
+02_study_areas.tex:20: 2 | and MYD13Q1, collection 6.1), Sentinel-2 surface reflectance and Senti
+02_study_areas.tex:20: 1 | inel-2 surface reflectance and Sentinel-1 radiometrically terrain-corre
+02_study_areas.tex:20: 1 | backscatter, and for CRMS from Sentinel-1 only, all obtained from a pub
+02_study_areas.tex:25: 5070 | ojection: CONUS Albers equal area (EPSG:5070).}
+02_study_areas.tex:31: 2022 | atellite arms and the calibration years 2022 and 2023, computed over the c
+02_study_areas.tex:31: 2023 | arms and the calibration years 2022 and 2023, computed over the calibratio
+03_methods.tex:9: 180 | s of each evaluation year with at least 180 observed days. The site loss
+03_methods.tex:16: 30 | (original  ~cm plus Gaussian noise with 30~cm standard deviation) and th
+03_methods.tex:16: 48 | rated predictions were unchanged in all 48 tested cells, covering both s
+03_methods.tex:25: 2 | \hat\theta=\big(X^\top X/s^2+P_0\big)^{-1}\big(X^\top y/s^
+03_methods.tex:25: 1 | \hat\theta=\big(X^\top X/s^2+P_0\big)^{-1}\big(X^\top y/s^2+P_0m_0\big)
+03_methods.tex:25: 2 | \top X/s^2+P_0\big)^{-1}\big(X^\top y/s^2+P_0m_0\big),\qquad s^2=\sigma
+03_methods.tex:25: 2 | }\big(X^\top y/s^2+P_0m_0\big),\qquad s^2=\sigma^2K/n_{\mathrm{eff}},
+03_methods.tex:33: 7 | logger with later visits, for example a 7-day logger followed by two or
+03_methods.tex:33: 30 | two or three visits (L7+2V, L7+3V) or a 30-day logger followed by one vi
+03_methods.tex:56: 1 | ear calibration). Summaries are the lag-1 autocorrelation, the integrat
+03_methods.tex:56: 0.05 | he first lag with autocorrelation below 0.05, the  -folding lag, and the s
+03_methods.tex:60: 1 | =K\,\frac{\mathrm{tr}\big(S(X^\top X)^{-1}\big)}{\mathrm{tr}\big(S(X^\t
+03_methods.tex:60: 1 | -1}\big)}{\mathrm{tr}\big(S(X^\top X)^{-1}X^\top RX(X^\top X)^{-1}\big)
+03_methods.tex:60: 1 | g(S(X^\top X)^{-1}X^\top RX(X^\top X)^{-1}\big)}
+03_methods.tex:62: 1 | regressive model with the empirical lag-1 value, and use the empirical
+03_methods.tex:62: 0.05 | relation truncated where it falls below 0.05 and projected to a positive s
+03_methods.tex:67: 5 | Hybrids L7+2V, L7+3V and L30+1V have  , 5 and 3. No monetary values are
+03_methods.tex:67: 3 | s L7+2V, L7+3V and L30+1V have  , 5 and 3. No monetary values are attac
+03_methods.tex:74: 2000 | ions within the selected clusters, with 2000 replicates. Site-level quanti
+03_methods.tex:74: 95 | sites before resampling. Intervals are 95\% percentile intervals and ar
+03_methods.tex:74: 7 | ts (Section~ ). The hydrological units (7 in EDEN, 9 in CRMS) were used
+03_methods.tex:74: 9 | ~ ). The hydrological units (7 in EDEN, 9 in CRMS) were used as alterna
+03_methods.tex:74: 7 | lusters in a sensitivity analysis. With 7 to 10 clusters, intervals are
+03_methods.tex:74: 10 | rs in a sensitivity analysis. With 7 to 10 clusters, intervals are appro
+03_methods.tex:81: 95 | istribution of  , a pointwise one-sided 95\% bound. A small-cluster vari
+04_design.tex:6: 1 | \paragraph{Experiment 1: calibration efficiency and e
+04_design.tex:6: 2022 | atellite arms and the calibration years 2022 and 2023. For each site and c
+04_design.tex:6: 2023 | arms and the calibration years 2022 and 2023. For each site and configurat
+04_design.tex:8: 2 | \paragraph{Experiment 2: loggers, visits and hybrids}
+04_design.tex:8: 16 | sits and hybrids} With   and both arms, 16 schedules per site were drawn
+04_design.tex:8: 2022 | aged over sites. Calibration years were 2022--2024 (EDEN) and 2021--2023 (
+04_design.tex:8: 2024 | ver sites. Calibration years were 2022--2024 (EDEN) and 2021--2023 (CRMS).
+04_design.tex:8: 2021 | ration years were 2022--2024 (EDEN) and 2021--2023 (CRMS). Site losses wer
+04_design.tex:8: 2023 | years were 2022--2024 (EDEN) and 2021--2023 (CRMS). Site losses were aver
+04_design.tex:10: 3 | \paragraph{Experiment 3: matched-size reference netwo
+04_design.tex:10: 2022 | data. Calibration used REG schedules in 2022 with the Bayesian estimator a
+04_design.tex:10: 5 | s whose distance difference was at most 5~km.
+04_design.tex:12: 4 | \paragraph{Experiment 4: reliability} For the reliabi
+04_design.tex:12: 25 | calibration were run for  , both arms, 25 values of   between 0 and 365
+04_design.tex:12: 0 | or  , both arms, 25 values of   between 0 and 365, and all calibration
+04_design.tex:12: 365 | both arms, 25 values of   between 0 and 365, and all calibration years av
+04_design.tex:12: 2022 | 5, and all calibration years available: 2022--2025 in EDEN (the 2025 calib
+04_design.tex:12: 2025 | all calibration years available: 2022--2025 in EDEN (the 2025 calibration
+04_design.tex:12: 2025 | ears available: 2022--2025 in EDEN (the 2025 calibration year is scored on
+04_design.tex:12: 2026 | libration year is scored on provisional 2026 data) and 2021--2023 in CRMS.
+04_design.tex:12: 2021 | is scored on provisional 2026 data) and 2021--2023 in CRMS. This gives   E
+04_design.tex:12: 2023 | red on provisional 2026 data) and 2021--2023 in CRMS. This gives   EDEN an
+04_design.tex:14: 7 | rse ( ) and dense ( ) networks at   and 7, with Holm adjustment over th
+04_design.tex:14: 1 | rained the regional model with Sentinel-1, Sentinel-2 or MODIS features
+04_design.tex:14: 2 | egional model with Sentinel-1, Sentinel-2 or MODIS features alone and i
+05_results.tex:7: 365 | \% (CRMS) of the reduction reached with 365 measurements, and seven measu
+05_results.tex:9: 84 | m without reference gauges to  ~cm with 84 gauges in EDEN, and from   to
+05_results.tex:9: 10 | te--schedule pairs with MAE at or below 10~cm followed the same pattern
+05_results.tex:9: 1 | as the two estimators were within about 1~cm of each other at seven mea
+05_results.tex:14: 2022 | o satellite features, calibration years 2022 and 2023, 50 paired schedules
+05_results.tex:14: 2023 | te features, calibration years 2022 and 2023, 50 paired schedules per site
+05_results.tex:14: 50 | tures, calibration years 2022 and 2023, 50 paired schedules per site.
+05_results.tex:14: 7 | calibration. The shaded band marks   to 7. Note the logarithmic MAE axi
+05_results.tex:23: 100 | nd  -- \% of the mean MSE; values above 100\% are possible because  . Lea
+05_results.tex:25: 3 | ateau, EDEN) when the network grew from 3 to 84 gauges.   is the cost o
+05_results.tex:25: 84 | , EDEN) when the network grew from 3 to 84 gauges.   is the cost of tran
+05_results.tex:30: 3 | res, for (a,b) EDEN and (c,d) CRMS with 3 and 84 reference gauges. Bars
+05_results.tex:30: 84 | or (a,b) EDEN and (c,d) CRMS with 3 and 84 reference gauges. Bars show t
+05_results.tex:30: 50 | monds show their sum, the mean MSE over 50 schedules, averaged over site
+05_results.tex:30: 2022 | ed over sites and the calibration years 2022 and 2023.   is plotted below
+05_results.tex:30: 2023 | ites and the calibration years 2022 and 2023.   is plotted below zero wher
+05_results.tex:37: 10 | MAE by  --  and  -- ~cm, and raised the 10-cm reliability by  --  and  -
+05_results.tex:37: 365 | als excluding zero. Going from seven to 365 measurements reduced the mean
+05_results.tex:37: 30 | stem the interval included zero. Beyond 30 measurements, the MSE reducti
+05_results.tex:39: 10 | points). The density of site errors at 10~cm was higher in sparse netwo
+05_results.tex:39: 3 | networks (EDEN   against   per cm with 3 and 84 gauges; CRMS   against
+05_results.tex:39: 84 | rks (EDEN   against   per cm with 3 and 84 gauges; CRMS   against  ), so
+05_results.tex:43: 50 | le pairs with MAE  ~cm. Site means over 50 paired schedules and the cali
+05_results.tex:43: 2022 | red schedules and the calibration years 2022 and 2023; 95\% two-stage clus
+05_results.tex:43: 2023 | ules and the calibration years 2022 and 2023; 95\% two-stage cluster boots
+05_results.tex:43: 95 | nd the calibration years 2022 and 2023; 95\% two-stage cluster bootstrap
+05_results.tex:52: 7 | lative distributions of site MAE for  , 7 and 365 with three reference
+05_results.tex:52: 365 | distributions of site MAE for  , 7 and 365 with three reference gauges;
+05_results.tex:52: 8.5 | reference gauges; the shaded band marks 8.5--11.5~cm around the 10-cm req
+05_results.tex:52: 11.5 | ence gauges; the shaded band marks 8.5--11.5~cm around the 10-cm requireme
+05_results.tex:52: 10 | aded band marks 8.5--11.5~cm around the 10-cm requirement. (c) Observed
+05_results.tex:52: 10 | requirement. (c) Observed change in the 10-cm reliability between pairs
+05_results.tex:52: 1.5 | on   mean MAE reduction of sites within 1.5~cm of the threshold, for all
+05_results.tex:52: 3 | sizes and both satellite arms (  pairs 3--7, 7--30 and 7--365).}
+05_results.tex:52: 7 | zes and both satellite arms (  pairs 3--7, 7--30 and 7--365).}
+05_results.tex:52: 7 | and both satellite arms (  pairs 3--7, 7--30 and 7--365).}
+05_results.tex:52: 30 | d both satellite arms (  pairs 3--7, 7--30 and 7--365).}
+05_results.tex:52: 7 | satellite arms (  pairs 3--7, 7--30 and 7--365).}
+05_results.tex:52: 365 | ellite arms (  pairs 3--7, 7--30 and 7--365).}
+05_results.tex:59: 1 | e calibration residual had a median lag-1 autocorrelation of   in EDEN
+05_results.tex:59: 1 | regressive model with the empirical lag-1 value gave   in CRMS, an over
+05_results.tex:59: 30 | seven measurements and saturated beyond 30, which mirrors the learning c
+05_results.tex:61: 84 | ce gauges, and by  --  and  -- ~cm with 84. The penalty scaled with the
+05_results.tex:63: 95 | ference gauges the difference was  ~cm (95\% interval   to  ) for a 7-da
+05_results.tex:63: 7 | e was  ~cm (95\% interval   to  ) for a 7-day logger and  ~cm (  to  )
+05_results.tex:63: 90 | a 7-day logger and  ~cm (  to  ) for a 90-day logger. In CRMS, short lo
+05_results.tex:63: 7 | slightly less accurate than two visits (7 days:  ~cm,   to  ), and logg
+05_results.tex:63: 30 | (7 days:  ~cm,   to  ), and loggers of 30 days or longer were not disti
+05_results.tex:63: 30 | re not distinguishable from two visits (30 days:  ~cm,   to  ; 90 days:
+05_results.tex:63: 90 | from two visits (30 days:  ~cm,   to  ; 90 days:  ~cm,   to  ). Hybrids
+05_results.tex:63: 7 | close to them in CRMS ( ~cm,   to  ). A 7-day logger whose installation
+05_results.tex:70: 95 | rd minus that of   regular visits, with 95\% cluster bootstrap intervals
+05_results.tex:70: 3 | h 95\% cluster bootstrap intervals, for 3 (filled) and 84 (open) refere
+05_results.tex:70: 84 | bootstrap intervals, for 3 (filled) and 84 (open) reference gauges. Thre
+05_results.tex:70: 2022 | e reference gauges and calibration year 2022 in (a,b).}
+05_results.tex:77: 16 | ated. Points are paired site means over 16 schedules and three calibrati
+05_results.tex:77: 95 | edules and three calibration years with 95\% cluster bootstrap intervals
+05_results.tex:77: 3 | bootstrap intervals; filled symbols for 3 and open symbols for 84 refer
+05_results.tex:77: 84 | lled symbols for 3 and open symbols for 84 reference gauges; EDEN in blu
+05_results.tex:83: 16 | ian calibration, no satellite features; 16 schedules per site; calibrati
+05_results.tex:83: 2022 | 6 schedules per site; calibration years 2022--2024 (EDEN) and 2021--2023 (
+05_results.tex:83: 2024 | dules per site; calibration years 2022--2024 (EDEN) and 2021--2023 (CRMS);
+05_results.tex:83: 2021 | calibration years 2022--2024 (EDEN) and 2021--2023 (CRMS); 95\% cluster bo
+05_results.tex:83: 2023 | ation years 2022--2024 (EDEN) and 2021--2023 (CRMS); 95\% cluster bootstra
+05_results.tex:83: 95 | 022--2024 (EDEN) and 2021--2023 (CRMS); 95\% cluster bootstrap intervals
+05_results.tex:92: 50 | from enlarging the network from one to 50 gauges.
+05_results.tex:98: 1 | ensors. In EDEN, adding MODIS, Sentinel-1 and Sentinel-2 features raise
+05_results.tex:98: 2 | , adding MODIS, Sentinel-1 and Sentinel-2 features raised the 10-cm rel
+05_results.tex:98: 10 | el-1 and Sentinel-2 features raised the 10-cm reliability at three measu
+05_results.tex:98: 1 | alone  ~cm, all sensors  ~cm, Sentinel-1 alone  ~cm, Sentinel-2 alone
+05_results.tex:98: 2 | s  ~cm, Sentinel-1 alone  ~cm, Sentinel-2 alone  ~cm). In CRMS, where o
+05_results.tex:98: 1 | one  ~cm). In CRMS, where only Sentinel-1 was available, the satellite
+05_results.tex:103: 2022 | Bayesian calibration, calibration year 2022). (a,b) Mean site MAE for the
+05_results.tex:103: 95 | live gauges. (c,d) Paired effects with 95\% intervals from a bootstrap
+05_results.tex:110: 10 | et mainly by the network (Fig.~ ). At a 10-cm requirement, the largest e
+05_results.tex:110: 5 | lls was  \% in EDEN and  \% in CRMS. At 5~cm no cell exceeded  \% (EDEN
+05_results.tex:112: 90 | and   and   with hydrological units. A 90\% target at 10~cm was reached
+05_results.tex:112: 10 | th hydrological units. A 90\% target at 10~cm was reached by the empiric
+05_results.tex:112: 80 | \% and a simultaneous bound of  \%. An 80\% target was supported by the
+05_results.tex:112: 20 | us bound in   of   CRMS cells, all with 20 or more reference gauges, and
+05_results.tex:112: 80 | ls; in EDEN the pointwise bound reached 80\% in   cells and the unit-bas
+05_results.tex:114: 10 | from the evaluated EDEN sites moved the 10-cm reliability at seven measu
+05_results.tex:119: 10 | bility and its lower bounds for (a,b) a 10-cm and (c,d) a 15-cm requirem
+05_results.tex:119: 15 | er bounds for (a,b) a 10-cm and (c,d) a 15-cm requirement on site MAE (r
+05_results.tex:119: 2022 | no satellite features, calibration year 2022). Lines show empirical reliab
+05_results.tex:119: 95 | extend down to the pointwise one-sided 95\% cluster bootstrap bound; do
+05_results.tex:119: 95 | und; dotted lines show the simultaneous 95\% bound over all   of the cur
+05_results.tex:119: 80 | the curve. Dashed horizontal lines mark 80\% and 90\%.}
+05_results.tex:119: 90 | . Dashed horizontal lines mark 80\% and 90\%.}
+05_results.tex:125: 10 | te arm    ) in which a statistic of the 10-cm reliability reaches 0.8 or
+05_results.tex:125: 0.8 | tistic of the 10-cm reliability reaches 0.8 or 0.9. Bounds are one-sided
+05_results.tex:125: 0.9 | of the 10-cm reliability reaches 0.8 or 0.9. Bounds are one-sided at 95\%
+05_results.tex:125: 95 | hes 0.8 or 0.9. Bounds are one-sided at 95\%. The naive Clopper--Pearson
+06_discussion.tex:12: 365 | e read in absolute terms. From seven to 365 measurements the MSE fell by
+06_discussion.tex:12: 10 | d the MAE by a few millimetres, yet the 10-cm reliability rose by up to
+06_discussion.tex:24: 1 | irectly. In coastal Louisiana, Sentinel-1 features alone did not help.
+06_discussion.tex:28: 5 | l, and the bootstrap standard errors of 5--14 percentage points were fa
+06_discussion.tex:28: 14 | and the bootstrap standard errors of 5--14 percentage points were far la
+06_discussion.tex:28: 90 | s treating sites as independent reached 90\% in many cells where no clus
+06_discussion.tex:30: 90 | and under that bound no design reached 90\% at 10~cm in either system.
+06_discussion.tex:30: 10 | er that bound no design reached 90\% at 10~cm in either system. The simu
+06_discussion.tex:30: 80 | ch would require a wider correction. An 80\% requirement was supported i
+06_discussion.tex:38: 2026 | the particular years analysed, and the 2026 EDEN data used in the reliabi
+07_conclusions.tex:9: 30 | ts in tidal Louisiana when deployed for 30 days or more.
+07_conclusions.tex:11: 10 | \item Empirical reliability at a 10-cm requirement reached  \% in
+07_conclusions.tex:11: 90 | isiana designs, but no design supported 90\% under simultaneous lower bo
