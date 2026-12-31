@@ -167,4 +167,14 @@ sensitivity 7/30 days. Thresholds never use the target's history.
 
 ## 11. Deviation log
 
-(empty at freezing)
+1. (Before any CRMS outcome was computed.) External system fixed as Louisiana CRMS; specification: hydrographic
+   stations with >= 70 % daily coverage in 2016–2020 and in 2021–2025, one station per CRMS site (318 stations);
+   water level = daily mean adjusted water elevation to datum (cm NAVD88; days with >= 18 hourly values; plausibility
+   −150 to 300 cm; no jump filter because storm surges are real); TRAIN 2016–2020; calibration years 2021, 2022, 2023;
+   evaluation years up to 2025 (no 2026); compartments = the 9 CRMS hydrologic basins (CRMS_Sites.gdb BASIN);
+   satellite arm = Sentinel-1 RTC only (Sentinel-2/MODIS not retrieved, cost); no rainfall features (CRMS rainfall
+   not used); physical threshold = marsh-surface elevation (median of datum minus marsh-relative water level).
+   Same engine, models, strategies and analyses as EDEN; schemes `spatial` (full strategy set, balanced networks) and
+   `cmpB` (basin holdout, reduced set). This is regional retraining (methodological replication), not model transfer.
+2. EDEN K = 0 (no local measurement) errors are much larger than in phase 2 because the historical-level prior now
+   uses only training-fold stations and current reference gauges (strict leakage control); K = 0 is not an endpoint.
