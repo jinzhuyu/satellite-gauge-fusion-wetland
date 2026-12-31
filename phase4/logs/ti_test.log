@@ -1,0 +1,27 @@
+cases 48
+                                              changed  max_dpred   mean_dD
+system mode               scheme  ref_member                              
+CRMS   legacy_phase3      cmpB    False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+                          spatial False           0.0   0.000000  0.000000
+                                  True            1.0  18.011940  1.862256
+       target_independent cmpB    False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+                          spatial False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+EDEN   legacy_phase3      cmpA    False           0.0   0.000000  0.000000
+                                  True            1.0  13.741733  1.721316
+                          cmpB    False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+                          random  False           0.0   0.000000  0.000000
+                                  True            1.0  22.372167  3.166090
+                          spatial False           0.0   0.000000  0.000000
+                                  True            1.0  23.901816  2.384203
+       target_independent cmpA    False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+                          cmpB    False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+                          random  False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000
+                          spatial False           0.0   0.000000  0.000000
+                                  True            0.0   0.000000  0.000000

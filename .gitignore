@@ -19,3 +19,9 @@ results/phase2/pilot_lc_*.parquet
 data/processed/p2_preds/
 
 phase3/logs/crms_s1*
+
+# phase 4: large regenerable intermediates (re-create with p4_decomp.py) and run logs
+phase4/results/t3_schedule_descriptors.parquet
+phase4/results/t2_decomp_site.parquet
+phase4/logs/*.err
+.pytest_cache/

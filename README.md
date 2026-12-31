@@ -26,7 +26,11 @@ experiments/p2_*.py             phase-2 experiments and analyses
 figures/phase2, results/phase2  phase-2 figures and summary CSVs
 data/raw, data/processed        downloaded data (not versioned)
 results/tables|figures|diagnostics|logs
-reports/                        literature_review, data_feasibility, preliminary_results, research_assessment
+reports/                        literature_review, data_feasibility, preliminary_results, research_assessment, phase2_*, phase3_*, phase4_*
+phase3/experiments|results|figures   phase-3 reliability, effort-design and CRMS replication
+phase4/experiments|results|figures   phase-4 verification (leakage fix, decomposition, matched networks, ablations)
+phase4/CHANGES_FROM_PHASE3.md   what changed in Phase 4 and which Phase-3 numbers are superseded
+tests/                          automated target-independence test (pytest)
 ```
 
 ## Reproduce (Windows PowerShell, Python 3.10, GDAL 3.10)
@@ -99,4 +103,34 @@ foreach ($i in 0..3) { Start-Process .\.venv\Scripts\python.exe -ArgumentList "s
 .\.venv\Scripts\python.exe src\crms_download_s1.py --merge
 .\.venv\Scripts\python.exe phase3\experiments\p3_e2_crms.py --jobs 12
 cd phase3\experiments; ..\..\.venv\Scripts\python.exe p3_analyze_crms.py; ..\..\.venv\Scripts\python.exe p3_figures.py; cd ..\..
+```
+
+### Phase 4 (final methodological verification; after the phase-3 steps)
+
+Target-independent engine, error decomposition, matched reference networks, strategy and sensor ablations, and statistical verification. Results go to `phase4/results/`, figures to `phase4/figures/`, and reports to `reports/phase4_*.md`. See `phase4/CHANGES_FROM_PHASE3.md` for what changed and which Phase-3 numbers are superseded. Total run time is about 4–5 h on 24 cores.
+
+```powershell
+# Task 1: target-independence test (also: python -m pytest tests/test_target_independence.py), corrected reruns, before/after
+.\.venv\Scripts\python.exe phase4\experiments\p4_target_independence.py --jobs 16
+.\.venv\Scripts\python.exe phase4\experiments\p4_runs.py eden_main crms_main timing4 sat --jobs 20
+.\.venv\Scripts\python.exe phase4\experiments\p4_rerun_p3_analyses.py eden
+.\.venv\Scripts\python.exe phase4\experiments\p4_rerun_p3_analyses.py crms
+.\.venv\Scripts\python.exe phase4\experiments\p4_before_after.py eden
+.\.venv\Scripts\python.exe phase4\experiments\p4_before_after.py crms
+# Tasks 2-3: repeated calibration, exact decomposition, temporal dependence, descriptors
+.\.venv\Scripts\python.exe phase4\experiments\p4_decomp.py --jobs 20
+.\.venv\Scripts\python.exe phase4\experiments\p4_decomp_analysis.py
+.\.venv\Scripts\python.exe phase4\experiments\p4_pointwise_check.py
+# Task 4: matched reference networks
+.\.venv\Scripts\python.exe phase4\experiments\p4_matched.py EDEN --jobs 22
+.\.venv\Scripts\python.exe phase4\experiments\p4_matched.py CRMS --jobs 15
+.\.venv\Scripts\python.exe phase4\experiments\p4_matched_analysis.py EDEN
+.\.venv\Scripts\python.exe phase4\experiments\p4_matched_analysis.py CRMS
+# Tasks 5-7: strategies, sensor ablation, statistics; then figures
+.\.venv\Scripts\python.exe phase4\experiments\p4_strategies.py eden
+.\.venv\Scripts\python.exe phase4\experiments\p4_strategies.py crms
+.\.venv\Scripts\python.exe phase4\experiments\p4_satellite.py
+.\.venv\Scripts\python.exe phase4\experiments\p4_stats.py eden
+.\.venv\Scripts\python.exe phase4\experiments\p4_stats.py crms
+.\.venv\Scripts\python.exe phase4\experiments\p4_figures.py
 ```

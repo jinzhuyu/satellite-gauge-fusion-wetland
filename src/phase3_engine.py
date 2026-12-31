@@ -44,6 +44,8 @@ def meta():
 
 
 def fold_map(scheme):
+    if FOLD_OVERRIDE is not None:
+        return dict(FOLD_OVERRIDE)
     m = meta(); xy = m.loc[SITES, ["x_km", "y_km"]].values
     if scheme == "spatial":
         lab = KMeans(7, n_init=10, random_state=2026).fit_predict(xy)
@@ -82,9 +84,12 @@ def rain_feats(st, excl=frozenset()):
                          "rain60": s.rolling(60, 1).sum()}).reindex(IDX)
 
 
+SAT_PRODS = None               # phase 4 sensor ablation: tuple of products for the F arm (None = provider default)
+
+
 @functools.lru_cache(None)
 def sat(st):
-    return P.sat_features(st, IDX)
+    return P.sat_features(st, IDX) if SAT_PRODS is None else P.sat_features(st, IDX, prods=SAT_PRODS)
 
 
 @functools.lru_cache(None)
@@ -107,18 +112,48 @@ def _fit_predict(train, pred, frames, Y, params=LGB):
     return {s: mdl.predict(frames[s].reindex(columns=cols)) for s in pred}
 
 
-def dynamics(scheme, refs_cfg, sat_on):
+DUMP_DIR = None                # phase 4: if set, run_job saves regional predictions, priors and c0 (npz)
+FOLD_OVERRIDE = None           # phase 4: dict station -> fold label (custom role assignment for matched-network runs)
+ONLY_FOLDS = None              # phase 4: evaluate only these folds
+ARMS = ("G", "F")              # phase 4: arms to run
+TARGET_INDEPENDENT = False     # phase 4: True = fold targets never enter any fitting input (see replace_refs)
+
+
+def replace_refs(refs_cfg, tgt, tr):
+    """Phase-4 target-independent network for one fold: reference gauges that are fold targets are replaced by the
+    nearest training-fold station not already in the network (selection by coordinates only), keeping N."""
+    m = meta(); tset = set(tgt); out = [r for r in refs_cfg if r not in tset]; cand = [s for s in tr if s not in set(out)]
+    for r in [r for r in refs_cfg if r in tset]:
+        if not cand:
+            break
+        d = np.hypot(m.loc[cand, "x_km"] - m.loc[r, "x_km"], m.loc[cand, "y_km"] - m.loc[r, "y_km"])
+        c = cand[int(np.argmin(d.values))]; out.append(c); cand.remove(c)
+    return sorted(out)
+
+
+def dynamics(scheme, refs_cfg, sat_on, only_folds=None):
     """Returns D (dict station -> OOF array over IDX), Din (dict fold -> dict train station -> inner-OOF array),
     refs_of (station -> list of reference gauges used for it), excl_of (fold -> excluded set)."""
     wl = P.ground(); tm = train_means(); fm = fold_map(scheme); folds = sorted(set(fm.values())); m = meta()
+    if only_folds is not None:
+        folds = [f for f in folds if f in only_folds]
     Y = {s: (wl[s].reindex(IDX) - tm.get(s, np.nan)).values for s in SITES}
     D, Din, refs_of, excl_of = {}, {}, {}, {}
     base = None
     for f in folds:
         tgt = [s for s in SITES if fm[s] == f]; tr = [s for s in SITES if fm[s] != f and np.isfinite(tm.get(s, np.nan))]
-        excl = frozenset(tgt) if scheme == "cmpB" else frozenset()
+        excl = frozenset(tgt) if (scheme == "cmpB" or TARGET_INDEPENDENT) else frozenset()
         excl_of[f] = excl
-        if scheme == "cmpB" or base is None:
+        if TARGET_INDEPENDENT and scheme != "cmpB":
+            # training side: no fold target enters any fitted input (features, rain, priors); fold-target reference
+            # gauges are replaced by nearest training stations to keep N. Prediction side: the target uses the nominal
+            # network minus itself (other gauges are legitimate live references in single-new-site deployment).
+            refs_tr = replace_refs(refs_cfg, tgt, tr)
+            refs_s = {s: [r for r in refs_tr if r != s] for s in tr}
+            refs_s.update({s: [r for r in refs_cfg if r != s] for s in tgt})
+            frames = {s: frame(s, refs_s[s], sat_on, excl) for s in tr}
+            frames.update({s: frame(s, refs_s[s], sat_on, frozenset()) for s in tgt})
+        elif scheme == "cmpB" or base is None:
             refs_s = {s: [r for r in refs_cfg if r != s and r not in excl] for s in SITES}
             frames = {s: frame(s, refs_s[s], sat_on, excl) for s in SITES}
             if scheme != "cmpB":
@@ -279,6 +314,38 @@ def schedules(level, cal0, ndays, avail_pos, dg_year, sd_ref, has_next, site_see
             rng = np.random.default_rng([site_seed, 11000 + sd, 4]); a = int(rng.integers(0, 118))
             add("HYB", 1, sd, [cal0 + a + 120, cal0 + a + 240], 4, Dd=7, E=1, logger=[(cal0 + a, 7)])
         return out
+    if level == "matched":
+        for K in (0, 1, 2, 3, 5, 7, 14, 30, 365):
+            for sd in range(3):
+                u = np.random.default_rng(1000 * sd + K).random()
+                add("REG", K, sd, (cal0 + np.floor((np.arange(K) + u) * ndays / max(K, 1))).astype(int) if K else [], K)
+        for d in (7, 30):
+            for sd in range(4):
+                a = cal0 + int(np.random.default_rng(9000 + 1000 * sd + d).integers(0, ndays - d + 1))
+                add("LOG", d, sd, [], 2, Dd=d, E=1, logger=[(a, d)])
+        return out
+    if level == "timing4":
+        # phase 4 (Tasks 5.1-5.3): equal-count LOG vs REG, per-site dates, 16 seeds
+        for K in (1, 2, 3, 4, 7, 14, 30, 60, 90):
+            for sd in range(16):
+                u = np.random.default_rng([site_seed, 1000 * sd + K, 11]).random()
+                add("REG", K, sd, (cal0 + np.floor((np.arange(K) + u) * ndays / K)).astype(int), K)
+        for K in (1, 3, 7):
+            for sd in range(16):
+                rng = np.random.default_rng([site_seed, 5000 + 1000 * sd + K, 12])
+                add("RND", K, sd, cal0 + np.sort(rng.choice(ndays, K, replace=False)), K)
+        for d in (3, 7, 14, 30, 60, 90):
+            for sd in range(16):
+                a = cal0 + int(np.random.default_rng([site_seed, 9000 + 1000 * sd + d, 13]).integers(0, ndays - d + 1))
+                add("LOG", d, sd, [], 2, Dd=d, E=1, logger=[(a, d)])
+        for sd in range(16):
+            rng = np.random.default_rng([site_seed, 11000 + sd, 14]); a = int(rng.integers(0, 118))
+            add("HYB", 1, sd, [cal0 + a + 120, cal0 + a + 240], 4, Dd=7, E=1, logger=[(cal0 + a, 7)])
+            a = int(rng.integers(0, 118))
+            add("HYB", 5, sd, [cal0 + a + 90, cal0 + a + 180, cal0 + a + 270], 5, Dd=7, E=1, logger=[(cal0 + a, 7)])
+            a = int(rng.integers(0, ndays - 30))
+            add("HYB", 6, sd, [cal0 + (a + 182) % ndays], 3, Dd=30, E=1, logger=[(cal0 + a, 30)])
+        return out
     full = level == "full"
     reg_seeds = 3; rnd_seeds = 2 if full else 2
     for K in KGRID:
@@ -362,27 +429,35 @@ def run_job(scheme, cfg, level, cal_years, last_eval=2025):
     wl = P.ground(); m = meta(); fm = fold_map(scheme); tm = train_means()
     arms = {}
     for an, s_on in (("G", False), ("F", True)):
-        arms[an] = dynamics(scheme, list(cfg["refs"]), s_on)
+        if an in ARMS:
+            arms[an] = dynamics(scheme, list(cfg["refs"]), s_on, only_folds=ONLY_FOLDS)
     rows, info = [], []
+    _dump_pr, _dump_site = [], []
     years = IDX.year.values
     for f in sorted(set(fm.values())):
+        if ONLY_FOLDS is not None and f not in ONLY_FOLDS:
+            continue
         tgt = [s for s in SITES if fm[s] == f]; tr = [s for s in SITES if fm[s] != f]
         PR = {}
         for an in arms:
             D, Din, refs_of, excl_of = arms[an]
             known = set(tr) | (set(cfg["refs"]) - excl_of[f])
             PR[an] = priors([s for s in tr if s in Din[f]], Din[f], known)
+        for an in arms:
+            _dump_pr.append(dict(fold=f, arm=an, **PR[an]))
         for i in tgt:
             y = wl[i].reindex(IDX).values; thr = P.depth_threshold_cm(i)
             avail = np.flatnonzero(np.isfinite(y))
-            refs_i = arms["G"][2][i]
-            known_i = (set(tr) | set(refs_i)) - arms["G"][3][f]
+            a0 = next(iter(arms))
+            refs_i = arms[a0][2][i]
+            known_i = (set(tr) | set(refs_i)) - (frozenset() if (TARGET_INDEPENDENT and scheme != "cmpB") else arms[a0][3][f])
             c0 = idw_hist(i, known_i)
+            _dump_site.append(dict(station=i, fold=f, c0=c0, N_real=len(refs_i), refs=",".join(refs_i)))
             LM = {an: local_matrix(i, refs_i, an == "F") for an in arms}
-            dgy = pd.Series(arms["G"][0][i], index=IDX)
+            dgy = pd.Series(arms[a0][0][i], index=IDX)
             info.append(dict(scheme=scheme, N=cfg["N"], kind=cfg["kind"], rep=cfg["rep"], station=i, fold=f,
                              N_real=len(refs_i), d_near=float(frame(i, refs_i, False, frozenset()).d_near.iloc[0]),
-                             c0=c0, thr=thr))
+                             c0=c0, thr=thr, refs=",".join(refs_i)))
             # benchmark M8: full local history (2017-2021) OLS level+slope, + GCV ridge on the local matrix
             for an in arms:
                 D = arms[an][0][i]; okh = TRMASK & np.isfinite(y) & np.isfinite(D)
@@ -402,7 +477,7 @@ def run_job(scheme, cfg, level, cal_years, last_eval=2025):
                 if not ev_years:
                     continue
                 cal0 = int(np.flatnonzero(years == cy)[0]); nd = int(np.sum(years == cy))
-                combos = schedules(level, cal0, nd, avail, dgy.iloc[cal0:cal0 + nd], float(np.nanstd(arms["G"][0][i][TRMASK])),
+                combos = schedules(level, cal0, nd, avail, dgy.iloc[cal0:cal0 + nd], float(np.nanstd(arms[a0][0][i][TRMASK])),
                                    has_next=len(ev_years) >= 2, site_seed=SITES.index(i))
                 emask = {yy: (years == yy) & np.isfinite(y) for yy in ev_years}
                 for c in combos:
@@ -459,6 +534,14 @@ def run_job(scheme, cfg, level, cal_years, last_eval=2025):
                                          ev_fp=int(np.sum(~ev[:, 0] & ev[:, 1])), ev_tn=int(np.sum(~ev[:, 0] & ~ev[:, 1])),
                                          onset_err=float(np.mean(on)) if on else np.nan, onset_n=len(on))
                             rows.append(r)
+    if DUMP_DIR is not None:
+        import pathlib
+        tag = f"{scheme}__N{cfg['N']}_{cfg['kind']}"; dd = pathlib.Path(DUMP_DIR); dd.mkdir(parents=True, exist_ok=True)
+        st = list(SITES)
+        np.savez_compressed(dd / f"{tag}_regional.npz", stations=np.array(st), dates=IDX.values.astype("datetime64[D]"),
+                            **{f"D_{an}": np.vstack([arms[an][0][s] for s in st]).astype("float32") for an in arms})
+        pd.DataFrame(_dump_pr).to_csv(dd / f"{tag}_priors.csv", index=False)
+        pd.DataFrame(_dump_site).to_csv(dd / f"{tag}_sites.csv", index=False)
     R = pd.DataFrame(rows)
     for c in R.columns:
         if R[c].dtype == float:

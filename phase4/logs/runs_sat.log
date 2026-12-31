@@ -1,0 +1,17 @@
+jobs 16
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1\spatial__N84_balanced.parquet 581
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S2\spatial__N84_balanced.parquet 563
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\MODIS\spatial__N84_balanced.parquet 554
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1S2\spatial__N84_balanced.parquet 597
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1\spatial__N10_balanced.parquet 537
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S2\spatial__N10_balanced.parquet 515
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\MODIS\spatial__N10_balanced.parquet 519
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1S2\spatial__N10_balanced.parquet 559
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1\spatial__N3_balanced.parquet 508
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S2\spatial__N3_balanced.parquet 502
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\MODIS\spatial__N3_balanced.parquet 489
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1S2\spatial__N3_balanced.parquet 519
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1\spatial__N0_none.parquet 446
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S2\spatial__N0_none.parquet 442
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\MODIS\spatial__N0_none.parquet 423
+C:\Users\yuj2\Documents\wetland_satellite_gauge_fusion\data\processed\p4_runs_sat\S1S2\spatial__N0_none.parquet 466
