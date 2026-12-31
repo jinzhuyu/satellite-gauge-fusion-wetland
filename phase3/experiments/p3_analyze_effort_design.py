@@ -46,14 +46,26 @@ def pareto(T, cost_col, perf_col, higher=True):
     return T.assign(on_frontier=keep)
 
 
-def lcb_dev(v, lab, b=200, seed=0):
-    """bootstrap (cluster then site) 5th percentile of the mean of v over dev sites"""
-    rng = np.random.default_rng(seed); cls = np.unique(lab); mem = {c: np.flatnonzero(lab == c) for c in cls}; out = []
-    for _ in range(b):
-        idx = np.concatenate([rng.choice(mem[c], len(mem[c])) for c in rng.choice(cls, len(cls))])
-        out.append(np.nanmean(v[idx]))
-    return np.percentile(out, 5)
+_WCACHE = {}
 
+
+def boot_w(dev, lab, b=200, seed=0):
+    """two-stage cluster bootstrap multiplicity weights (b x n_dev), cached per dev set"""
+    key = (tuple(dev), seed)
+    if key not in _WCACHE:
+        rng = np.random.default_rng(seed); cls = np.unique(lab); mem = {c: np.flatnonzero(lab == c) for c in cls}
+        W = np.zeros((b, len(dev)))
+        for i in range(b):
+            for c in rng.choice(cls, len(cls)):
+                np.add.at(W[i], rng.choice(mem[c], len(mem[c])), 1)
+        _WCACHE[key] = W
+    return _WCACHE[key]
+
+
+def lcb_cols(Rd, W):
+    """bootstrap 5th percentile of the column means of Rd (sites x candidates), NaN-aware"""
+    X = Rd.to_numpy(float); M = np.isfinite(X)
+    return np.percentile((W @ np.where(M, X, 0)) / np.maximum(W @ M, 1e-9), 5, axis=0)
 
 def design_eval(S, cost, req, splits, cl):
     """S: site-level table for one (N, arm) with columns label, station, L, r{tau}, V, Dd, E."""
@@ -71,10 +83,8 @@ def design_eval(S, cost, req, splits, cl):
         choice["D1_mean"] = next((c for c in C.index if mean_ok[c]), None)
         emp = Rd.mean() >= beta
         choice["D2_empirical"] = next((c for c in C.index if emp[c]), None)
-        choice["D3_conservative"] = None
-        for c in C.index:
-            if emp[c] and lcb_dev(Rd[c].to_numpy(), lab, seed=sp) >= beta:
-                choice["D3_conservative"] = c; break
+        lcb = pd.Series(lcb_cols(Rd, boot_w(dev, lab, seed=sp)), index=Rd.columns) >= beta
+        choice["D3_conservative"] = next((c for c in C.index if lcb[c]), None)
         def cvar(x):
             x = np.sort(x[np.isfinite(x)])[::-1]; k = max(1, int(np.ceil((1 - beta) * len(x)))); return x[:k].mean()
         cv = Ld.apply(lambda s: cvar(s.to_numpy()))
@@ -129,7 +139,7 @@ def main():
                 for sname, sp in (("LOCO_region", loco), ("random_half_clusters", rs)):
                     r = design_eval(g, cost, req, sp, cl)
                     out.append(r.assign(N=N, arm=arm, rho_d=cost[0], rho_e=cost[1], tau=req[0], beta=req[1], split_type=sname))
-    O = pd.concat(out); O.to_csv(RES / "t5_design_oos_splits.csv", index=False)
+    O = pd.concat(out); O.to_csv(RES / "t5_design_oos_splits.csv.gz", index=False)
     agg = O.groupby(["split_type", "N", "arm", "rho_d", "rho_e", "tau", "beta", "method"]).agg(
         n_splits=("split", "nunique"), frac_feasible=("feasible_dev", "mean"), shortfall_freq=("shortfall", lambda s: np.nanmean(s.astype(float))),
         mean_shortfall=("shortfall_size", "mean"), mean_cost=("cost", "mean"), mean_achieved_R=("achieved_R", "mean"),

@@ -178,3 +178,23 @@ sensitivity 7/30 days. Thresholds never use the target's history.
    `cmpB` (basin holdout, reduced set). This is regional retraining (methodological replication), not model transfer.
 2. EDEN K = 0 (no local measurement) errors are much larger than in phase 2 because the historical-level prior now
    uses only training-fold stations and current reference gauges (strict leakage control); K = 0 is not an endpoint.
+
+Entries 3–9 were logged after the EDEN outcomes had been computed. None of them changes a primary endpoint
+definition.
+
+3. Station SITE_8C has no gauge data in 2022, so every 2022 visit fails and its loss is about 250 cm. It stays in the
+   primary analysis, as the protocol requires; a sensitivity analysis excluding it is reported (t10).
+4. Design seeds are shared across sites: each REG/RND/LOG seed gives every site the same calendar days or logger start
+   date, a network-wide campaign. Results for K ≤ 2 and for loggers therefore rest on 2–4 distinct dates. Between-seed
+   spread is reported separately and is not part of the site-bootstrap intervals.
+5. The scheme comparison (t8) and persistence tables first computed R from seed-averaged losses. They were recomputed
+   with the protocol definition, the site mean of P_seed[L ≤ τ].
+6. Design rule D3 uses a cluster bootstrap with B = 200 per development split, for computational reasons.
+7. MODIS NDVI was not available in the Task-7 feature function and was dropped from the feature sets.
+8. CRMS Sentinel-1 extraction was restricted to the 318 eligible stations and to 2017–2025, for download time.
+   Satellite z-scores and model training therefore use 2017–2020 satellite data, while TRAIN stays 2016–2020;
+   2016 days have no satellite features.
+9. Conformal and risk-control design methods were not applied, because between-region exchangeability does not hold.
+10. CRMS Sentinel-1 windows are read from the first COG overview (20 m) instead of native 10 m, because the extraction
+    was network-bound. About 280 items extracted earlier are at 10 m. On a test item (155 stations) the 20 m and 10 m
+    aggregates agree with r = 0.996 at 100 m and r >= 0.9998 at 500 m and 1 km (mean absolute difference 0.02–0.26 dB).

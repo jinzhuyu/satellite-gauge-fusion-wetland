@@ -92,7 +92,7 @@ def main():
                 X = X0[cc].astype(float)
                 if "REG" in cols:
                     X = pd.concat([X, dummies], axis=1)
-                X = X.fillna(X.median())
+                X = X.loc[:, X.notna().any()]; X = X.fillna(X.median())
                 for vname, groups in (("LOCO_region", q.region.values), ("spatial_blocks", np.array([E.fold_map("spatial")[s] for s in q.station]))):
                     for mname, mdl in (("logistic", make_pipeline(StandardScaler(), LogisticRegression(C=0.5, max_iter=1000))),
                                        ("forest", RandomForestClassifier(200, min_samples_leaf=5, random_state=0))):

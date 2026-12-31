@@ -208,7 +208,7 @@ def main():
     for (strat, par, N, arm), g in pd.concat([pz, mn]).groupby(["strat", "par", "N", "arm"]):
         r = dict(strat=strat, par=par, N=N, arm=arm)
         for j, yr in enumerate((2023, 2024, 2025), 1):
-            r[f"L_year{j}"] = g[f"mae_{yr}"].mean(); r[f"R10_year{j}"] = g.groupby("station")[f"mae_{yr}"].mean().le(10).mean()
+            r[f"L_year{j}"] = g[f"mae_{yr}"].mean(); r[f"R10_year{j}"] = g.groupby("station")[f"mae_{yr}"].apply(lambda s: np.mean(s.dropna() <= 10)).mean()
         rows.append(r)
     pd.DataFrame(rows).to_csv(RES / "t3_persistence_maintenance.csv", index=False)
     # ------------------------------------------------------------ Task 8: fold schemes and site subsets
@@ -219,16 +219,18 @@ def main():
             continue
         e = add_loss(primary_method(e)); e = e[e.method == "M4"]
         for (cal, N, arm, K), g in e[e.par.isin([1, 3, 7, 30, 365])].groupby(["cal", "N", "arm", "par"]):
-            st = g.groupby("station").L.mean()
+            st = g.groupby("station").L.mean(); gs = g.groupby("station").L
+            pr = {t: gs.apply(lambda s, t=t: np.mean(s <= t)) for t in (5, 10, 15)}   # P_seed[L <= tau] per site
             for sub, ss in (("all", SITES), ("former_eval41", EV), ("former_pool84", POOL)):
                 x = st.reindex(ss).dropna()
                 rows.append(dict(scheme=sch, cal=cal, N=N, arm=arm, K=K, subset=sub, n=len(x), L_mean=x.mean(),
-                                 L_q90=x.quantile(.9), R10=np.mean(x <= 10), R5=np.mean(x <= 5), R15=np.mean(x <= 15)))
+                                 L_q90=x.quantile(.9), R10=pr[10].reindex(x.index).mean(), R5=pr[5].reindex(x.index).mean(),
+                                 R15=pr[15].reindex(x.index).mean()))
     pd.DataFrame(rows).to_csv(RES / "t8_scheme_comparison.csv", index=False)
     # ------------------------------------------------------------ Task 10: influential-station sensitivity of P2
     rows = []
     worst = s22[(s22.K == 7) & (s22.arm == "G")].groupby("station").L.mean().sort_values().index[-5:].tolist()
-    for lab, drop in (("all", []), ("noBCA18", ["BCA18"]), ("no_worst5", worst)):
+    for lab, drop in (("all", []), ("noBCA18", ["BCA18"]), ("noSITE_8C_no2022data", ["SITE_8C"]), ("no_worst5", worst)):
         keep = [s for s in SITES if s not in drop]; Wk = boot_weights(keep, seed=3)
         for grp, Ns in (("sparse", SPARSE), ("dense", DENSE)):
             for K in (3, 7):
